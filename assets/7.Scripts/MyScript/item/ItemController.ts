@@ -71,6 +71,8 @@ export enum MaterialType {
     GhostScare = 38,
     Clock = 39,
     Ring = 40,
+    // 41 = Santa (đã dùng ở nhánh V59)
+    Frog = 42,
 }
 Enum(MaterialType);
 

@@ -12,9 +12,10 @@
  *      đích con đó nảy ra lần lượt thay vì hiện cùng lúc.
  */
 
-import { _decorator, Component, Enum, Node } from 'cc';
+import { _decorator, AudioSource, Component, Enum, Node } from 'cc';
 import { ItemManager } from './ItemManager';
 import { ItemController } from '../item/ItemController';
+import { RevealSound } from '../item/RevealSound';
 import { TweenUtil } from '../core/TweenUtil';
 import { FxType, Ply_SoundManager } from '../ScriptTemplate/Ply_SoundManager';
 
@@ -65,7 +66,7 @@ export class MistakeHintMode extends Component {
     @property({ group: { name: 'Đồ nhỏ tự hiện', id: 'reveal' }, tooltip: 'Bật âm thanh lúc đồ nhỏ nảy ra.' })
     revealSound = true;
 
-    @property({ group: { name: 'Đồ nhỏ tự hiện', id: 'reveal' }, type: Enum(FxType), tooltip: 'Âm thanh phát lúc đồ nhỏ nảy ra (clip gán trong Ply_SoundManager).', visible(this: MistakeHintMode) { return this.revealSound; } })
+    @property({ group: { name: 'Đồ nhỏ tự hiện', id: 'reveal' }, type: Enum(FxType), tooltip: 'Âm thanh MẶC ĐỊNH lúc đồ nhỏ nảy ra (clip gán trong Ply_SoundManager). Đồ nào có component RevealSound (trên Holder_… hoặc item) thì phát clip riêng của nó.', visible(this: MistakeHintMode) { return this.revealSound; } })
     revealFx: FxType = FxType.Decor;
 
     @property({ group: { name: 'Đồ nhỏ tự hiện', id: 'reveal' }, tooltip: 'TRUE: mỗi đồ nhỏ phát 1 lần. FALSE: chỉ phát 1 lần lúc đồ nhỏ đầu tiên nảy ra.', visible(this: MistakeHintMode) { return this.revealSound; } })
@@ -134,6 +135,7 @@ export class MistakeHintMode extends Component {
     private revealSmallItems(item: ItemController, target: Node): void {
         const smalls = target.children.filter((c) => c.active && /(Place$|^Holder_)/.test(c.name));
         if (smalls.length === 0) return;
+        const sounds = smalls.map((c) => this.findRevealSound(c));
         const scales = smalls.map((c) => {
             const scale = c.scale.clone();
             TweenUtil.killAll(c);
@@ -145,10 +147,35 @@ export class MistakeHintMode extends Component {
             smalls.forEach((c, i) => {
                 const scale = scales[i];
                 this.scheduleOnce(() => {
-                    if (this.revealSound && (i === 0 || this.revealSoundEach)) Ply_SoundManager.Ins?.playFx(this.revealFx, this.revealVolume);
+                    if (this.revealSound) {
+                        const own = sounds[i];
+                        if (own) this.playClip(own);                           // âm thanh riêng của đồ này
+                        else if (i === 0 || this.revealSoundEach) Ply_SoundManager.Ins?.playFx(this.revealFx, this.revealVolume);
+                    }
                     if (c.isValid) TweenUtil.scaleTo(c, scale, this.revealDuration, 'backOut', () => { if (c.isValid) c.setScale(scale); });
                 }, this.revealDelay + i * this.revealInterval);
             });
         });
+    }
+
+    /** RevealSound (có clip) trên đích của đồ nhỏ, không có thì tìm trên item nhận đích đó. */
+    private findRevealSound(target: Node): RevealSound | null {
+        const own = target.getComponent(RevealSound);
+        if (own?.clip) return own;
+        const scene = target.scene;
+        if (!scene) return null;
+        for (const ic of scene.getComponentsInChildren(ItemController)) {
+            if (ic.targetPoint !== target) continue;
+            const rs = ic.getComponent(RevealSound);
+            if (rs?.clip) return rs;
+        }
+        return null;
+    }
+
+    /** Phát clip riêng (chồng lên nhau được) — tôn trọng tắt tiếng của Ply_SoundManager. */
+    private playClip(rs: RevealSound): void {
+        if (!rs.clip || Ply_SoundManager.Ins?.isMuted) return;
+        const src = this.getComponent(AudioSource) ?? this.addComponent(AudioSource);
+        src.playOneShot(rs.clip, Math.max(0, Math.min(1, rs.volume)));
     }
 }

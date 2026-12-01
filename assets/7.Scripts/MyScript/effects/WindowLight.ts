@@ -18,11 +18,12 @@
  * chỉnh thông số trên Inspector là Scene vẽ lại ngay.
  */
 
-import { _decorator, CCObject, Color, Component, Node, randomRange, randomRangeInt, Sorting2D, Sprite, SpriteFrame, Tween, tween, UIOpacity, UITransform, Vec2, Vec3 } from 'cc';
+import { _decorator, AudioClip, AudioSource, CCObject, Color, Component, Node, randomRange, randomRangeInt, Sorting2D, Sprite, SpriteFrame, Tween, tween, UIOpacity, UITransform, Vec2, Vec3 } from 'cc';
 import { EDITOR } from 'cc/env';
 import { MistakeHintMode } from '../managers/MistakeHintMode';
 import { ItemManager } from '../managers/ItemManager';
 import { ItemController } from '../item/ItemController';
+import { Ply_SoundManager } from '../ScriptTemplate/Ply_SoundManager';
 
 const { ccclass, property, requireComponent, executeInEditMode } = _decorator;
 
@@ -63,6 +64,15 @@ export class WindowLight extends Component {
 
     @property({ type: [Node], tooltip: 'Node đặt sẵn trong scene (vd sprite luồng sáng cuaso_light2): ẩn lúc đầu, hiện dần cùng ánh sáng (sau khi ghép Wait For Item). Không bật MistakeHintMode thì tắt hẳn.' })
     fadeNodes: Node[] = [];
+
+    @property({ type: AudioClip, tooltip: 'Âm thanh phát lúc ánh sáng bắt đầu hiện (ghép xong Wait For Item). Trống = không phát.' })
+    showSound: AudioClip | null = null;
+
+    @property({ tooltip: 'Âm lượng âm thanh ánh sáng (0..1).', range: [0, 1, 0.05], slide: true, visible(this: WindowLight) { return !!this.showSound; } })
+    showSoundVolume = 1;
+
+    @property({ tooltip: 'Phát âm thanh sau bao nhiêu giây kể từ lúc ánh sáng bắt đầu hiện.', min: 0, visible(this: WindowLight) { return !!this.showSound; } })
+    showSoundDelay = 0;
 
     @property({ tooltip: 'Sorting Order của Sorting2D. Cao hơn cửa sổ, thấp hơn rèm / đồ đạc để rèm che được nắng (phòng dùng khoảng -32768..-1000).' })
     sortingOrder = -9500;
@@ -314,6 +324,11 @@ export class WindowLight extends Component {
         if (this.shown || !this.root) return;
         this.shown = true;
 
+        if (this.showSound) {
+            if (this.showSoundDelay > 0) this.scheduleOnce(() => this.playShowSound(), this.showSoundDelay);
+            else this.playShowSound();
+        }
+
         const op = this.rootOpacity!;
         tween(op).to(this.fadeInDuration, { opacity: 255 }, { easing: 'sineOut' }).start();
         for (const n of this.fadeNodes) {
@@ -327,6 +342,13 @@ export class WindowLight extends Component {
 
         if (this.showBeam) this.beams.forEach((b, i) => this.pulseBeam(b, (i / Math.max(1, this.beams.length)) * this.beamPulseTime));
         this.sparkles.forEach((s) => this.twinkle(s, randomRange(0, this.sparkleLife.y)));
+    }
+
+    /** Âm thanh ánh sáng hiện lên — tôn trọng tắt tiếng của Ply_SoundManager. */
+    private playShowSound(): void {
+        if (!this.showSound || Ply_SoundManager.Ins?.isMuted) return;
+        const src = this.getComponent(AudioSource) ?? this.addComponent(AudioSource);
+        src.playOneShot(this.showSound, Math.max(0, Math.min(1, this.showSoundVolume)));
     }
 
     /** Tia sáng sáng/mờ dần lặp mãi, lệch pha theo delay. */
