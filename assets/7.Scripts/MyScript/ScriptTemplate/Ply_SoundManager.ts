@@ -49,10 +49,12 @@ export enum FxType {
     // 40 = Santa (đã dùng ở nhánh V59)
     Frog = 41,
     Dog = 42,
+    Keyboard = 43,
+    WooWee = 44,
 }
 Enum(FxType);
 
-const FX_TYPE_COUNT = 43;
+const FX_TYPE_COUNT = 45;
 
 /**
  * Cau hinh du lieu am thanh.
@@ -201,6 +203,12 @@ class FxAudio {
 
     @property(SoundData)
     dog: SoundData = new SoundData();
+
+    @property(SoundData)
+    keyboard: SoundData = new SoundData();
+
+    @property(SoundData)
+    wooWee: SoundData = new SoundData();
 }
 
 /** 1 sequence FX dang phat (playFxSequence). */
@@ -535,6 +543,8 @@ export class Ply_SoundManager extends Ply_Singleton {
             case FxType.Ring: return this.fxAudio.ring;
             case FxType.Frog: return this.fxAudio.frog;
             case FxType.Dog: return this.fxAudio.dog;
+            case FxType.Keyboard: return this.fxAudio.keyboard;
+            case FxType.WooWee: return this.fxAudio.wooWee;
             default: return null;
         }
     }

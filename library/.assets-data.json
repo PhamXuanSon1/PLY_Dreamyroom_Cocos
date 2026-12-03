@@ -1327,7 +1327,9 @@
         "fccb292c-2bde-436f-8f3b-887bc2f0aec6",
         "8642360c-b685-4203-8159-dea06c080b6f",
         "a46d23d8-ba7c-439c-9dd6-f38639ab786c",
-        "5f9d985d-4051-4373-92e7-9471f3fce451"
+        "5f9d985d-4051-4373-92e7-9471f3fce451",
+        "5ea70c6f-3902-4ff8-aec7-21415ee28c88",
+        "dd11d51a-c771-4ea3-a06d-612a9cd68da0"
       ],
       "dependScripts": [
         "14a54ca0-e12a-490a-948a-754db1575003",
@@ -104973,6 +104975,25 @@
   "6450e40c-2479-47b0-8fee-3a7694edd530": {
     "url": "db://assets/7.Scripts/Utils/SpineIntroLoop.ts",
     "value": {},
+    "versionCode": 1
+  },
+  "5ea70c6f-3902-4ff8-aec7-21415ee28c88": {
+    "url": "db://assets/4.Sounds/Keyboard.mp3",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a9a3f237-9c0c-4250-b9f4-0f89af990684": {
+    "url": "db://assets/4.Sounds/WOO & WEE.mp3",
+    "value": {},
+    "versionCode": 1
+  },
+  "dd11d51a-c771-4ea3-a06d-612a9cd68da0": {
+    "url": "db://assets/4.Sounds/WOO & WEE.mp3",
+    "value": {
+      "depends": []
+    },
     "versionCode": 1
   }
 }

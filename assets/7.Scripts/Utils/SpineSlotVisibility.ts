@@ -1,6 +1,7 @@
 import { _decorator, Component, sp, Sprite } from 'cc';
 import { ItemController } from '../MyScript/item/ItemController';
 import { SpineIntroLoop } from './SpineIntroLoop';
+import { FxType, Ply_SoundManager } from '../MyScript/ScriptTemplate/Ply_SoundManager';
 
 const { ccclass, property, requireComponent } = _decorator;
 
@@ -41,6 +42,26 @@ export class SpineSlotVisibility extends Component {
     })
     showWhenAllPlaced = false;
 
+    @property({
+        tooltip: 'Phát âm thanh lúc spine vừa hiện (chỉ khi bật Show When All Placed).',
+        visible(this: SpineSlotVisibility) { return this.showWhenAllPlaced; },
+    })
+    playSoundOnShow = false;
+
+    @property({
+        type: FxType,
+        tooltip: 'Âm thanh (Ply_SoundManager) phát lúc spine vừa hiện.',
+        visible(this: SpineSlotVisibility) { return this.showWhenAllPlaced && this.playSoundOnShow; },
+    })
+    showSound: FxType = FxType.WooWee;
+
+    @property({
+        tooltip: 'Chờ bao nhiêu giây sau khi spine hiện mới phát âm thanh.',
+        min: 0, step: 0.05,
+        visible(this: SpineSlotVisibility) { return this.showWhenAllPlaced && this.playSoundOnShow; },
+    })
+    showSoundDelay = 0.5;
+
     private skeleton: sp.Skeleton | null = null;
     private attachmentNames = new Map<string, string>();
     private wasAllPlaced = false;
@@ -58,6 +79,11 @@ export class SpineSlotVisibility extends Component {
             const intro = this.getComponent(SpineIntroLoop);
             if (intro) intro.play();
             else if (sk.defaultAnimation) sk.setAnimation(0, sk.defaultAnimation, sk.loop);
+            if (this.playSoundOnShow) {
+                const play = () => Ply_SoundManager.Ins?.playFx(this.showSound);
+                if (this.showSoundDelay > 0) this.scheduleOnce(play, this.showSoundDelay);
+                else play();
+            }
         }
         this.wasAllPlaced = allPlaced;
         for (const rule of this.rules) {

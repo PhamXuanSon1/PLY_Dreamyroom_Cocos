@@ -74,6 +74,8 @@ export enum MaterialType {
     // 41 = Santa (đã dùng ở nhánh V59)
     Frog = 42,
     Dog = 43,
+    Keyboard = 44,
+    WooWee = 45,
 }
 Enum(MaterialType);
 
