@@ -868,7 +868,7 @@
       "uuid": "54e1328d-b163-4b60-8f36-be68be73c75c"
     },
     "3.Sprites": {
-      "time": 1796272525902.4468,
+      "time": 1796283519930.3716,
       "uuid": "36219f24-f537-45aa-b30d-0cad073f95ba"
     },
     "4.Sounds": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1796281462360.682,
+      "time": 1796283521623.3008,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -2321,64 +2321,8 @@
       "time": 1796272462523.9724,
       "uuid": "691fa301-a483-4b17-be26-168ba0253f3e"
     },
-    "3.Sprites\\Ply62.meta": {
-      "time": 1796272525902.4468
-    },
-    "3.Sprites\\Ply62\\Spine.meta": {
-      "time": 1796272525907.6272
-    },
-    "3.Sprites\\Ply62\\sprites.meta": {
-      "time": 1796272526167.3433
-    },
     "7.Scripts\\Utils\\SpineSlotVisibility.ts.meta": {
       "time": 1796272526484.2688
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2.meta": {
-      "time": 1796272525968.27
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending.meta": {
-      "time": 1796272525970.2708
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag.meta": {
-      "time": 1796272526037.7349
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo.meta": {
-      "time": 1796272526100.3777
-    },
-    "3.Sprites\\Ply62\\Spine\\rem.meta": {
-      "time": 1796272526165.837
-    },
-    "3.Sprites\\Ply62": {
-      "time": 1796272526167.3433,
-      "uuid": "9ac04ba5-260d-4eaa-9abb-a3ac8f9c17c9"
-    },
-    "3.Sprites\\Ply62\\Spine": {
-      "time": 1796272526165.837,
-      "uuid": "a4a48c58-e384-4b29-9469-3770df0363c4"
-    },
-    "3.Sprites\\Ply62\\sprites": {
-      "time": 1796281072965.2495,
-      "uuid": "45e8c624-d59a-420f-8af8-e0a6a6022913"
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2": {
-      "time": 1796272525970.2708,
-      "uuid": "7116ee09-a2fa-46bf-ab27-bc2106b3cf13"
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending": {
-      "time": 1796272526036.734,
-      "uuid": "0863855b-b762-4230-88e5-621d12950157"
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag": {
-      "time": 1796272526038.7341,
-      "uuid": "d9cc34a0-f9c0-4a16-b6c4-2bf57ef82f17"
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo": {
-      "time": 1796272526165.3298,
-      "uuid": "1e455996-83ef-43e3-b1ea-bbe92f89efba"
-    },
-    "3.Sprites\\Ply62\\Spine\\rem": {
-      "time": 1796272526167.3433,
-      "uuid": "0c0a3865-363e-42e9-a690-ed82a6e7a479"
     },
     "7.Scripts\\Utils\\SpineSlotVisibility.ts": {
       "time": 1796281262935.637,
@@ -2387,842 +2331,9 @@
     "4.Sounds\\dog_sfx_wang.mp3.meta": {
       "time": 1796272526479.2693
     },
-    "3.Sprites\\Ply62\\Level591_Ply62.json.meta": {
-      "time": 1796272525905.4521
-    },
-    "3.Sprites\\Ply62\\Preview591.png.meta": {
-      "time": 1796272525907.6272
-    },
-    "3.Sprites\\Ply62\\sprites\\50%tile_lv014.png.meta": {
-      "time": 1796281072956.7437
-    },
-    "3.Sprites\\Ply62\\sprites\\balloon_1.png.meta": {
-      "time": 1796272526436.4363
-    },
-    "3.Sprites\\Ply62\\sprites\\balloon_2.png.meta": {
-      "time": 1796272526437.444
-    },
-    "3.Sprites\\Ply62\\sprites\\basket.png.meta": {
-      "time": 1796281072909.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\basket_sd_shadow.png.meta": {
-      "time": 1796281072909.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\Bed.png.meta": {
-      "time": 1796272526168.8494
-    },
-    "3.Sprites\\Ply62\\sprites\\Bed_sd_shadow.png.meta": {
-      "time": 1796272526174.8767
-    },
-    "3.Sprites\\Ply62\\sprites\\blanket.png.meta": {
-      "time": 1796272526438.6506
-    },
-    "3.Sprites\\Ply62\\sprites\\blanket_sd_shadow.png.meta": {
-      "time": 1796272526438.6506
-    },
-    "3.Sprites\\Ply62\\sprites\\Board.png.meta": {
-      "time": 1796281072901.1917
-    },
-    "3.Sprites\\Ply62\\sprites\\Board_sd_shadow.png.meta": {
-      "time": 1796281072901.1917
-    },
-    "3.Sprites\\Ply62\\sprites\\Bone_carpet.png.meta": {
-      "time": 1796281072902.1934
-    },
-    "3.Sprites\\Ply62\\sprites\\Bone_carpet_sd_shadow.png.meta": {
-      "time": 1796281072903.1914
-    },
-    "3.Sprites\\Ply62\\sprites\\Book4.png.meta": {
-      "time": 1796272526177.3977
-    },
-    "3.Sprites\\Ply62\\sprites\\Book4_sd_shadow.png.meta": {
-      "time": 1796272526177.3977
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_2-1.png.meta": {
-      "time": 1796281072909.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_2_full.png.meta": {
-      "time": 1796272526440.9216
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_sd_shadow.png.meta": {
-      "time": 1796272526441.9297
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_1.png.meta": {
-      "time": 1796281072903.1914
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_1_sd_shadow.png.meta": {
-      "time": 1796272526177.9004
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_2.png.meta": {
-      "time": 1796281072903.1914
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_2_sd_shadow.png.meta": {
-      "time": 1796281072904.191
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_1.png.meta": {
-      "time": 1796281072904.191
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_1_sd_shadow.png.meta": {
-      "time": 1796281072904.191
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_2.png.meta": {
-      "time": 1796281072904.191
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_2_sd_shadow.png.meta": {
-      "time": 1796281072904.191
-    },
-    "3.Sprites\\Ply62\\sprites\\Carpet.png.meta": {
-      "time": 1796272526239.9895
-    },
-    "3.Sprites\\Ply62\\sprites\\Carpet_sd_shadow.png.meta": {
-      "time": 1796272526239.9895
-    },
-    "3.Sprites\\Ply62\\sprites\\Cat.png.meta": {
-      "time": 1796272526239.9895
-    },
-    "3.Sprites\\Ply62\\sprites\\Cat_sd_shadow.png.meta": {
-      "time": 1796272526240.9944
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_1.png.meta": {
-      "time": 1796281072905.6948
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_2.png.meta": {
-      "time": 1796281072905.6948
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_3.png.meta": {
-      "time": 1796281072905.6948
-    },
-    "3.Sprites\\Ply62\\sprites\\chair_full.png.meta": {
-      "time": 1796272526441.9297
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_sd_shadow.png.meta": {
-      "time": 1796272526243.4204
-    },
-    "3.Sprites\\Ply62\\sprites\\Clock.png.meta": {
-      "time": 1796281072907.6985
-    },
-    "3.Sprites\\Ply62\\sprites\\Clock_copy_shadow.png.meta": {
-      "time": 1796281072907.6985
-    },
-    "3.Sprites\\Ply62\\sprites\\combo_mouse_pen.png.meta": {
-      "time": 1796281072909.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_1.png.meta": {
-      "time": 1796281072910.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_1_sd_shadow.png.meta": {
-      "time": 1796272526443.7058
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_2.png.meta": {
-      "time": 1796281072910.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_2_sd_shadow.png.meta": {
-      "time": 1796281072910.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_rod.png.meta": {
-      "time": 1796272526445.2144
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_rod_sd_shadow.png.meta": {
-      "time": 1796272526445.2144
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_1.png.meta": {
-      "time": 1796272526303.7969
-    },
-    "3.Sprites\\Ply62\\sprites\\dog_1_sd_shadow.png.meta": {
-      "time": 1796281072910.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_2.png.meta": {
-      "time": 1796281072908.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_2_copy_shadow.png.meta": {
-      "time": 1796272526305.2993
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_chair.png.meta": {
-      "time": 1796272526306.304
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_chair_sd_shadow.png.meta": {
-      "time": 1796281072908.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_home.png.meta": {
-      "time": 1796272526307.3042
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_home_sd_shadow.png.meta": {
-      "time": 1796272526367.9702
-    },
-    "3.Sprites\\Ply62\\sprites\\Elephan.png.meta": {
-      "time": 1796272526368.9707
-    },
-    "3.Sprites\\Ply62\\sprites\\Elephan_sd_shadow.png.meta": {
-      "time": 1796272526368.9707
-    },
-    "3.Sprites\\Ply62\\sprites\\flag.png.meta": {
-      "time": 1796272526445.717
-    },
-    "3.Sprites\\Ply62\\sprites\\flag_copy_shadow.png.meta": {
-      "time": 1796272526445.717
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_pillow.png.meta": {
-      "time": 1796281072911.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_pillow_sd_shadow.png.meta": {
-      "time": 1796281072911.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_vase.png.meta": {
-      "time": 1796281072911.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_vase_sd_shadow.png.meta": {
-      "time": 1796281072911.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\house_step.png.meta": {
-      "time": 1796281072912.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\house_step_sd_shadow.png.meta": {
-      "time": 1796281072912.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\lamp.png.meta": {
-      "time": 1796281072912.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\lamp_sd_shadow.png.meta": {
-      "time": 1796281072912.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\Laptop.png.meta": {
-      "time": 1796281072908.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\Laptop_sd_shadow.png.meta": {
-      "time": 1796281072908.7004
-    },
-    "3.Sprites\\Ply62\\sprites\\p1.png.meta": {
-      "time": 1796281072913.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\p2.png.meta": {
-      "time": 1796272526466.7493
-    },
-    "3.Sprites\\Ply62\\sprites\\p3.png.meta": {
-      "time": 1796272526466.7493
-    },
-    "3.Sprites\\Ply62\\sprites\\pattern.png.meta": {
-      "time": 1796272526467.7498
-    },
-    "3.Sprites\\Ply62\\sprites\\Pillow.png.meta": {
-      "time": 1796272526369.9724
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed.png.meta": {
-      "time": 1796272526467.7498
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_3.png.meta": {
-      "time": 1796281072913.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_3_sd_shadow.png.meta": {
-      "time": 1796281072913.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_sd_shadow.png.meta": {
-      "time": 1796272526468.7493
-    },
-    "3.Sprites\\Ply62\\sprites\\Pillow_sd_shadow.png.meta": {
-      "time": 1796272526369.9724
-    },
-    "3.Sprites\\Ply62\\sprites\\Pot.png.meta": {
-      "time": 1796272526371.0059
-    },
-    "3.Sprites\\Ply62\\sprites\\pot2.png.meta": {
-      "time": 1796272526468.7493
-    },
-    "3.Sprites\\Ply62\\sprites\\Pot_sd_shadow.png.meta": {
-      "time": 1796272526371.0059
-    },
-    "3.Sprites\\Ply62\\sprites\\sandal.png.meta": {
-      "time": 1796281072913.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\sandal_sd_shadow.png.meta": {
-      "time": 1796281072914.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\stairs.png.meta": {
-      "time": 1796281072914.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\stairs_copy_shadow.png.meta": {
-      "time": 1796281072914.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\Table.png.meta": {
-      "time": 1796272526432.0183
-    },
-    "3.Sprites\\Ply62\\sprites\\Table_sd_shadow.png.meta": {
-      "time": 1796272526433.022
-    },
-    "3.Sprites\\Ply62\\sprites\\tennis.png.meta": {
-      "time": 1796281072914.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\tennis_sd_shadow.png.meta": {
-      "time": 1796281072915.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\Tree.png.meta": {
-      "time": 1796272526434.3333
-    },
-    "3.Sprites\\Ply62\\sprites\\Tree_sd_shadow.png.meta": {
-      "time": 1796272526434.3333
-    },
-    "3.Sprites\\Ply62\\sprites\\wall.png.meta": {
-      "time": 1796272526472.7488
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_2.png.meta": {
-      "time": 1796272526473.7488
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_2_sd_shadow.png.meta": {
-      "time": 1796272526475.257
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_1.png.meta": {
-      "time": 1796281072915.7002
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_1_sd_shadow.png.meta": {
-      "time": 1796281072916.2048
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_2.png.meta": {
-      "time": 1796281072916.2048
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_2_sd_shadow.png.meta": {
-      "time": 1796281072916.2048
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_sd_shadow.png.meta": {
-      "time": 1796272526478.2688
-    },
-    "3.Sprites\\Ply62\\sprites\\Water.png.meta": {
-      "time": 1796272526435.3396
-    },
-    "3.Sprites\\Ply62\\sprites\\Window.png.meta": {
-      "time": 1796272526436.4363
-    },
-    "3.Sprites\\Ply62\\sprites\\Window_sd_shadow.png.meta": {
-      "time": 1796272526436.4363
-    },
-    "3.Sprites\\Ply62\\sprites\\window_sill.png.meta": {
-      "time": 1796272526478.2688
-    },
-    "3.Sprites\\Ply62\\sprites\\window_sill__sd_shadow.png.meta": {
-      "time": 1796272526478.2688
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.atlas.txt.meta": {
-      "time": 1796272525969.2698
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.json.meta": {
-      "time": 1796272525969.2698
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.png.meta": {
-      "time": 1796272525970.2708
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.atlas.txt.meta": {
-      "time": 1796272525970.2708
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.json.meta": {
-      "time": 1796272525971.27
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.png.meta": {
-      "time": 1796272526036.734
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.atlas.txt.meta": {
-      "time": 1796272526037.7349
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.json.meta": {
-      "time": 1796272526037.7349
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.png.meta": {
-      "time": 1796272526038.7341
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.atlas.txt.meta": {
-      "time": 1796272526101.3777
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.json.meta": {
-      "time": 1796272526101.3777
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.png.meta": {
-      "time": 1796272526165.3298
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.atlas.txt.meta": {
-      "time": 1796272526165.837
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.json.meta": {
-      "time": 1796272526165.837
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.png.meta": {
-      "time": 1796272526167.3433
-    },
     "4.Sounds\\dog_sfx_wang.mp3": {
       "time": 1796272526479.2693,
       "uuid": "5f9d985d-4051-4373-92e7-9471f3fce451"
-    },
-    "3.Sprites\\Ply62\\sprites\\50%tile_lv014.png": {
-      "time": 1796273277067.4236,
-      "uuid": "d813de21-cc8a-43f6-8e51-28ad7788fe7d"
-    },
-    "3.Sprites\\Ply62\\Level591_Ply62.json": {
-      "time": 1796272525904.4482,
-      "uuid": "a003035d-9293-4be4-971f-fc65a7d6c400"
-    },
-    "3.Sprites\\Ply62\\sprites\\balloon_1.png": {
-      "time": 1796272526436.4363,
-      "uuid": "15bfc1c5-0c83-410e-8ae3-80878e740b2b"
-    },
-    "3.Sprites\\Ply62\\sprites\\balloon_2.png": {
-      "time": 1796272526437.444,
-      "uuid": "cc2763a2-8799-47be-97a4-77a04a2c38c6"
-    },
-    "3.Sprites\\Ply62\\sprites\\basket.png": {
-      "time": 1796272526437.444,
-      "uuid": "7cfc06a5-ea2b-48f2-96e7-9eaec09945fa"
-    },
-    "3.Sprites\\Ply62\\Preview591.png": {
-      "time": 1796272525906.6304,
-      "uuid": "b37f0a39-55a1-4897-8516-24405e98d7fb"
-    },
-    "3.Sprites\\Ply62\\sprites\\basket_sd_shadow.png": {
-      "time": 1796272526437.444,
-      "uuid": "17c1f5b6-6eeb-42e5-9f5e-a1fc586e678a"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bed.png": {
-      "time": 1796272526167.8462,
-      "uuid": "214c8f21-ec0d-46b7-8ef2-6c8faed15e8c"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bed_sd_shadow.png": {
-      "time": 1796272526168.8494,
-      "uuid": "948a6020-4a97-43ce-8395-9161587ed92e"
-    },
-    "3.Sprites\\Ply62\\sprites\\Board.png": {
-      "time": 1796272526175.8894,
-      "uuid": "2f3ec546-ee1c-4d00-8b07-7debcf84c0d0"
-    },
-    "3.Sprites\\Ply62\\sprites\\blanket_sd_shadow.png": {
-      "time": 1796272526438.6506,
-      "uuid": "ac712de8-3084-4bf8-ba00-b58405d4ac35"
-    },
-    "3.Sprites\\Ply62\\sprites\\blanket.png": {
-      "time": 1796272526438.6506,
-      "uuid": "4897f47b-6f15-4592-a0a9-1e012bb8ba35"
-    },
-    "3.Sprites\\Ply62\\sprites\\Board_sd_shadow.png": {
-      "time": 1796272526175.8894,
-      "uuid": "de4899ca-c76c-4ea8-b874-60da0b80a76f"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bone_carpet.png": {
-      "time": 1796272526175.8894,
-      "uuid": "7703b4ab-a15e-45fb-9d95-96db99fe8839"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bone_carpet_sd_shadow.png": {
-      "time": 1796272526176.8936,
-      "uuid": "b331b554-fe60-4069-a004-11159d30bfc8"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book4.png": {
-      "time": 1796272526176.8936,
-      "uuid": "d5f1b3bf-8c55-4feb-a809-ffe56ba5035d"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book4_sd_shadow.png": {
-      "time": 1796272526177.3977,
-      "uuid": "18394f34-5cb8-49dc-85d6-32f6c9723759"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_1_sd_shadow.png": {
-      "time": 1796272526177.9004,
-      "uuid": "ad89350d-a87b-4f35-bfe8-a9b8394fbbb7"
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_2-1.png": {
-      "time": 1796272526439.6558,
-      "uuid": "f8f4a40a-1f2a-40fc-af83-f7ffccd7ae2b"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_1.png": {
-      "time": 1796272526177.3977,
-      "uuid": "67155734-d8ad-472a-a44c-23c11396d6bd"
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_sd_shadow.png": {
-      "time": 1796272526440.9216,
-      "uuid": "fa476604-5765-4dd3-b243-fe874ea28cd9"
-    },
-    "3.Sprites\\Ply62\\sprites\\bookcase_2_full.png": {
-      "time": 1796272526440.9216,
-      "uuid": "e4002f4f-95e6-437a-9aa8-8700e1ebb6a4"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_1_sd_shadow.png": {
-      "time": 1796272526178.9036,
-      "uuid": "37205d58-5057-4d59-a4b4-5d33868759a8"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_2_sd_shadow.png": {
-      "time": 1796272526177.9004,
-      "uuid": "d04842ec-4029-4f3c-a5f9-596d7a69ef39"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_1.png": {
-      "time": 1796272526177.9004,
-      "uuid": "ed8461f3-c29f-452d-a7bc-6a3abe7a4639"
-    },
-    "3.Sprites\\Ply62\\sprites\\Book_2.png": {
-      "time": 1796272526177.9004,
-      "uuid": "0fad3e6c-623b-404c-9d09-ddc509ee23d4"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_2.png": {
-      "time": 1796272526178.9036,
-      "uuid": "6325c6c2-a954-4870-a45b-d08ee2c262e6"
-    },
-    "3.Sprites\\Ply62\\sprites\\Bowl_2_sd_shadow.png": {
-      "time": 1796272526178.9036,
-      "uuid": "bf205aeb-882b-4290-be7a-0cbfebb8e3ea"
-    },
-    "3.Sprites\\Ply62\\sprites\\Carpet_sd_shadow.png": {
-      "time": 1796272526239.9895,
-      "uuid": "201cbc46-33fb-4351-8a92-152f31e79f45"
-    },
-    "3.Sprites\\Ply62\\sprites\\Carpet.png": {
-      "time": 1796272526238.7144,
-      "uuid": "367fde92-d0f6-437d-af25-0c06645dd700"
-    },
-    "3.Sprites\\Ply62\\sprites\\Cat.png": {
-      "time": 1796272526239.9895,
-      "uuid": "a765ce45-1479-4796-a9c5-79ee3d6e04e3"
-    },
-    "3.Sprites\\Ply62\\sprites\\Cat_sd_shadow.png": {
-      "time": 1796272526239.9895,
-      "uuid": "26c48cf5-5691-4316-ac7b-dc1a941c1ea8"
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_1.png": {
-      "time": 1796272526240.9944,
-      "uuid": "a4f53501-5da1-43a9-9111-0a21f28450a7"
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_3.png": {
-      "time": 1796272526242.4138,
-      "uuid": "fb149b03-a498-4e0d-a57d-20724afd0f13"
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_2.png": {
-      "time": 1796272526240.9944,
-      "uuid": "f840eac7-a167-47a1-9e8f-d76b6c81c2b2"
-    },
-    "3.Sprites\\Ply62\\sprites\\chair_full.png": {
-      "time": 1796272526441.9297,
-      "uuid": "0573ed6f-6dbc-4712-a920-ddb14cfbe6cf"
-    },
-    "3.Sprites\\Ply62\\sprites\\Chair_sd_shadow.png": {
-      "time": 1796272526242.4138,
-      "uuid": "0d11235d-d6d4-41bf-9090-0707231c3a19"
-    },
-    "3.Sprites\\Ply62\\sprites\\Clock.png": {
-      "time": 1796272526303.7969,
-      "uuid": "5261119b-1cc2-4763-9061-6ee81c9b6f5d"
-    },
-    "3.Sprites\\Ply62\\sprites\\combo_mouse_pen.png": {
-      "time": 1796272526441.9297,
-      "uuid": "5091206a-3a68-4089-a88f-57a687b62f62"
-    },
-    "3.Sprites\\Ply62\\sprites\\Clock_copy_shadow.png": {
-      "time": 1796272526303.7969,
-      "uuid": "58d2c5be-7ee9-439e-920d-849fc7ed47da"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_1.png": {
-      "time": 1796272526441.9297,
-      "uuid": "1bf71fde-814c-48ea-9f4e-6bc2cb06cd5a"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_1_sd_shadow.png": {
-      "time": 1796272526443.7058,
-      "uuid": "62aedb4a-1d79-4677-a36c-a66124ba348c"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_2_sd_shadow.png": {
-      "time": 1796272526444.7107,
-      "uuid": "b354adb1-59c4-4f7a-9506-e3acf21f2f0d"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_2.png": {
-      "time": 1796272526443.7058,
-      "uuid": "406285b4-fa15-456b-8862-8324ee6696d4"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_rod_sd_shadow.png": {
-      "time": 1796272526445.2144,
-      "uuid": "00714653-9116-454f-9aa5-101b4842f443"
-    },
-    "3.Sprites\\Ply62\\sprites\\curtain_rod.png": {
-      "time": 1796272526444.7107,
-      "uuid": "03d74e98-7d51-489c-8cb4-c42ada7a7896"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_1.png": {
-      "time": 1796272526303.7969,
-      "uuid": "385b9483-473c-4cca-8a05-ed8f7e914c00"
-    },
-    "3.Sprites\\Ply62\\sprites\\dog_1_sd_shadow.png": {
-      "time": 1796272526445.2144,
-      "uuid": "0e221ad5-e50b-4b1c-9429-1e1cdb416e8a"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_2.png": {
-      "time": 1796272526305.2993,
-      "uuid": "603f09c6-4fca-4785-85db-9d9f65ba1e03"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_chair_sd_shadow.png": {
-      "time": 1796272526306.304,
-      "uuid": "ccce7c34-46b0-46de-be1f-e23a840439ba"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_2_copy_shadow.png": {
-      "time": 1796272526305.2993,
-      "uuid": "f78f2da5-ef3b-4fb0-8dae-15fdcc325249"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_chair.png": {
-      "time": 1796272526306.304,
-      "uuid": "68ee994b-7b30-461b-9378-4fc0dbc4f726"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_home_sd_shadow.png": {
-      "time": 1796272526308.31,
-      "uuid": "5f6ed7cd-f621-4d80-ada3-a468a5bd7405"
-    },
-    "3.Sprites\\Ply62\\sprites\\Dog_home.png": {
-      "time": 1796272526306.304,
-      "uuid": "4a62ec54-6fee-4251-971e-c4abdbf0ec3d"
-    },
-    "3.Sprites\\Ply62\\sprites\\Elephan.png": {
-      "time": 1796272526367.9702,
-      "uuid": "e10e9b42-9157-4bff-9f69-fcf868b54a93"
-    },
-    "3.Sprites\\Ply62\\sprites\\Elephan_sd_shadow.png": {
-      "time": 1796272526368.9707,
-      "uuid": "884826e4-1e22-45a8-ac7a-fea08634593e"
-    },
-    "3.Sprites\\Ply62\\sprites\\flag.png": {
-      "time": 1796272526445.717,
-      "uuid": "8e00d735-ba0a-4daf-b5a1-3a6650cab945"
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_pillow_sd_shadow.png": {
-      "time": 1796272526463.2437,
-      "uuid": "10ae600a-b093-4348-8478-d2b4855c0c0e"
-    },
-    "3.Sprites\\Ply62\\sprites\\flag_copy_shadow.png": {
-      "time": 1796272526445.717,
-      "uuid": "936a893e-f3f5-41eb-8c25-3e2deb9fcffb"
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_vase.png": {
-      "time": 1796272526464.2434,
-      "uuid": "c9f6ade2-7413-4b3c-b7ac-9647eb1f9141"
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_pillow.png": {
-      "time": 1796272526463.2437,
-      "uuid": "f49441b2-c915-4901-9b27-413c3c03e5cc"
-    },
-    "3.Sprites\\Ply62\\sprites\\flower_vase_sd_shadow.png": {
-      "time": 1796272526464.2434,
-      "uuid": "8f62b9f0-94fb-464c-8912-54909f2f2676"
-    },
-    "3.Sprites\\Ply62\\sprites\\house_step.png": {
-      "time": 1796272526464.2434,
-      "uuid": "8a19b931-3628-40fc-b693-2f78f82616a0"
-    },
-    "3.Sprites\\Ply62\\sprites\\lamp_sd_shadow.png": {
-      "time": 1796272526465.748,
-      "uuid": "d263d8f4-a572-46f9-b8a2-c097dc731fd8"
-    },
-    "3.Sprites\\Ply62\\sprites\\house_step_sd_shadow.png": {
-      "time": 1796272526465.244,
-      "uuid": "dc4c0966-a9ae-4ca1-b28f-c3815e2a9b86"
-    },
-    "3.Sprites\\Ply62\\sprites\\lamp.png": {
-      "time": 1796272526465.244,
-      "uuid": "83b7cdf3-90af-4b3e-a8c3-1572428e751e"
-    },
-    "3.Sprites\\Ply62\\sprites\\Laptop.png": {
-      "time": 1796272526368.9707,
-      "uuid": "9065b906-12d2-4ebb-a3c7-974c0a73441c"
-    },
-    "3.Sprites\\Ply62\\sprites\\Laptop_sd_shadow.png": {
-      "time": 1796272526369.9724,
-      "uuid": "3c62b4ad-0e6e-4483-8b71-2d9f6149aff3"
-    },
-    "3.Sprites\\Ply62\\sprites\\p2.png": {
-      "time": 1796272526466.7493,
-      "uuid": "4faea327-7237-4dda-bfbf-6c1098f776fe"
-    },
-    "3.Sprites\\Ply62\\sprites\\p3.png": {
-      "time": 1796272526466.7493,
-      "uuid": "8caac5ab-d1d6-4a40-8675-aeaa35c1b0ec"
-    },
-    "3.Sprites\\Ply62\\sprites\\p1.png": {
-      "time": 1796272526465.748,
-      "uuid": "e1839232-0d6b-4d08-a399-9cf6fefdf02d"
-    },
-    "3.Sprites\\Ply62\\sprites\\pattern.png": {
-      "time": 1796272526466.7493,
-      "uuid": "997bbfb0-4177-4239-9590-e2628333dfe2"
-    },
-    "3.Sprites\\Ply62\\sprites\\Pillow.png": {
-      "time": 1796272526369.9724,
-      "uuid": "3573249d-04b0-4998-9488-f5b8c1b641ca"
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed.png": {
-      "time": 1796272526467.7498,
-      "uuid": "f22507f2-07f9-4a02-9701-f2317477e425"
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_3.png": {
-      "time": 1796272526467.7498,
-      "uuid": "0f3e4967-1116-4e87-8c67-039d96f50bc1"
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_3_sd_shadow.png": {
-      "time": 1796272526467.7498,
-      "uuid": "ecf18aa6-4852-4b43-9f38-2f87b01a403b"
-    },
-    "3.Sprites\\Ply62\\sprites\\pillow_bed_sd_shadow.png": {
-      "time": 1796272526468.7493,
-      "uuid": "181a576a-414e-46ae-a57e-7ac4caf74c04"
-    },
-    "3.Sprites\\Ply62\\sprites\\Pillow_sd_shadow.png": {
-      "time": 1796272526369.9724,
-      "uuid": "2f09136d-7178-418a-95b6-137be0ee943f"
-    },
-    "3.Sprites\\Ply62\\sprites\\Pot.png": {
-      "time": 1796272526369.9724,
-      "uuid": "463545d3-7cd0-449f-b8e3-78a1fe83029f"
-    },
-    "3.Sprites\\Ply62\\sprites\\Pot_sd_shadow.png": {
-      "time": 1796272526371.0059,
-      "uuid": "e42a6863-3596-443f-8a27-dc1c47ff0042"
-    },
-    "3.Sprites\\Ply62\\sprites\\pot2.png": {
-      "time": 1796272526468.7493,
-      "uuid": "6ece69a5-96b6-4e6a-9295-131ef0aa5e71"
-    },
-    "3.Sprites\\Ply62\\sprites\\sandal.png": {
-      "time": 1796272526468.7493,
-      "uuid": "b7b1a938-2b9c-4beb-92c5-525bae8a01d4"
-    },
-    "3.Sprites\\Ply62\\sprites\\stairs.png": {
-      "time": 1796272526469.749,
-      "uuid": "e68ada67-22d3-4de4-be49-f22256fe2138"
-    },
-    "3.Sprites\\Ply62\\sprites\\stairs_copy_shadow.png": {
-      "time": 1796272526469.749,
-      "uuid": "aa3cb042-84d2-46bf-b191-6c7ec1131601"
-    },
-    "3.Sprites\\Ply62\\sprites\\sandal_sd_shadow.png": {
-      "time": 1796272526468.7493,
-      "uuid": "5b87ec87-ff5b-4ae7-9785-23c7f68cc512"
-    },
-    "3.Sprites\\Ply62\\sprites\\Table_sd_shadow.png": {
-      "time": 1796272526433.022,
-      "uuid": "2204b804-feae-4f96-a4e8-2763f5466ead"
-    },
-    "3.Sprites\\Ply62\\sprites\\Table.png": {
-      "time": 1796272526372.009,
-      "uuid": "2254445e-ad9e-4893-aff2-4673afa20ca8"
-    },
-    "3.Sprites\\Ply62\\sprites\\tennis.png": {
-      "time": 1796272526469.749,
-      "uuid": "71f78dba-5dc9-4f03-899e-cde3d6f0a3ae"
-    },
-    "3.Sprites\\Ply62\\sprites\\tennis_sd_shadow.png": {
-      "time": 1796272526469.749,
-      "uuid": "6cc796b8-bb88-4af4-970a-6189bdb72435"
-    },
-    "3.Sprites\\Ply62\\sprites\\Tree_sd_shadow.png": {
-      "time": 1796272526434.3333,
-      "uuid": "b517e56f-60c0-44af-83dc-d2015bfed569"
-    },
-    "3.Sprites\\Ply62\\sprites\\Tree.png": {
-      "time": 1796272526434.3333,
-      "uuid": "7ee499c6-b9f9-4f7e-9ccc-192f6bce43dd"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall.png": {
-      "time": 1796272526472.7488,
-      "uuid": "2c89a509-b010-4c1b-acd0-87ef5af21691"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_1.png": {
-      "time": 1796272526476.264,
-      "uuid": "6a1d6fc6-5c03-4869-b03a-32c27b095f6f"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_1_sd_shadow.png": {
-      "time": 1796272526476.264,
-      "uuid": "65afb34c-7626-4cf6-afa3-985859cbe3e2"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_2_sd_shadow.png": {
-      "time": 1796272526475.257,
-      "uuid": "5177be48-6822-43ae-a4cb-7f8fb24bd9b8"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_2.png": {
-      "time": 1796272526473.7488,
-      "uuid": "8747273f-5f83-4672-8df5-e4f530f49b5a"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_2.png": {
-      "time": 1796272526477.264,
-      "uuid": "b25ebcff-ddba-4a15-8f2d-7c0057d65cb8"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_hangings_2_sd_shadow.png": {
-      "time": 1796272526477.264,
-      "uuid": "f9611645-e1ca-4b71-8894-e9f7d55101d8"
-    },
-    "3.Sprites\\Ply62\\sprites\\Window.png": {
-      "time": 1796272526436.4363,
-      "uuid": "0f41d720-e278-41db-981b-026cdeba7fa5"
-    },
-    "3.Sprites\\Ply62\\sprites\\Water.png": {
-      "time": 1796272526435.3396,
-      "uuid": "ba888851-ea6c-4c20-9f0b-34be333d5aa6"
-    },
-    "3.Sprites\\Ply62\\sprites\\Window_sd_shadow.png": {
-      "time": 1796272526436.4363,
-      "uuid": "01c15358-a8f8-4001-9431-0d1d51a19d03"
-    },
-    "3.Sprites\\Ply62\\sprites\\window_sill.png": {
-      "time": 1796272526478.2688,
-      "uuid": "0cc4b177-a38e-43b9-9b9a-b506a4d6e416"
-    },
-    "3.Sprites\\Ply62\\sprites\\wall_sd_shadow.png": {
-      "time": 1796272526478.2688,
-      "uuid": "85fbddb5-88a5-41c7-b5b4-60555b7a81e3"
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.atlas.txt": {
-      "time": 1796272525968.27,
-      "uuid": "6afbd5ea-06cb-410c-99f4-e466f32dd1e3"
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.json": {
-      "time": 1796272525969.2698,
-      "uuid": "a7943633-e4e9-4291-ba4f-61caa525cd19"
-    },
-    "3.Sprites\\Ply62\\sprites\\window_sill__sd_shadow.png": {
-      "time": 1796272526478.2688,
-      "uuid": "c15282ac-9390-4c8b-8875-04c18ae011f2"
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.atlas.txt": {
-      "time": 1796272525970.2708,
-      "uuid": "cc68c7a2-93ed-4325-9a3d-62473fd4d190"
-    },
-    "3.Sprites\\Ply62\\Spine\\Dog2\\Char2.png": {
-      "time": 1796272525970.2708,
-      "uuid": "566743dc-e933-4433-bd5a-9de495be7519"
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.atlas.txt": {
-      "time": 1796272526037.7349,
-      "uuid": "f935f5f0-92bd-47d1-99d9-44cef7ee5862"
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.json": {
-      "time": 1796272526037.7349,
-      "uuid": "e09bb93c-e706-45db-ada9-f205d92b8388"
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.json": {
-      "time": 1796272525970.2708,
-      "uuid": "49a4830b-e442-478f-9715-92a323758213"
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.atlas.txt": {
-      "time": 1796272526100.3777,
-      "uuid": "44677371-118f-45e5-b46d-126c7b21574a"
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.json": {
-      "time": 1796272526101.3777,
-      "uuid": "c7c41382-3d16-43f5-884f-fa8389b0d946"
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.atlas.txt": {
-      "time": 1796272526165.837,
-      "uuid": "8dc1ec32-259a-497a-b39d-e7c5c421fa70"
-    },
-    "3.Sprites\\Ply62\\Spine\\Ending\\balloon 1.png": {
-      "time": 1796272525972.27,
-      "uuid": "6f37606e-bc8c-4ed1-ac26-794e94256846"
-    },
-    "3.Sprites\\Ply62\\Spine\\Flag\\flag.png": {
-      "time": 1796272526038.7341,
-      "uuid": "44f9f588-7701-4684-9380-b2d370bd438b"
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.json": {
-      "time": 1796272526165.837,
-      "uuid": "73983a9a-e6ad-4e6a-bea8-ceb316c011cc"
-    },
-    "3.Sprites\\Ply62\\Spine\\ghe treo\\caighe.png": {
-      "time": 1796273059186.8225,
-      "uuid": "4c019998-59a9-4152-b16a-5357d5b267cb"
-    },
-    "3.Sprites\\Ply62\\Spine\\rem\\rem.png": {
-      "time": 1796272526167.3433,
-      "uuid": "9d83bdcc-55f8-4b13-bb7a-ad9b3a40d3fb"
     },
     "3.Sprites\\Chung\\lua_fx.png.meta": {
       "time": 1796272546582.2102
@@ -3244,6 +2355,846 @@
     "7.Scripts\\Utils\\SpineIntroLoop.ts": {
       "time": 1796281262481.6018,
       "uuid": "6450e40c-2479-47b0-8fee-3a7694edd530"
+    },
+    "3.Sprites\\Ply64.meta": {
+      "time": 1796282814110.9436
+    },
+    "3.Sprites\\Ply64\\sprites.meta": {
+      "time": 1796282814110.9436
+    },
+    "3.Sprites\\Ply64\\Level2018_Scale.json.meta": {
+      "time": 1796282814129.9424
+    },
+    "3.Sprites\\Ply64\\sprites\\banan.png.meta": {
+      "time": 1796282814145.354
+    },
+    "3.Sprites\\Ply64\\sprites\\banan_sd.png.meta": {
+      "time": 1796282814142.3523
+    },
+    "3.Sprites\\Ply64\\sprites\\bangghedai.png.meta": {
+      "time": 1796282814154.3555
+    },
+    "3.Sprites\\Ply64\\sprites\\bangghedai_sd.png.meta": {
+      "time": 1796282814140.3523
+    },
+    "3.Sprites\\Ply64\\sprites\\base.png.meta": {
+      "time": 1796282814235.1538
+    },
+    "3.Sprites\\Ply64\\sprites\\bg_new.png.meta": {
+      "time": 1796282814167.3547
+    },
+    "3.Sprites\\Ply64\\sprites\\bia1.png.meta": {
+      "time": 1796282814159.3545
+    },
+    "3.Sprites\\Ply64\\sprites\\bia1_sd.png.meta": {
+      "time": 1796282814165.353
+    },
+    "3.Sprites\\Ply64\\sprites\\caybanan.png.meta": {
+      "time": 1796282814188.3496
+    },
+    "3.Sprites\\Ply64\\sprites\\caybanan_sd.png.meta": {
+      "time": 1796282814196.33
+    },
+    "3.Sprites\\Ply64\\sprites\\caycanh1.png.meta": {
+      "time": 1796282814266.158
+    },
+    "3.Sprites\\Ply64\\sprites\\caycanh1_sd.png.meta": {
+      "time": 1796282814257.1555
+    },
+    "3.Sprites\\Ply64\\sprites\\chairuoutim.png.meta": {
+      "time": 1796282814269.157
+    },
+    "3.Sprites\\Ply64\\sprites\\chairuoutim_sd.png.meta": {
+      "time": 1796282814272.154
+    },
+    "3.Sprites\\Ply64\\sprites\\chongcui.png.meta": {
+      "time": 1796282814279.1565
+    },
+    "3.Sprites\\Ply64\\sprites\\chongcui_sd.png.meta": {
+      "time": 1796282814283.382
+    },
+    "3.Sprites\\Ply64\\sprites\\cocbia1.png.meta": {
+      "time": 1796282814290.383
+    },
+    "3.Sprites\\Ply64\\sprites\\cocbia1_sd.png.meta": {
+      "time": 1796282814287.383
+    },
+    "3.Sprites\\Ply64\\sprites\\cotrangtri.png.meta": {
+      "time": 1796282814300.383
+    },
+    "3.Sprites\\Ply64\\sprites\\cotrangtri_sd.png.meta": {
+      "time": 1796282814301.3843
+    },
+    "3.Sprites\\Ply64\\sprites\\cuaso1.png.meta": {
+      "time": 1796282814317.3872
+    },
+    "3.Sprites\\Ply64\\sprites\\cuaso1_sd.png.meta": {
+      "time": 1796282814308.3828
+    },
+    "3.Sprites\\Ply64\\sprites\\cuidot.png.meta": {
+      "time": 1796282814315.3848
+    },
+    "3.Sprites\\Ply64\\sprites\\cuidot_sd.png.meta": {
+      "time": 1796282814329.3838
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1.png.meta": {
+      "time": 1796282814326.3838
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1_as.png.meta": {
+      "time": 1796282814338.3833
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1_sd.png.meta": {
+      "time": 1796282814342.3833
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2.png.meta": {
+      "time": 1796282814343.3823
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2_as.png.meta": {
+      "time": 1796282814354.382
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2_sd.png.meta": {
+      "time": 1796282814357.381
+    },
+    "3.Sprites\\Ply64\\sprites\\ganuong.png.meta": {
+      "time": 1796282814366.3894
+    },
+    "3.Sprites\\Ply64\\sprites\\ganuong_sd.png.meta": {
+      "time": 1796282814363.383
+    },
+    "3.Sprites\\Ply64\\sprites\\gauan.png.meta": {
+      "time": 1796282814373.3882
+    },
+    "3.Sprites\\Ply64\\sprites\\gauan_sd.png.meta": {
+      "time": 1796282814377.392
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean1.png.meta": {
+      "time": 1796282814381.9072
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean1_sd.png.meta": {
+      "time": 1796282814388.9075
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean2.png.meta": {
+      "time": 1796282814391.9067
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean2_sd.png.meta": {
+      "time": 1796282814393.908
+    },
+    "3.Sprites\\Ply64\\sprites\\kephongnghi.png.meta": {
+      "time": 1796282814423.4326
+    },
+    "3.Sprites\\Ply64\\sprites\\kephongnghi_sd.png.meta": {
+      "time": 1796282814431.432
+    },
+    "3.Sprites\\Ply64\\sprites\\khantraibanan.png.meta": {
+      "time": 1796282814434.4324
+    },
+    "3.Sprites\\Ply64\\sprites\\khantraibanan_sd.png.meta": {
+      "time": 1796282814433.433
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui.png.meta": {
+      "time": 1796282814440.4329
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui_sd.png.meta": {
+      "time": 1796282814456.4304
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui_top.png.meta": {
+      "time": 1796282814458.4314
+    },
+    "3.Sprites\\Ply64\\sprites\\khayganuong.png.meta": {
+      "time": 1796282814465.6284
+    },
+    "3.Sprites\\Ply64\\sprites\\khayganuong_sd.png.meta": {
+      "time": 1796282814463.6216
+    },
+    "3.Sprites\\Ply64\\sprites\\khaythitnuong.png.meta": {
+      "time": 1796282814473.6296
+    },
+    "3.Sprites\\Ply64\\sprites\\khaythitnuong_sd.png.meta": {
+      "time": 1796282814477.6287
+    },
+    "3.Sprites\\Ply64\\sprites\\khoi.png.meta": {
+      "time": 1796282814486.635
+    },
+    "3.Sprites\\Ply64\\sprites\\khunggo.png.meta": {
+      "time": 1796282814495.15
+    },
+    "3.Sprites\\Ply64\\sprites\\khunggo_sd.png.meta": {
+      "time": 1796282814491.635
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua.png.meta": {
+      "time": 1796282814504.1519
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua_sd.png.meta": {
+      "time": 1796282814506.152
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua_top.png.meta": {
+      "time": 1796282814512.6675
+    },
+    "3.Sprites\\Ply64\\sprites\\lancango.png.meta": {
+      "time": 1796282814516.667
+    },
+    "3.Sprites\\Ply64\\sprites\\lancango_sd.png.meta": {
+      "time": 1796282814522.6682
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua.png.meta": {
+      "time": 1796282814537.6692
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua_sd.png.meta": {
+      "time": 1796282814532.6677
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua_top.png.meta": {
+      "time": 1796282814541.6763
+    },
+    "3.Sprites\\Ply64\\sprites\\luato.png.meta": {
+      "time": 1796282814534.668
+    },
+    "3.Sprites\\Ply64\\sprites\\luato_as.png.meta": {
+      "time": 1796282814550.6753
+    },
+    "3.Sprites\\Ply64\\sprites\\meoan.png.meta": {
+      "time": 1796282814581.3074
+    },
+    "3.Sprites\\Ply64\\sprites\\meoan_sd.png.meta": {
+      "time": 1796282814575.3088
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1.png.meta": {
+      "time": 1796282814580.3093
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1_as.png.meta": {
+      "time": 1796282814591.3062
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1_sd.png.meta": {
+      "time": 1796282814588.3086
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2.png.meta": {
+      "time": 1796282814597.3125
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2_as.png.meta": {
+      "time": 1796282814608.8267
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2_sd.png.meta": {
+      "time": 1796282814624.283
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo3_as.png.meta": {
+      "time": 1796282814615.2834
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1.png.meta": {
+      "time": 1796282814607.8184
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1_as.png.meta": {
+      "time": 1796282814629.2852
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1_sd.png.meta": {
+      "time": 1796282814628.2854
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2.png.meta": {
+      "time": 1796282814639.284
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2_as.png.meta": {
+      "time": 1796282814649.2854
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2_sd.png.meta": {
+      "time": 1796282814644.2837
+    },
+    "3.Sprites\\Ply64\\sprites\\nuocbanan.png.meta": {
+      "time": 1796282814647.2832
+    },
+    "3.Sprites\\Ply64\\sprites\\nuocbanan_sd.png.meta": {
+      "time": 1796282814656.2915
+    },
+    "3.Sprites\\Ply64\\sprites\\ongkhoi.png.meta": {
+      "time": 1796282814866.1528
+    },
+    "3.Sprites\\Ply64\\sprites\\ongkhoi_sd.png.meta": {
+      "time": 1796282814868.155
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem1.png.meta": {
+      "time": 1796282814957.8708
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem1_sd.png.meta": {
+      "time": 1796282814951.679
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem2.png.meta": {
+      "time": 1796282814880.1538
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem2_sd.png.meta": {
+      "time": 1796282814892.1545
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_item_2754b44e7266855d741d4280.png.meta": {
+      "time": 1796282814896.158
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_place_df540945100edf0aa1d97398.png.meta": {
+      "time": 1796282814902.1558
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_shadow_b99766c3b749399bc9793868.png.meta": {
+      "time": 1796282814914.1638
+    },
+    "3.Sprites\\Ply64\\sprites\\sach2.png.meta": {
+      "time": 1796282814911.1646
+    },
+    "3.Sprites\\Ply64\\sprites\\sach3.png.meta": {
+      "time": 1796282814929.6768
+    },
+    "3.Sprites\\Ply64\\sprites\\sanphongnghi.png.meta": {
+      "time": 1796282814947.6797
+    },
+    "3.Sprites\\Ply64\\sprites\\sanphongnghi_sd.png.meta": {
+      "time": 1796282814934.6765
+    },
+    "3.Sprites\\Ply64\\sprites\\thaman.png.meta": {
+      "time": 1796282814961.871
+    },
+    "3.Sprites\\Ply64\\sprites\\thaman_sd.png.meta": {
+      "time": 1796282814964.8718
+    },
+    "3.Sprites\\Ply64\\sprites\\thoan.png.meta": {
+      "time": 1796282814974.873
+    },
+    "3.Sprites\\Ply64\\sprites\\thoan_sd.png.meta": {
+      "time": 1796282814978.872
+    },
+    "3.Sprites\\Ply64\\sprites\\thonga.png.meta": {
+      "time": 1796282814985.8718
+    },
+    "3.Sprites\\Ply64\\sprites\\thonga_sd.png.meta": {
+      "time": 1796282814982.8708
+    },
+    "3.Sprites\\Ply64\\sprites\\thungruou.png.meta": {
+      "time": 1796282814992.9224
+    },
+    "3.Sprites\\Ply64\\sprites\\thungruou_sd.png.meta": {
+      "time": 1796282815011.9214
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh1.png.meta": {
+      "time": 1796282815007.9219
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh1_sd.png.meta": {
+      "time": 1796282815001.9207
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh2.png.meta": {
+      "time": 1796282815004.9211
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh2_sd.png.meta": {
+      "time": 1796282815018.9226
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh3.png.meta": {
+      "time": 1796282815028.9224
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh3_sd.png.meta": {
+      "time": 1796282815021.9216
+    },
+    "3.Sprites\\Ply64\\sprites\\tu.png.meta": {
+      "time": 1796282815032.9216
+    },
+    "3.Sprites\\Ply64\\sprites\\tuyetmai_1.png.meta": {
+      "time": 1796282815045.9373
+    },
+    "3.Sprites\\Ply64\\sprites\\tu_sd.png.meta": {
+      "time": 1796282815039.9238
+    },
+    "3.Sprites\\Ply64\\sprites\\vienmai.png.meta": {
+      "time": 1796282815052.0073
+    },
+    "3.Sprites\\Ply64\\sprites\\vienmai_sd.png.meta": {
+      "time": 1796282815061.525
+    },
+    "3.Sprites\\Ply64\\sprites\\xienthitnuongan.png.meta": {
+      "time": 1796282815062.5254
+    },
+    "3.Sprites\\Ply64\\sprites\\xienthitnuongan_sd.png.meta": {
+      "time": 1796282815068.5254
+    },
+    "3.Sprites\\Ply64\\sprites\\xucxich.png.meta": {
+      "time": 1796282815075.5261
+    },
+    "3.Sprites\\Ply64\\sprites\\xucxich_sd.png.meta": {
+      "time": 1796282815072.526
+    },
+    "3.Sprites\\Ply64\\sprites\\xôđá.png.meta": {
+      "time": 1796282815081.5232
+    },
+    "3.Sprites\\Ply64\\sprites\\xôđá_sd.png.meta": {
+      "time": 1796282815092.5308
+    },
+    "3.Sprites\\Ply64": {
+      "time": 1796282814037.428,
+      "uuid": "412e86e7-83a2-4dfa-9045-55ed9822122d"
+    },
+    "3.Sprites\\Ply64\\sprites": {
+      "time": 1796282814096.9453,
+      "uuid": "a898be8c-6f0c-477c-8c77-0804b8917e11"
+    },
+    "3.Sprites\\Ply64\\Level2018_Scale.json": {
+      "time": 1796282704938.1772,
+      "uuid": "4fbb27ea-65fc-49f9-b2ad-88a01dd4b54f"
+    },
+    "3.Sprites\\Ply64\\sprites\\bangghedai_sd.png": {
+      "time": 1791341598563.453,
+      "uuid": "e34e792f-3309-485e-a9a3-52563d6327b7"
+    },
+    "3.Sprites\\Ply64\\sprites\\banan_sd.png": {
+      "time": 1791341598562.464,
+      "uuid": "8b112ac4-a25a-4c00-a469-93273890abb3"
+    },
+    "3.Sprites\\Ply64\\sprites\\banan.png": {
+      "time": 1791341598561.448,
+      "uuid": "99a41bce-192d-4b1f-afb9-1e9590da1022"
+    },
+    "3.Sprites\\Ply64\\sprites\\bangghedai.png": {
+      "time": 1791341598562.464,
+      "uuid": "ff800327-9de5-4484-b216-2477d1d9e4f2"
+    },
+    "3.Sprites\\Ply64\\sprites\\bia1.png": {
+      "time": 1791341598579.1345,
+      "uuid": "5e58fcbc-9ab2-4740-b52f-d0d411fc34ad"
+    },
+    "3.Sprites\\Ply64\\sprites\\bia1_sd.png": {
+      "time": 1791341598579.1345,
+      "uuid": "526e38f2-9375-4193-ac1c-58142f42e01e"
+    },
+    "3.Sprites\\Ply64\\sprites\\bg_new.png": {
+      "time": 1791341598535.3154,
+      "uuid": "2d299cd3-3c95-4854-8cca-a9d1a9abbe67"
+    },
+    "3.Sprites\\Ply64\\sprites\\caybanan.png": {
+      "time": 1791341598597.9158,
+      "uuid": "4816e1b5-3ec4-4823-988e-a36445264f08"
+    },
+    "3.Sprites\\Ply64\\sprites\\caybanan_sd.png": {
+      "time": 1791341598598.902,
+      "uuid": "9724823c-c41c-458d-b227-3af98b472bd3"
+    },
+    "3.Sprites\\Ply64\\sprites\\base.png": {
+      "time": 1791341598496.4065,
+      "uuid": "50e838a7-7d0f-4e5b-aaa5-a677e52757cd"
+    },
+    "3.Sprites\\Ply64\\sprites\\caycanh1_sd.png": {
+      "time": 1791341598603.4102,
+      "uuid": "5b8d2821-bb22-42f7-9ce3-d0054f4d3824"
+    },
+    "3.Sprites\\Ply64\\sprites\\caycanh1.png": {
+      "time": 1791341598602.4084,
+      "uuid": "df6702ae-8255-4583-b1ff-9a5b4347b981"
+    },
+    "3.Sprites\\Ply64\\sprites\\chairuoutim.png": {
+      "time": 1791341598612.1262,
+      "uuid": "ee664314-0747-4181-9220-878a31bcc8bc"
+    },
+    "3.Sprites\\Ply64\\sprites\\chairuoutim_sd.png": {
+      "time": 1791341598612.1262,
+      "uuid": "545a869e-cca6-4d7e-bdf3-6ce68440217d"
+    },
+    "3.Sprites\\Ply64\\sprites\\chongcui.png": {
+      "time": 1791341598618.137,
+      "uuid": "c4a4d6fa-afbe-445a-adc4-c885246668ef"
+    },
+    "3.Sprites\\Ply64\\sprites\\chongcui_sd.png": {
+      "time": 1791341598619.1467,
+      "uuid": "db661349-92d3-40d7-9b8d-31462fd41af0"
+    },
+    "3.Sprites\\Ply64\\sprites\\cocbia1_sd.png": {
+      "time": 1791341598620.139,
+      "uuid": "2d08e470-2528-47dc-8490-a4173772a44b"
+    },
+    "3.Sprites\\Ply64\\sprites\\cocbia1.png": {
+      "time": 1791341598620.139,
+      "uuid": "2f63cfbc-7da2-4927-9d9c-6185e8f3e32f"
+    },
+    "3.Sprites\\Ply64\\sprites\\cotrangtri.png": {
+      "time": 1791341598632.4417,
+      "uuid": "4badb981-3dd7-48e7-8841-b13f555fb972"
+    },
+    "3.Sprites\\Ply64\\sprites\\cotrangtri_sd.png": {
+      "time": 1791341598632.4417,
+      "uuid": "e371b56c-9f31-4e6e-ac77-f9848f67303b"
+    },
+    "3.Sprites\\Ply64\\sprites\\cuaso1_sd.png": {
+      "time": 1791341598634.4414,
+      "uuid": "67a88e6f-941b-4fa3-88dd-d12eee1f1e8a"
+    },
+    "3.Sprites\\Ply64\\sprites\\cuidot.png": {
+      "time": 1791341598636.441,
+      "uuid": "a0b8626f-36c4-400a-b2e0-c886e14a50cc"
+    },
+    "3.Sprites\\Ply64\\sprites\\cuaso1.png": {
+      "time": 1791341598634.4414,
+      "uuid": "5b8b6338-b8e2-4b9e-b65b-e46be00371e3"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1.png": {
+      "time": 1791341598642.632,
+      "uuid": "5fa58cd3-98fe-4ec6-99fe-5004cd5cb8b2"
+    },
+    "3.Sprites\\Ply64\\sprites\\cuidot_sd.png": {
+      "time": 1791341598637.4414,
+      "uuid": "7d4b896f-328d-483d-9925-35ea2a74502d"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1_as.png": {
+      "time": 1791341598643.6309,
+      "uuid": "e48eea3d-57d7-427e-a320-9408c6cb3173"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden1_sd.png": {
+      "time": 1791341598645.632,
+      "uuid": "7929bd93-7f9c-439c-88e4-44fd0282b67d"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2.png": {
+      "time": 1791341598645.632,
+      "uuid": "6de24eb8-8dfa-4c2d-b978-3a126e83ec12"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2_as.png": {
+      "time": 1791341598646.6328,
+      "uuid": "e4af10c5-3f99-46b2-b6db-92438aa91163"
+    },
+    "3.Sprites\\Ply64\\sprites\\dayden2_sd.png": {
+      "time": 1791341598671.774,
+      "uuid": "30929e2b-edba-438e-9a8c-44aaeea7554f"
+    },
+    "3.Sprites\\Ply64\\sprites\\ganuong_sd.png": {
+      "time": 1791341598676.8477,
+      "uuid": "36b3b84f-2c7a-46d6-ad22-9f1e572bc943"
+    },
+    "3.Sprites\\Ply64\\sprites\\ganuong.png": {
+      "time": 1791341598676.8477,
+      "uuid": "86167839-adc3-4202-a188-fef4ea185465"
+    },
+    "3.Sprites\\Ply64\\sprites\\gauan.png": {
+      "time": 1791341598677.8506,
+      "uuid": "58cbee9b-4eec-4009-8b90-a3b24dfd657a"
+    },
+    "3.Sprites\\Ply64\\sprites\\gauan_sd.png": {
+      "time": 1791341598677.8506,
+      "uuid": "5b0f4060-9d46-42b5-aac7-20a6703b9711"
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean1.png": {
+      "time": 1791341598681.3555,
+      "uuid": "0b45fbf9-a5df-4392-b513-2ea91f8f99c4"
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean1_sd.png": {
+      "time": 1791341598681.3555,
+      "uuid": "25a200f3-1459-49f2-bbad-1a51e86ed04c"
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean2.png": {
+      "time": 1791341598682.3599,
+      "uuid": "403d49d0-b73c-4793-92ca-849060781a3f"
+    },
+    "3.Sprites\\Ply64\\sprites\\ghean2_sd.png": {
+      "time": 1791341598682.3599,
+      "uuid": "cfbf3b60-90a7-4166-afc2-360d72d27bf0"
+    },
+    "3.Sprites\\Ply64\\sprites\\kephongnghi.png": {
+      "time": 1791341598703.8923,
+      "uuid": "b6236b8d-2be3-420d-8c3f-7cecb706b6cb"
+    },
+    "3.Sprites\\Ply64\\sprites\\kephongnghi_sd.png": {
+      "time": 1791341598703.8923,
+      "uuid": "c1b1d833-9408-4985-b6c0-253ca9f4a53e"
+    },
+    "3.Sprites\\Ply64\\sprites\\khantraibanan_sd.png": {
+      "time": 1791341598704.892,
+      "uuid": "6df61f6a-e288-44ed-91ca-bb54b556f6a8"
+    },
+    "3.Sprites\\Ply64\\sprites\\khantraibanan.png": {
+      "time": 1791341598704.892,
+      "uuid": "08520734-7905-4f24-a0b1-2b73c74165c3"
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui.png": {
+      "time": 1791341598708.8914,
+      "uuid": "39fab259-dc06-4d87-9247-eff9bee84415"
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui_sd.png": {
+      "time": 1791341598708.8914,
+      "uuid": "af8f7ba9-cc8b-449b-9980-587415728c84"
+    },
+    "3.Sprites\\Ply64\\sprites\\khaycui_top.png": {
+      "time": 1791341598709.8916,
+      "uuid": "398d7a82-e23c-47a6-9eeb-c2012ad84e32"
+    },
+    "3.Sprites\\Ply64\\sprites\\khayganuong_sd.png": {
+      "time": 1791341598711.954,
+      "uuid": "fb92a41c-53a1-43cb-83bd-b9504e9dc914"
+    },
+    "3.Sprites\\Ply64\\sprites\\khayganuong.png": {
+      "time": 1791341598709.8916,
+      "uuid": "e296daa0-e1dd-4b16-947c-014fe5db9083"
+    },
+    "3.Sprites\\Ply64\\sprites\\khaythitnuong.png": {
+      "time": 1791341598711.954,
+      "uuid": "3bcb089a-67f7-4701-916f-7907d49ffb35"
+    },
+    "3.Sprites\\Ply64\\sprites\\khaythitnuong_sd.png": {
+      "time": 1791341598713.664,
+      "uuid": "01f9fffc-f94f-4893-89b6-841772a42493"
+    },
+    "3.Sprites\\Ply64\\sprites\\khoi.png": {
+      "time": 1791341598713.664,
+      "uuid": "37b3cde2-b800-4264-a66d-9c5814c24438"
+    },
+    "3.Sprites\\Ply64\\sprites\\khunggo_sd.png": {
+      "time": 1791341598717.67,
+      "uuid": "9d732517-5f58-4a8b-881a-18867117f983"
+    },
+    "3.Sprites\\Ply64\\sprites\\khunggo.png": {
+      "time": 1791341598715.67,
+      "uuid": "d9aeace7-6df6-4392-8332-8a07c83c10ba"
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua.png": {
+      "time": 1791341598718.669,
+      "uuid": "d7c0f5e4-76d8-4fc1-b43d-a021c634be4f"
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua_sd.png": {
+      "time": 1791341598719.67,
+      "uuid": "f8f08de7-ed5e-4451-8d95-585115e34604"
+    },
+    "3.Sprites\\Ply64\\sprites\\khungremcua_top.png": {
+      "time": 1791341598719.67,
+      "uuid": "3b00defb-0472-4127-8a40-88fe65bc5c71"
+    },
+    "3.Sprites\\Ply64\\sprites\\lancango.png": {
+      "time": 1791341598720.671,
+      "uuid": "fafeb9f2-4f20-41e1-8794-7156ca86090a"
+    },
+    "3.Sprites\\Ply64\\sprites\\lancango_sd.png": {
+      "time": 1791341598721.6707,
+      "uuid": "b843c221-f61c-4ce3-b4de-be772f3d6c80"
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua_sd.png": {
+      "time": 1791341598545.323,
+      "uuid": "8e0f4579-c8b4-4065-a4e3-5fab7f2750ae"
+    },
+    "3.Sprites\\Ply64\\sprites\\luato.png": {
+      "time": 1791341598726.159,
+      "uuid": "4db24913-cb9a-460b-9e91-cccae067f751"
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua.png": {
+      "time": 1791341598545.323,
+      "uuid": "db2a3284-b8e3-48d5-b0d2-e8cd89d7ea20"
+    },
+    "3.Sprites\\Ply64\\sprites\\Lolua_top.png": {
+      "time": 1791341598546.325,
+      "uuid": "927a72a0-8196-4533-80e5-ab2dc1718e41"
+    },
+    "3.Sprites\\Ply64\\sprites\\luato_as.png": {
+      "time": 1791341598727.1594,
+      "uuid": "57a5b13a-dfc6-4d5a-b247-4f54a81b0d3e"
+    },
+    "3.Sprites\\Ply64\\sprites\\meoan_sd.png": {
+      "time": 1791341598729.1602,
+      "uuid": "b7a648e1-0cfc-4381-8d03-33e55fd786ca"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1.png": {
+      "time": 1791341598734.6743,
+      "uuid": "34d9eeef-1670-4778-b284-2f96bdb163c5"
+    },
+    "3.Sprites\\Ply64\\sprites\\meoan.png": {
+      "time": 1791341598729.1602,
+      "uuid": "4e814d58-431d-436b-a484-b18099a1152a"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1_sd.png": {
+      "time": 1791341598735.6743,
+      "uuid": "1273eeba-55e2-4b52-8d60-1626c4ca4ed7"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo1_as.png": {
+      "time": 1791341598735.6743,
+      "uuid": "1853785a-8f20-4114-b6bb-feaa65ceba84"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2.png": {
+      "time": 1791341598735.6743,
+      "uuid": "1df21050-4816-447e-9965-97f4161d6a31"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1.png": {
+      "time": 1791341598737.7012,
+      "uuid": "3c80608c-dbbd-4589-a7bc-21c625349601"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2_as.png": {
+      "time": 1791341598736.6755,
+      "uuid": "ab0197c9-290a-4d18-91e3-cde1e4e3824b"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo3_as.png": {
+      "time": 1791341598737.7012,
+      "uuid": "43dab385-1c3d-4db5-b5fd-62c4a2f91687"
+    },
+    "3.Sprites\\Ply64\\sprites\\nenlo2_sd.png": {
+      "time": 1791341598736.6755,
+      "uuid": "1e5ccc42-d409-4220-9c27-6d52d6cdd287"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1_sd.png": {
+      "time": 1791341598739.704,
+      "uuid": "3b3a5409-b799-42ba-8cc1-bb31c3e4c32e"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong1_as.png": {
+      "time": 1791341598738.7048,
+      "uuid": "5af53caa-2a55-4166-90a7-2d34ba1847fe"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2.png": {
+      "time": 1791341598739.704,
+      "uuid": "57551584-af07-4df3-8c5c-b9fa71a290a3"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2_sd.png": {
+      "time": 1791341598740.705,
+      "uuid": "ce8d3165-0c67-4e4a-b4e2-088aa44fa84c"
+    },
+    "3.Sprites\\Ply64\\sprites\\nuocbanan.png": {
+      "time": 1791341598743.7542,
+      "uuid": "302e3115-a713-41db-8f73-ec15eabb8f81"
+    },
+    "3.Sprites\\Ply64\\sprites\\nentuong2_as.png": {
+      "time": 1791341598739.704,
+      "uuid": "9c6bacb1-3284-4701-950e-61481cafd4be"
+    },
+    "3.Sprites\\Ply64\\sprites\\nuocbanan_sd.png": {
+      "time": 1791341598743.7542,
+      "uuid": "b20e190a-116a-43e4-9c9f-f07222463843"
+    },
+    "3.Sprites\\Ply64\\sprites\\ongkhoi.png": {
+      "time": 1791341598744.7551,
+      "uuid": "b303b645-76c5-44f3-a62e-511f4c6c7ce8"
+    },
+    "3.Sprites\\Ply64\\sprites\\ongkhoi_sd.png": {
+      "time": 1791341598744.7551,
+      "uuid": "7a466b5e-255d-40e9-92cc-6457cfdebeef"
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem2.png": {
+      "time": 1791341598552.409,
+      "uuid": "ea551197-da06-4c45-a931-92fd1396b2da"
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem2_sd.png": {
+      "time": 1791341598553.409,
+      "uuid": "da04c727-4ade-446d-bef9-767f4af72271"
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_item_2754b44e7266855d741d4280.png": {
+      "time": 1793935366809.076,
+      "uuid": "4dea8536-550e-42f4-9bfe-13de15a5acf5"
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_place_df540945100edf0aa1d97398.png": {
+      "time": 1793935366809.076,
+      "uuid": "3cfcea20-579d-46be-8a6a-aafe7be555b3"
+    },
+    "3.Sprites\\Ply64\\sprites\\sach2.png": {
+      "time": 1791341598763.7773,
+      "uuid": "223b2186-633c-401c-919a-0f3258b89266"
+    },
+    "3.Sprites\\Ply64\\sprites\\sach1_merge_shadow_b99766c3b749399bc9793868.png": {
+      "time": 1793935366810.0767,
+      "uuid": "f3dbea37-df59-4ff7-b5c3-d0507d996489"
+    },
+    "3.Sprites\\Ply64\\sprites\\sach3.png": {
+      "time": 1791341598764.7776,
+      "uuid": "9371c2ad-4132-43c5-8e3f-7201c8320907"
+    },
+    "3.Sprites\\Ply64\\sprites\\sanphongnghi_sd.png": {
+      "time": 1791341598767.7764,
+      "uuid": "8a387a38-bf5a-4194-a9e6-d610c8d31642"
+    },
+    "3.Sprites\\Ply64\\sprites\\sanphongnghi.png": {
+      "time": 1791341598767.7764,
+      "uuid": "54492db8-194e-4839-81a6-9dc20359cd26"
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem1_sd.png": {
+      "time": 1791341598552.409,
+      "uuid": "135ddb38-6657-4263-b7d1-f934f74bb4b9"
+    },
+    "3.Sprites\\Ply64\\sprites\\Rem1.png": {
+      "time": 1791341598551.3232,
+      "uuid": "d0696cbf-9047-4b0d-896b-065c528ab792"
+    },
+    "3.Sprites\\Ply64\\sprites\\thaman.png": {
+      "time": 1791341598771.7769,
+      "uuid": "6157ceb4-51aa-4aa9-be5a-9296754454d5"
+    },
+    "3.Sprites\\Ply64\\sprites\\thaman_sd.png": {
+      "time": 1791341598773.2046,
+      "uuid": "24f4f22a-8344-48cd-be1e-a0d511c306cf"
+    },
+    "3.Sprites\\Ply64\\sprites\\thoan.png": {
+      "time": 1791341598777.205,
+      "uuid": "254ccc3b-7102-4f2c-819d-85636a8855aa"
+    },
+    "3.Sprites\\Ply64\\sprites\\thoan_sd.png": {
+      "time": 1791341598777.205,
+      "uuid": "86fbc535-eeca-48bb-aa54-c6495f139713"
+    },
+    "3.Sprites\\Ply64\\sprites\\thonga_sd.png": {
+      "time": 1791341598778.2065,
+      "uuid": "7749b752-183f-4915-9227-aa735677f506"
+    },
+    "3.Sprites\\Ply64\\sprites\\thonga.png": {
+      "time": 1791341598777.205,
+      "uuid": "3bc50648-a547-490c-9fb4-a8f8cfc968cd"
+    },
+    "3.Sprites\\Ply64\\sprites\\thungruou.png": {
+      "time": 1791341598783.7212,
+      "uuid": "f1114348-6e91-4977-becc-d240da89f4c4"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh1_sd.png": {
+      "time": 1791341598785.7197,
+      "uuid": "49d7a6bb-4263-4354-99a3-ec8b0fd7a5a3"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh2.png": {
+      "time": 1791341598786.7202,
+      "uuid": "835c79e1-a9fa-4164-98a8-3f712e88b274"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh1.png": {
+      "time": 1791341598785.7197,
+      "uuid": "9c50802d-8a16-4b1d-9132-447d191e1857"
+    },
+    "3.Sprites\\Ply64\\sprites\\thungruou_sd.png": {
+      "time": 1791341598784.7222,
+      "uuid": "4d6618ad-37e5-48d4-acac-d10c3392d3f2"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh2_sd.png": {
+      "time": 1791341598786.7202,
+      "uuid": "e3edc9e2-74e6-4cef-b4f9-be4ddb1220b6"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh3_sd.png": {
+      "time": 1791341598786.7202,
+      "uuid": "01d7d785-8502-44d1-96ac-359f45f1442b"
+    },
+    "3.Sprites\\Ply64\\sprites\\tranh3.png": {
+      "time": 1791341598786.7202,
+      "uuid": "ae79afda-3a89-4582-ae81-e13444e38055"
+    },
+    "3.Sprites\\Ply64\\sprites\\tu.png": {
+      "time": 1791341598788.2751,
+      "uuid": "a3ccf166-ae76-44ab-8639-7d831938c5b3"
+    },
+    "3.Sprites\\Ply64\\sprites\\tu_sd.png": {
+      "time": 1791341598788.2751,
+      "uuid": "082c992f-eef8-45d0-95f1-200df849941b"
+    },
+    "3.Sprites\\Ply64\\sprites\\tuyetmai_1.png": {
+      "time": 1793935366807.0757,
+      "uuid": "7784418a-fd49-4882-858f-40d8f876eff6"
+    },
+    "3.Sprites\\Ply64\\sprites\\vienmai.png": {
+      "time": 1791341598804.4243,
+      "uuid": "df9f9b91-00a2-4a18-b054-6b4be354235b"
+    },
+    "3.Sprites\\Ply64\\sprites\\vienmai_sd.png": {
+      "time": 1791341598805.4253,
+      "uuid": "65b447c2-f55e-4577-a846-0bcb420255ac"
+    },
+    "3.Sprites\\Ply64\\sprites\\xienthitnuongan.png": {
+      "time": 1791341598806.4248,
+      "uuid": "65b8ae45-db26-4592-b0e6-868eea7e46da"
+    },
+    "3.Sprites\\Ply64\\sprites\\xienthitnuongan_sd.png": {
+      "time": 1791341598807.4243,
+      "uuid": "5083ee7a-9a5c-4c72-96e4-b8d03a25b14a"
+    },
+    "3.Sprites\\Ply64\\sprites\\xucxich_sd.png": {
+      "time": 1791341598809.4238,
+      "uuid": "0f272a88-00ce-4bc5-940e-f986de9e5e74"
+    },
+    "3.Sprites\\Ply64\\sprites\\xucxich.png": {
+      "time": 1791341598808.4238,
+      "uuid": "502ab82f-2bff-41c7-b137-f96c9af7a89f"
+    },
+    "3.Sprites\\Ply64\\sprites\\xôđá.png": {
+      "time": 1791341598809.4238,
+      "uuid": "58f29e8c-2e21-4bb1-82b0-ec7fa2b7ecb0"
+    },
+    "3.Sprites\\Ply64\\sprites\\xôđá_sd.png": {
+      "time": 1791341598810.4236,
+      "uuid": "f68cc6cb-a58d-4555-8c8f-ad654af02181"
     }
   },
   "missing": {}
