@@ -1,5 +1,6 @@
 import { _decorator, Component, sp, Sprite } from 'cc';
 import { ItemController } from '../MyScript/item/ItemController';
+import { SpineIntroLoop } from './SpineIntroLoop';
 
 const { ccclass, property, requireComponent } = _decorator;
 
@@ -34,8 +35,15 @@ export class SpineSlotVisibility extends Component {
     })
     hidePlacedTargetSprites = true;
 
+    @property({
+        tooltip: 'Bật: spine chỉ hiện khi TẤT CẢ item trong Rules đã ghép xong (vd chó + 2 quả bóng). '
+            + 'Trước đó mỗi item ghép xong hiện ảnh tĩnh của đích như bình thường.',
+    })
+    showWhenAllPlaced = false;
+
     private skeleton: sp.Skeleton | null = null;
     private attachmentNames = new Map<string, string>();
+    private wasAllPlaced = false;
 
     protected onLoad(): void {
         this.skeleton = this.getComponent(sp.Skeleton);
@@ -44,11 +52,20 @@ export class SpineSlotVisibility extends Component {
     protected lateUpdate(): void {
         const sk = this.skeleton;
         if (!sk || !sk.skeletonData) return;
+        const allPlaced = this.isAllPlaced();
+        if (this.showWhenAllPlaced && allPlaced && !this.wasAllPlaced) {
+            // Vừa đủ item: chạy lại anim từ đầu để spine hiện ra tự nhiên
+            const intro = this.getComponent(SpineIntroLoop);
+            if (intro) intro.play();
+            else if (sk.defaultAnimation) sk.setAnimation(0, sk.defaultAnimation, sk.loop);
+        }
+        this.wasAllPlaced = allPlaced;
         for (const rule of this.rules) {
             if (!rule.slot) continue;
             const slot = sk.findSlot(rule.slot);
             if (!slot) continue;
-            const show = !!rule.showWhenPlaced && rule.showWhenPlaced.isPlaced;
+            const show = !!rule.showWhenPlaced
+                && (this.showWhenAllPlaced ? allPlaced : rule.showWhenPlaced.isPlaced);
             const current = slot.getAttachment();
             // Spine 4.2 (wasm) của Cocos 3.8 không có slot.data.attachmentName -> nhớ tên
             // attachment lúc slot còn hiện, để hiện lại được sau khi đã ẩn.
@@ -66,5 +83,16 @@ export class SpineSlotVisibility extends Component {
                 if (sr && sr.enabled) sr.enabled = false;
             }
         }
+    }
+
+    /** Mọi item được gán trong Rules đều đã ghép xong (không có item nào -> false). */
+    private isAllPlaced(): boolean {
+        let any = false;
+        for (const rule of this.rules) {
+            if (!rule.showWhenPlaced) continue;
+            any = true;
+            if (!rule.showWhenPlaced.isPlaced) return false;
+        }
+        return any;
     }
 }
