@@ -663,6 +663,8 @@ export class ItemController extends Component implements IPointerHandler {
             this.itemGraphic.matchItemSortingOrderToTarget(target);
             this.node.setWorldRotation(target.worldRotation);
             this.itemGraphic.restoreTargetSprites();
+            // restoreTargetSprites bật lại sprite đích đã tô bóng -> đích có spine thì tắt lại ảnh tĩnh
+            this.setTargetSpineMode(target, true);
             this.placeDropShadows(target);
             // Unity: MatchItemSortingOrderToTarget — về lại order Unity (item + bóng vừa chuyển sang đích)
             ItemGraphic.setMapSorting(this.node, true);
