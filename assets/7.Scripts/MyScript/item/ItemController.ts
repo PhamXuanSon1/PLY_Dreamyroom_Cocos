@@ -73,6 +73,7 @@ export enum MaterialType {
     Ring = 40,
     // 41 = Santa (đã dùng ở nhánh V59)
     Frog = 42,
+    Dog = 43,
 }
 Enum(MaterialType);
 
