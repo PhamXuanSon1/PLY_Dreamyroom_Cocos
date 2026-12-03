@@ -28,10 +28,13 @@
       },
       {
         "__id__": 6
+      },
+      {
+        "__id__": 8
       }
     ],
     "_prefab": {
-      "__id__": 8
+      "__id__": 10
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -221,6 +224,26 @@
   {
     "__type__": "cc.CompPrefabInfo",
     "fileId": "92ak9Dhd9KCYH6mp9UqRY+"
+  },
+  {
+    "__type__": "cc.Sorting2D",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "__prefab": {
+      "__id__": 9
+    },
+    "_sortingLayer": 0,
+    "_sortingOrder": -31108,
+    "_id": ""
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "a5iD4Ug8dGK7Eu0V/ZsKWb"
   },
   {
     "__type__": "cc.PrefabInfo",
