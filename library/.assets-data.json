@@ -107919,5 +107919,36 @@
       ]
     },
     "versionCode": 1
+  },
+  "99400b56-e784-43be-98e3-207bd9b69f79": {
+    "url": "db://assets/5.Prefabs/Export",
+    "value": {},
+    "versionCode": 1
+  },
+  "c7c6e98d-689a-424a-957f-ca21d387cc89": {
+    "url": "db://assets/5.Prefabs/Export/FireWithGlow.prefab",
+    "value": {
+      "depends": [
+        "7ca7f261-c7ab-4e18-a4fe-45a1c061317e@f9941",
+        "67fd0284-cefc-4845-aa8e-b8f56f07a912"
+      ],
+      "dependScripts": [
+        "fca7f0f6-1951-4e34-b33e-f30d592f0e4b"
+      ]
+    },
+    "versionCode": 2
+  },
+  "d8ce122c-16e2-4f43-8a99-419a84464871": {
+    "url": "db://assets/5.Prefabs/Export/TransparentWindow.prefab",
+    "value": {
+      "depends": [
+        "67a88e6f-941b-4fa3-88dd-d12eee1f1e8a@f9941",
+        "5b8b6338-b8e2-4b9e-b65b-e46be00371e3@f9941"
+      ],
+      "dependScripts": [
+        "4f4e0a40-4e44-41d3-a367-2f5558e7c3c8"
+      ]
+    },
+    "versionCode": 2
   }
 }
