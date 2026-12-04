@@ -1,5 +1,5 @@
 box-ingame.png
-	size: 624, 1032
+	size: 624, 1200
 	filter: Linear, Linear
 	pma: true
 BOX-Left-body
@@ -52,6 +52,17 @@ extra-skin/cap
 	offsets: 1, 0, 159, 80
 extra-skin/cap-pink-stripe
 	bounds: 366, 442, 159, 80
+	rotate: 90
+extra-skin/BOX-red-stripe
+	bounds: 2, 1034, 161, 163
+	offsets: 16, 14, 195, 195
+	rotate: 90
+extra-skin/BOX-red-stripe1
+	bounds: 167, 1034, 162, 163
+	offsets: 17, 14, 195, 195
+	rotate: 90
+extra-skin/cap-red-stripe
+	bounds: 332, 1034, 159, 80
 	rotate: 90
 extra-skin/cap2
 	bounds: 166, 118, 158, 78

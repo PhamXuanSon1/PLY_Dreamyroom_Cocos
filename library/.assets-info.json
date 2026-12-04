@@ -34,7 +34,7 @@
       "uuid": "cd5cb729-eb3d-4740-9984-ae0a52366814"
     },
     "3.Sprites\\Chung": {
-      "time": 1796272546562.2085,
+      "time": 1796351345047.0332,
       "uuid": "9def9b2b-946d-4e03-9044-3dfbbb6ec505"
     },
     "3.Sprites\\WinCard": {
@@ -42,7 +42,7 @@
       "uuid": "d166ac61-b767-4f22-8088-9820735a74ec"
     },
     "4.Sounds\\BGM": {
-      "time": 1796114969485.941,
+      "time": 1796348838265.6553,
       "uuid": "a48afad9-cadd-4d5b-8e24-4aba907e022d"
     },
     "7.Scripts\\Gameplay": {
@@ -82,7 +82,7 @@
       "uuid": "27af36f9-2355-4eda-ad30-fd0b878d5e0c"
     },
     "8.Models\\Shaders": {
-      "time": 1795590179958.8079,
+      "time": 1796292787827.2634,
       "uuid": "9a37a11d-15e4-40db-a46e-bdc6e7ebe38f"
     },
     "8.Models\\Textures": {
@@ -118,7 +118,7 @@
       "uuid": "e924d60d-ed6c-42e1-888e-d7fd3fbf4fbf"
     },
     "7.Scripts\\MyScript\\effects": {
-      "time": 1796272462522.972,
+      "time": 1796293938960.0269,
       "uuid": "59acbb9a-95c1-4780-9edc-f7a5cce7a121"
     },
     "7.Scripts\\MyScript\\item": {
@@ -126,7 +126,7 @@
       "uuid": "bfadb7c9-2f8a-4ecc-830b-35afa8393bc8"
     },
     "7.Scripts\\MyScript\\managers": {
-      "time": 1796272462524.973,
+      "time": 1796290291377.9673,
       "uuid": "fa5ca025-9285-44c1-84f0-88241c087ac6"
     },
     "7.Scripts\\MyScript\\pipeline": {
@@ -872,7 +872,7 @@
       "uuid": "36219f24-f537-45aa-b30d-0cad073f95ba"
     },
     "4.Sounds": {
-      "time": 1796287266721.9915,
+      "time": 1796292991477.1455,
       "uuid": "5728f6d5-27c9-4801-9b4e-7d211d2831e1"
     },
     "5.Prefabs": {
@@ -900,15 +900,15 @@
       "uuid": "2cc855f1-2b70-40a2-a575-fafad4b09f35"
     },
     "0.Spines\\box-ingame.atlas.txt": {
-      "time": 1787127548780.7395,
+      "time": 1796349506182.071,
       "uuid": "bbef0538-1321-41ba-9a28-c33966eacb72"
     },
     "0.Spines\\box-ingame.json": {
-      "time": 1787127548450.8716,
+      "time": 1796349937885.526,
       "uuid": "a88d3345-f98a-41cf-9490-e39152ccb566"
     },
     "0.Spines\\box-ingame.png": {
-      "time": 1787127548779.7415,
+      "time": 1796349937884.53,
       "uuid": "570e07bf-52e6-4351-84db-e35692c95cdd"
     },
     "1.Animations\\Arrow.anim": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1796289270992.7383,
+      "time": 1796351945869.7212,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -1468,7 +1468,7 @@
       "time": 1789031320688.899
     },
     "0.Spines\\box-ingame.png.meta": {
-      "time": 1793870378896.9033
+      "time": 1796349542029.1433
     },
     "1.Animations\\OffHightlight.anim.meta": {
       "time": 1789031320685.9016
@@ -2206,7 +2206,7 @@
       "time": 1794194269130.8428
     },
     "7.Scripts\\MyScript\\managers\\MistakeHintMode.ts": {
-      "time": 1796272462523.9724,
+      "time": 1796290291090.9392,
       "uuid": "9a3b011d-235d-40b1-b99b-337ec622d50e"
     },
     "4.Sounds\\BGM\\frad - first date (mp3cut.net).mp3.meta": {
@@ -2367,7 +2367,7 @@
       "uuid": "412e86e7-83a2-4dfa-9045-55ed9822122d"
     },
     "3.Sprites\\Ply64\\sprites": {
-      "time": 1796287267323.271,
+      "time": 1796346706892.1074,
       "uuid": "a898be8c-6f0c-477c-8c77-0804b8917e11"
     },
     "3.Sprites\\Ply64\\Level2018_Scale.json.meta": {
@@ -2757,7 +2757,7 @@
       "uuid": "526e38f2-9375-4193-ac1c-58142f42e01e"
     },
     "3.Sprites\\Ply64\\sprites\\base.png": {
-      "time": 1796287266771.743,
+      "time": 1796292728354.4163,
       "uuid": "50e838a7-7d0f-4e5b-aaa5-a677e52757cd"
     },
     "3.Sprites\\Ply64\\sprites\\caybanan.png": {
@@ -3195,6 +3195,90 @@
     "3.Sprites\\Ply64\\sprites\\xôđá_sd.png": {
       "time": 1796287267323.271,
       "uuid": "f68cc6cb-a58d-4555-8c8f-ad654af02181"
+    },
+    "3.Sprites\\Chung\\TurkeyIcon.png.meta": {
+      "time": 1796290701127.311
+    },
+    "3.Sprites\\Chung\\TurkeyIcon.png": {
+      "time": 1796290687912.036,
+      "uuid": "0cfb1828-9898-443c-b1ce-472924339df1"
+    },
+    "3.Sprites\\Ply64\\sprites\\Glossy Roast Chicken Picnic Icon (1).png.meta": {
+      "time": 1796291077124.4614
+    },
+    "3.Sprites\\Ply64\\sprites\\Glossy Roast Chicken Picnic Icon (1).png": {
+      "time": 1796291075022.7317,
+      "uuid": "9873a39f-5fb1-4c9c-8e4f-e85d09da6169"
+    },
+    "7.Scripts\\MyScript\\effects\\FireGlow.ts.meta": {
+      "time": 1796291767073.0776
+    },
+    "7.Scripts\\MyScript\\effects\\FireGlow.ts": {
+      "time": 1796291764912.625,
+      "uuid": "fca7f0f6-1951-4e34-b33e-f30d592f0e4b"
+    },
+    "3.Sprites\\Chung\\fx_fire_glow.png.meta": {
+      "time": 1796291767165.337
+    },
+    "3.Sprites\\Chung\\fx_fire_glow.png": {
+      "time": 1796291747338.4026,
+      "uuid": "7ca7f261-c7ab-4e18-a4fe-45a1c061317e"
+    },
+    "4.Sounds\\Cute Kitty Monster Voice 04.mp3.meta": {
+      "time": 1796291798156.2412
+    },
+    "4.Sounds\\Cute Kitty Monster Voice 04.mp3": {
+      "time": 1796291793185.27,
+      "uuid": "a3ef0b76-9839-4ce3-b62a-ea75a60417c9"
+    },
+    "4.Sounds\\Cartoon Voice - Oops 2.mp3.meta": {
+      "time": 1796292991490.788
+    },
+    "4.Sounds\\Cartoon Voice - Oops 2.mp3": {
+      "time": 1796292975094.3433,
+      "uuid": "dd632c25-1b3b-47d3-9829-d11c087a94af"
+    },
+    "7.Scripts\\MyScript\\effects\\TransparentWindow.ts.meta": {
+      "time": 1796293422208.3032
+    },
+    "7.Scripts\\MyScript\\effects\\TransparentWindow.ts": {
+      "time": 1796293399398.275,
+      "uuid": "4f4e0a40-4e44-41d3-a367-2f5558e7c3c8"
+    },
+    "7.Scripts\\MyScript\\effects\\WindowExcludeMask.ts.meta": {
+      "time": 1796293938987.1633
+    },
+    "7.Scripts\\MyScript\\effects\\WindowExcludeMask.ts": {
+      "time": 1796293915782.1704,
+      "uuid": "66efa40d-4f66-40e3-9ef8-8876a5674f86"
+    },
+    "3.Sprites\\Ply64\\sprites\\caythong1.png.meta": {
+      "time": 1796346706909.111
+    },
+    "3.Sprites\\Ply64\\sprites\\caythong1.png": {
+      "time": 1791341598606.6228,
+      "uuid": "56f5f74e-a2e8-4fe7-8d21-2354bfda8223"
+    },
+    "4.Sounds\\BGM\\Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥 (mp3cut.net).mp3.meta": {
+      "time": 1796348838284.6746
+    },
+    "4.Sounds\\BGM\\Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥 (mp3cut.net).mp3": {
+      "time": 1796291566823.8962,
+      "uuid": "e46e297e-b696-46e1-b265-0e0a662ef8c5"
+    },
+    "3.Sprites\\Chung\\fx_fire_glow_lolua_outer.png.meta": {
+      "time": 1796351344940.7803
+    },
+    "3.Sprites\\Chung\\fx_fire_glow_lolua_outer.png": {
+      "time": 1796351323869.714,
+      "uuid": "2850be6a-52c4-49c0-9491-968277d43ec3"
+    },
+    "3.Sprites\\Chung\\fx_fire_glow_lolua_inner.png.meta": {
+      "time": 1796351795005.0815
+    },
+    "3.Sprites\\Chung\\fx_fire_glow_lolua_inner.png": {
+      "time": 1796351794718.6687,
+      "uuid": "3d767d12-6591-4b26-aa73-f8ba8809c7dc"
     }
   },
   "missing": {}

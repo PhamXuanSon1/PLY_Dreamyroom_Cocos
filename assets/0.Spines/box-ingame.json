@@ -1594,6 +1594,360 @@
 				"tape4": { "x": -88.99, "y": 99.29, "width": 81, "height": 88 }
 			}
 		}
+	},
+	{
+		"name": "default-red",
+		"attachments": {
+			"CAPA1": {
+				"plane": {
+					"name": "cap",
+					"type": "linkedmesh",
+					"color": "e07484ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "cap",
+					"type": "linkedmesh",
+					"color": "fde4dfff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CAPA2": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "cap2",
+					"color": "e07484ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "cap2",
+					"color": "fde4dfff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CapB": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "capB",
+					"color": "d96a7aff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "capB",
+					"color": "fde4dfff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CapC": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "capC",
+					"color": "d96a7aff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "capC",
+					"color": "fde4dfff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"plane3": {
+				"plane": {
+					"name": "planex",
+					"type": "linkedmesh",
+					"path": "Bot",
+					"color": "b9b9b9ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 100,
+					"height": 100
+				}
+			},
+			"plane4": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-Right-body",
+					"color": "d66574ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane5": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-Left-body",
+					"color": "bf4d5eff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane6": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-inside",
+					"color": "d9b686ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane7": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-inside",
+					"color": "957b56ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane8": {
+				"plane": {
+					"name": "planex",
+					"type": "linkedmesh",
+					"path": "inside-stuff",
+					"color": "d1b6b6ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 130,
+					"height": 130
+				}
+			},
+			"Shadow": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-shadow",
+					"color": "d98a95ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"Shadow2": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-shadow",
+					"color": "efaab3ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"tape0": {
+				"tape0": { "width": 176, "height": 168 },
+				"tape1": { "x": 7.28, "y": 14.94, "width": 189, "height": 138 },
+				"tape2": { "x": -5.1, "y": 37.06, "width": 166, "height": 96 },
+				"tape3": { "x": -31.32, "y": 74.4, "width": 112, "height": 88 },
+				"tape4": { "x": -88.99, "y": 99.29, "width": 81, "height": 88 }
+			}
+		}
+	},
+	{
+		"name": "box-red-stripe",
+		"attachments": {
+			"CAPA1": {
+				"plane": {
+					"name": "cap",
+					"type": "linkedmesh",
+					"path": "extra-skin/cap-red-stripe",
+					"skin": "box-green-stripe",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "cap",
+					"type": "linkedmesh",
+					"color": "f2c4c8ff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CAPA2": {
+				"plane": { "type": "linkedmesh", "path": "extra-skin/cap-red-stripe", "skin": "default-00", "parent": "plane", "width": 159, "height": 80 },
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "cap2",
+					"color": "f2c4c8ff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CapB": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "capB",
+					"color": "d66574ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "capB",
+					"color": "f2c4c8ff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"CapC": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "capC",
+					"color": "d66574ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 159,
+					"height": 80
+				},
+				"plane2": {
+					"name": "plane",
+					"type": "linkedmesh",
+					"path": "capC",
+					"color": "f8d0d3ff",
+					"skin": "default-00",
+					"parent": "plane2",
+					"width": 159,
+					"height": 80
+				}
+			},
+			"plane3": {
+				"plane": {
+					"name": "planex",
+					"type": "linkedmesh",
+					"path": "Bot",
+					"color": "b9b9b9ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 100,
+					"height": 100
+				}
+			},
+			"plane4": {
+				"plane": { "type": "linkedmesh", "path": "extra-skin/BOX-red-stripe1", "skin": "box-green-stripe", "parent": "plane", "width": 195, "height": 195 }
+			},
+			"plane5": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "extra-skin/BOX-red-stripe",
+					"color": "e8d6d8ff",
+					"skin": "box-green-stripe",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane6": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-inside",
+					"color": "f0b8bdff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane7": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-inside",
+					"color": "c08088ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"plane8": {
+				"plane": {
+					"name": "planex",
+					"type": "linkedmesh",
+					"path": "inside-stuff",
+					"color": "f0d6d8ff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 130,
+					"height": 130
+				}
+			},
+			"Shadow": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-shadow",
+					"color": "b0868cff",
+					"skin": "default-00",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"Shadow2": {
+				"plane": {
+					"type": "linkedmesh",
+					"path": "BOX-shadow",
+					"color": "b0868cff",
+					"skin": "box-green-stripe",
+					"parent": "plane",
+					"width": 195,
+					"height": 195
+				}
+			},
+			"tape0": {
+				"tape0": { "width": 176, "height": 168 },
+				"tape1": { "x": 7.28, "y": 14.94, "width": 189, "height": 138 },
+				"tape2": { "x": -5.1, "y": 37.06, "width": 166, "height": 96 },
+				"tape3": { "x": -31.32, "y": 74.4, "width": 112, "height": 88 },
+				"tape4": { "x": -88.99, "y": 99.29, "width": 81, "height": 88 }
+			}
+		}
 	}
 ],
 "events": {

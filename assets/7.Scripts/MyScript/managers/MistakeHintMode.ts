@@ -133,7 +133,8 @@ export class MistakeHintMode extends Component {
      * chờ âm thanh ghép của đồ đựng phát xong + revealDelay rồi nảy ra lần lượt (theo thứ tự Hierarchy).
      */
     private revealSmallItems(item: ItemController, target: Node): void {
-        const smalls = target.children.filter((c) => c.active && /(Place$|^Holder_)/.test(c.name));
+        // Bỏ qua node ánh sáng "…_asPlace" (bật cùng đích lúc ghép, không phải đồ nhỏ) -> không nảy + không phát tiếng lần 2
+        const smalls = target.children.filter((c) => c.active && /(Place$|^Holder_)/.test(c.name) && !/_asPlace$/.test(c.name));
         if (smalls.length === 0) return;
         const sounds = smalls.map((c) => this.findRevealSound(c));
         const scales = smalls.map((c) => {
