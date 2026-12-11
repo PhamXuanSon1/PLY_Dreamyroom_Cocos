@@ -1,0 +1,3934 @@
+{
+  "meta": { "K": 100, "scene": "Level923", "exportRoot": "Scale", "distancesInPx": true, "onlyNodeLinks": true, "zeroZ": true, "exportInactive": true, "ignoreInactiveInConflicts": true, "exportedAt": "2026-12-11T08:46:13" },
+  "assetMap": {
+    "908d45ed1a2863c41bf1b746d05a7e7d": "sprites/base_room",
+    "08ff2c703dc5fd248816c5a9d1d4438b": "sprites/base_room_sd",
+    "b5b43f97ff748404092e301122b3e82c": "sprites/1_floor",
+    "95c168fde9b8a2c42bbf81d429cbc3cb": "sprites/2_sign",
+    "23c5588e3126841429b0ede1011f2606": "sprites/3_note",
+    "4f0c1ce4421bbce4bb34916bb17e1265": "sprites/4_window",
+    "e366b9a68aa3c0643ae58d441c7371f7": "sprites/5_curtain",
+    "4e575873841114a49852e5ce821a890e": "sprites/6_shelf",
+    "dad72a65bb137c14a8d159530c03038f": "sprites/74_box",
+    "04d270a189d7b864ea62271ba31fe34a": "sprites/maychieu",
+    "229b47ba498e90444b49d2d7d9c24c34": "sprites/7_book",
+    "c4998ea734044ff41875621731ced424": "sprites/8_book",
+    "80cd6a3b385fbc44c95ea4b786b0087d": "sprites/9_book",
+    "45ac35d3bfe706f469be70ee0f958dce": "sprites/10_book",
+    "1fa2359142793f74aad69355fe967846": "sprites/11_carpet",
+    "2d63978118ff1d740a98d6b1f9b829a6": "sprites/12_box",
+    "a7ab8753c27b1ef46b05bfafdc3ae0c5": "sprites/13_box",
+    "f2a656f331a400546b773ae1c362deb9": "sprites/14_box",
+    "d9292cb9505d7f54f85e4e567670c8a3": "sprites/15_paper",
+    "83769d4371e969648a1d5ca424f60ba8": "sprites/16_book",
+    "c01d22244aa66174e8af56210b1815da": "sprites/17_clock",
+    "f9b1035d7bc4424469a826ba8de153ee": "sprites/18_water",
+    "20a6a0a9fb0120e44a8acd3eb384ce95": "sprites/19_cup",
+    "3c381da13e8b98c44b59cbb00544fbd9": "sprites/20_cup",
+    "aa7e3924fb34dcf42b82c5374d3f6c8c": "sprites/21_water",
+    "56c80f941dd1e914e9081788ae3179b6": "sprites/22_shelf",
+    "eb1489a5704ff44448bb9027c64dd980": "sprites/23_shelf",
+    "a32511b4360f79e45af5d430731a8da7": "sprites/24_earth",
+    "9c15045ed6775224e8c5cc3d21e8d57e": "sprites/25_pen",
+    "a5c9f83dda5d28549ad52b60cae165ac": "sprites/26_pen",
+    "3790b31f72367374b9e6f45bcf417ae8": "sprites/27_note",
+    "acf223288bb6b304b98667f2c185dbc7": "sprites/28_shelf",
+    "0627700247368cb46b3f08869d29869f": "sprites/29_shelf",
+    "e0a1e4e221529a540a0ce5089bf85561": "sprites/30_chess",
+    "bca70d2e5d56ab8498f68920ba2c0a4d": "sprites/31_xephinh",
+    "2c0ca2574233fdd4f9bd0a0e9ac4b4af": "sprites/32_tray",
+    "9287debfa3488d0449ff32d9efbe46f4": "sprites/33_tray",
+    "f847a0036f6a7664b90153b4d1364ae9": "sprites/34_tree",
+    "18fdca04c7a0d61429a11726384ff16f": "sprites/35_tree",
+    "2f459ead1781aab45a3bbf332552bb9d": "sprites/36_tree",
+    "91f0160021f01f245917d7071c854d3d": "sprites/37_plant",
+    "6b5cd62eeafb25c459081a34cd785cb8": "sprites/38_table",
+    "0adc68bf4c5d22b45b9bcec4902e83c2": "sprites/39_balo",
+    "f654587bf872d864d9efd96f46e05d2d": "sprites/40_chair",
+    "50ea2d4161fa0cd4993d14f0a066164f": "sprites/41_book",
+    "b4fc41450db0a44439cc757144505442": "sprites/42_char",
+    "8d14105d7994e014da820c08c9ba61e5": "sprites/44_balo",
+    "cf463a4e2f3239946b3c9c9bebe689e7": "sprites/46_paper",
+    "fdf6e2fa89ca66344a890f3b062cea89": "sprites/47_book",
+    "96fb37341ccda554991d0f6bf25fdf6b": "sprites/48_char",
+    "4fd29a6d30a94994daad50a8ceb9a659": "sprites/50_balo",
+    "bd6573f0b00cf6644b1bbcb9bb462a33": "sprites/52_char",
+    "1beb09b27c5177047a857bc1265e03b7": "sprites/53_book",
+    "3a367e765bc82da45ba687d5e3e77816": "sprites/54_char",
+    "04787ae14cf4e3a4e897e0abea1f3876": "sprites/56_balo",
+    "086a02ec3ac0f024d9ad6d551f7a1ad0": "sprites/59_pen",
+    "d8318693ba6114d4b9d767573bfd4fc1": "sprites/60_book",
+    "c057197a33470d9408a8a9be9e82ede4": "sprites/61_machine",
+    "058989ceeadac4344b6bdd5cf6370189": "sprites/62_trash",
+    "5cbf1cbdb0205b140a93c6de875e4067": "sprites/63_trash",
+    "da3bf29fdd96e754fa8c05f3ac92248e": "sprites/64_brush",
+    "fba8404532ff79c48a667329d32b7c78": "sprites/64_board",
+    "db0e12a78a9dc6d42a6852905eda7afe": "sprites/65_board",
+    "7cc1df6109fb4b64fa15bbe37b252af3": "sprites/66_maychieu",
+    "a9bec5e30a1ac184f8ff0083903085a6": "sprites/67_calendar",
+    "d2ff293f366133443b43793e34f0279d": "sprites/68_lamp",
+    "ff8e82e04f1dffb4d9c819a221b55bb9": "sprites/70_lamp",
+    "47a55fef59bc9dc43ac65d80f977b0f4": "sprites/72_table",
+    "eb3ae0ea6baeee84393d06ea152b04b7": "sprites/73_laptop",
+    "f240ff7a1e4a7854bace9ac1170530ce": "sprites/73_char",
+    "2205f271db7f0f14e88e8bf28c8fcde7": "sprites/74_ribbon",
+    "e388f1037ab5e74428b8752a433bb28e": "sprites/75_ribbon",
+    "f6f5770cae0f2484eb4752eb68e33741": "sprites/1_floor_sd",
+    "b6b2fb930276cdf48b59c0a3af050e2c": "sprites/2_sign_sd",
+    "46a96cb4f7676b2448828779ee5b8550": "sprites/3_note_sd",
+    "e77e93f16e6cac844b1b085e6c00fc86": "sprites/4_window_sd",
+    "19256d411aae4894dafe6698553ef450": "sprites/5_curtain_sd",
+    "bf5d821d60462f1449323d8f3871aa39": "sprites/6_shelf_top3",
+    "96da2b3567891404a9b7dd27e9e49ec7": "sprites/6_shelf_top2",
+    "181c2e8cc64ea184ca831ac290e55e24": "sprites/6_shelf_top1",
+    "f006c4ee42177e4498df383feab57096": "sprites/6_shelf_sd",
+    "794543702b1d4414eb1b9e1a1b3c971a": "sprites/6_shelf_dooropen2",
+    "282f4382555c97f4aaba9b4726f0d4c5": "sprites/6_shelf_dooropen1",
+    "880004bb93c5fcd40aba4675bcc1613e": "sprites/6_shelf_door_close",
+    "d5fe8459ed6601748b000e2e749d76a3": "sprites/6_shelf_door_sd",
+    "30c46d122daf99046ae01fe1d1682c56": "sprites/74_box_sd",
+    "12c71b443a7aefe449a07fff0540616e": "sprites/maychieu_sd",
+    "e8d3f5647e4ce774abcba3bc75177331": "sprites/7_book_sd",
+    "5a254c527fe16ea439329a1a116bd0f1": "sprites/8_book_sd",
+    "43e64d15d8c562546acc878fb9c36a59": "sprites/9_book_sd",
+    "b8b0fa186c04d1b4b98a5ba8d36d7a5f": "sprites/10_book_sd",
+    "c57c757fbd20f9b438192b3bd2e8a30c": "sprites/11_carpet_sd",
+    "9409394fe8e184f4c9ff4fc4d0fe6feb": "sprites/12_box_sd",
+    "7d6ea5c198475a04e90bf299406c9a26": "sprites/13_box_sd",
+    "f2fe6db266f686144a52790b33a27ae4": "sprites/14_box_sd",
+    "5a67be24fe2109f42b3ed671ae067044": "sprites/14_box_top",
+    "d04dfd9e761aec848b67b9acb8117329": "sprites/18_water_sd",
+    "ff8bacf8a78996949962bb2d9dc2d498": "sprites/21_water_sd",
+    "34ea78186a195b548a4badb8ecdaca37": "sprites/22_shelf_sd",
+    "f7ee4f5af67f3254fb0cd881148dc561": "sprites/23_shelf_sd",
+    "eb6256416843e7945a3328e19b2ea78e": "sprites/tudo",
+    "6f12d713e471d6440a23bdc99f54cf91": "sprites/ngantu1",
+    "7c87e1b17f419ca4e9fe52e44ea5087a": "sprites/ngantu1_1",
+    "da2da6b8ed55c5942b0156c524e04b94": "sprites/baikliemtra",
+    "b376c96e838bf9d43a3e034951fcfd0e": "sprites/but",
+    "456802452e4137b4e9b60cc7ad6c57df": "sprites/tu_dong",
+    "860bd3e61d9d8b84393536a532267d5f": "sprites/hopmau",
+    "5923bfc417ddc1b48a0733f2e56ff4de": "sprites/butve",
+    "6c9cba0102ebf964a93aec7764185ee9": "sprites/24_earth_sd",
+    "53f87063cf98c244baededfe1fc8f707": "sprites/25_pen_sd",
+    "9440b51ab9cee83438f05fe585b8cf5a": "sprites/26_pen_sd",
+    "6309054dac7bc7a47b77e3c2c039c678": "sprites/27_note_sd",
+    "78a45438baf1bab4a94078e1c64065cb": "sprites/28_shelf_sd",
+    "e59ee1c49c0ed9249872deaeac39ebe6": "sprites/29_shelf_top3",
+    "5956d894ff2f6684baa41eb7ff9648b8": "sprites/29_shelf_top1",
+    "a1300ca33ce72a3418c1e0cd0f34cd20": "sprites/29_shelf_sd",
+    "cf1398e4570b6c6499b953d86bb1e0ae": "sprites/29_shelf_top2",
+    "6dd76aed247acfd40980986a38c89988": "sprites/30_chess_sd",
+    "3f8baa5c6f4b8704099860c0c86aec99": "sprites/31_xephinh_sd",
+    "5bcdc9330d5e6444989400f1ca037b0d": "sprites/33_tray_sd",
+    "137bb05ec18d62b419921fa24140c3d8": "sprites/34_tree_sd",
+    "2c4817177f6c32d4982f136ba082924f": "sprites/35_tree_sd",
+    "66831aa2be746a04587e5e9231700b16": "sprites/36_tree_sd",
+    "1e2c5e3ce9378be48aa43e0a3050d783": "sprites/37_plant_sd",
+    "5849f89cc7691814986ae67e8ee74dad": "sprites/38_table_sd",
+    "c44760c5ee645f943bbd375708a984ce": "sprites/39_balo_sd",
+    "3c6884b45b2e9e44bbeda12b9e1df019": "sprites/39_balo_1",
+    "200cb8b0f1d044545b770f1e40bd1cdb": "sprites/39_balo_1_che",
+    "6d665e8d1e0a9a8478394e4db21adde9": "sprites/hopbut2",
+    "5ef53d30c7c9afd4389c6f7cc978b12b": "sprites/40_chair_top",
+    "aebc62f0f2431224c8baab3ec49e882b": "sprites/40_chair_sd",
+    "a176077724fea8c4798f2df7bdd78f3d": "sprites/41_book_sd",
+    "5b2a5f0d5d5998744b4a155a5aea07a4": "sprites/44_balo_sd",
+    "0b54e141350c67245a71ca0de0f1365b": "sprites/44_balo_2",
+    "af487df5b5537c84abcc7915bb2f847a": "sprites/hopbut1",
+    "841c602c15729c745b1aea1c7d2e675c": "sprites/44_balo_2_che",
+    "e008249be51836e46963a649fb46d567": "sprites/45_chair_top",
+    "dbb5f69c3ce8a8841aa146a3e655c7f4": "sprites/46_paper_sd",
+    "ab300ed90b8d6ce4a98d5bdc66bca193": "sprites/47_book_sd",
+    "be4f11f809fee484492258e5a78cbd5f": "sprites/50_balo_sd",
+    "1c567c32746abeb46903cf4f259afd42": "sprites/50_balo_4",
+    "11e690c8f294032469478aceabfc9c41": "sprites/banh",
+    "cfbf5c1fd6f8132469370ea3dabeff54": "sprites/50_balo_4_che",
+    "1c14b0aa129cfc94f9350d65ef877eab": "sprites/51_chair_top",
+    "a06a5d051f3b988409e09380d97576f5": "sprites/53_book_sd",
+    "32e533728b3ee0e4a829afb0e32eb985": "sprites/56_balo_sd",
+    "2085da554844b8142b2308796442bef0": "sprites/56_balo_3",
+    "143c29042a7233b48af4214c6c918e96": "sprites/56_balo_3_che",
+    "ccbcfdb654680f74e84c7681dabaa1f6": "sprites/keptoc",
+    "f16ed970753af8f49b87d96e61a73898": "sprites/60_book_sd",
+    "3474fd107a92a4e4b9d1239b3d55e0c1": "sprites/61_machine_sd",
+    "86d527a97da7820448379f62a36e8601": "sprites/62_trash_sd",
+    "6324a8f5015f40344a801724251556dd": "sprites/63_trash_top",
+    "71dd956d7d9e9154584ae273d28ff201": "sprites/63_trash_sd",
+    "3e16b39e5bee7d540bfa92929139f876": "sprites/64_brush_sd",
+    "0e0cfa7c4f7f6eb428920fd1e2cf8636": "sprites/64_board_sd",
+    "2702c582174a8e04fbfad3c1939503c1": "sprites/65_board_sd",
+    "75343556a88700342a844d541a3cdb5c": "sprites/66_maychieu_sd",
+    "cdc5c7e41adbacf45992b824f24d690d": "sprites/67_calendar_sd",
+    "2fbf7d84570761b4393b3bfd1e6cfa28": "sprites/68_lamp_sd",
+    "3fc8b71d97da7de4b82ab2a1d429da62": "sprites/70_lamp_sd",
+    "9ba7321c476a189468457ad30f337e4b": "sprites/72_table_top",
+    "515a0d6b666aa8449955793e0328382b": "sprites/71_table_sd",
+    "22a97e757a0fff74a9c91339afa1eea2": "sprites/73_laptop_sd",
+    "435fcac8fdfcc014bb3870c58492cd50": "sprites/74_ribbon_sd",
+    "bcb53fabfeb3ecb4eb046f9f6ae66c66": "sprites/75_ribbon_sd"
+  },
+  "nodes": [
+    {
+      "siblingIndex": 1,
+      "path": "Scale",
+      "parentPath": null,
+      "active": true,
+      "pos": [-23,0,0],
+      "rot": [0,0,0],
+      "scale": [0.64,0.64,0.64]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/LevelController",
+      "parentPath": "Scale",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/LevelController/Decor",
+      "parentPath": "Scale/LevelController",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/LevelController/Decor/base_room",
+      "parentPath": "Scale/LevelController/Decor",
+      "active": true,
+      "pos": [30.01,-35.49995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "base_room", "guid": "908d45ed1a2863c41bf1b746d05a7e7d", "ppu": 95.86935, "nativeSize": [2048,1996], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1970, "layerValue": 0, "bounds": [-687.3906,-688.96,679.8033,643.52], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/LevelController/Decor/base_room/base_room_sd",
+      "parentPath": "Scale/LevelController/Decor/base_room",
+      "active": true,
+      "pos": [0,-6.00004,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "base_room_sd", "guid": "08ff2c703dc5fd248816c5a9d1d4438b", "ppu": 95.86935, "nativeSize": [2048,1996], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1980, "layerValue": 0, "bounds": [-687.3906,-692.7999,679.8033,639.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/ITEMS",
+      "parentPath": "Scale",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/ITEMS/1_floor",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-337.99,-334.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "1_floor", "guid": "b5b43f97ff748404092e301122b3e82c", "ppu": 100, "nativeSize": [1140,598], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 50, "layerValue": 0, "bounds": [-604.1136,-405.44,125.4864,-22.72003], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/1_floor",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/ITEMS/2_sign",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-803.9899,322.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "2_sign", "guid": "95c168fde9b8a2c42bbf81d429cbc3cb", "ppu": 100, "nativeSize": [218,156], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 51, "layerValue": 0, "bounds": [-607.3135,156.48,-467.7935,256.32], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/2_sign",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/ITEMS/3_note",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-817.9899,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "3_note", "guid": "23c5588e3126841429b0ede1011f2606", "ppu": 100, "nativeSize": [152,361], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 52, "layerValue": 0, "bounds": [-595.1536,-117.44,-497.8735,113.6], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/3_note",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/ITEMS/4_window",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [612.51,60.49995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "4_window", "guid": "4f0c1ce4421bbce4bb34916bb17e1265", "ppu": 100, "nativeSize": [429,640], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 53, "layerValue": 0, "bounds": [231.7264,-166.08,506.2864,243.52], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/4_window",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/ITEMS/5_curtain",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [607.01,171,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "5_curtain", "guid": "e366b9a68aa3c0643ae58d441c7371f7", "ppu": 100, "nativeSize": [500,493], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 54, "layerValue": 0, "bounds": [205.4864,-48.31998,525.4864,267.2], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/5_curtain",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/ITEMS/6_shelf",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-29.49003,77.49996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf", "guid": "4e575873841114a49852e5ce821a890e", "ppu": 100, "nativeSize": [341,560], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 55, "layerValue": 0, "bounds": [-150.9936,-129.6,67.24638,228.8], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/6_shelf",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/ITEMS/74_box",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-85.8,-46.9,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_box", "guid": "dad72a65bb137c14a8d159530c03038f", "ppu": 100, "nativeSize": [178,179], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 56, "layerValue": 0, "bounds": [-134.872,-87.296,-20.952,27.264], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/74_box",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/ITEMS/maychieu",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [11.51005,-117.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "maychieu", "guid": "04d270a189d7b864ea62271ba31fe34a", "ppu": 100, "nativeSize": [175,122], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 57, "layerValue": 0, "bounds": [-71.63357,-114.24,40.36643,-36.16001], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/maychieu",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 8,
+      "path": "Scale/ITEMS/7_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-118.49,106,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "7_book", "guid": "229b47ba498e90444b49d2d7d9c24c34", "ppu": 100, "nativeSize": [113,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 58, "layerValue": 0, "bounds": [-134.9936,22.08003,-62.67358,113.6], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/7_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 9,
+      "path": "Scale/ITEMS/8_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-48.99,72.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "8_book", "guid": "c4998ea734044ff41875621731ced424", "ppu": 100, "nativeSize": [114,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 59, "layerValue": 0, "bounds": [-90.8336,0.31996,-17.8736,93.11996], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/8_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 10,
+      "path": "Scale/ITEMS/9_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [16.00996,43.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "9_book", "guid": "80cd6a3b385fbc44c95ea4b786b0087d", "ppu": 100, "nativeSize": [110,139], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 60, "layerValue": 0, "bounds": [-47.95362,-16.32003,22.44638,72.63997], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/9_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 11,
+      "path": "Scale/ITEMS/10_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-88.98996,215.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "10_book", "guid": "45ac35d3bfe706f469be70ee0f958dce", "ppu": 100, "nativeSize": [154,146], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 61, "layerValue": 0, "bounds": [-129.2336,91.20004,-30.67358,184.64], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/10_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 12,
+      "path": "Scale/ITEMS/11_carpet",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-27.48998,210,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "11_carpet", "guid": "1fa2359142793f74aad69355fe967846", "ppu": 100, "nativeSize": [315,293], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 62, "layerValue": 0, "bounds": [-141.3936,40.64002,60.20641,228.16], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/11_carpet",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 13,
+      "path": "Scale/ITEMS/12_box",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-104.49,349.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "12_box", "guid": "2d63978118ff1d740a98d6b1f9b829a6", "ppu": 100, "nativeSize": [177,144], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 63, "layerValue": 0, "bounds": [-146.5136,177.6,-33.23362,269.76], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/12_box",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 14,
+      "path": "Scale/ITEMS/13_box",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-101.99,407,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "13_box", "guid": "a7ab8753c27b1ef46b05bfafdc3ae0c5", "ppu": 100, "nativeSize": [134,109], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 64, "layerValue": 0, "bounds": [-131.1536,225.6,-45.39359,295.36], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/13_box",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 15,
+      "path": "Scale/ITEMS/14_box",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [20.50997,294,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "14_box", "guid": "f2a656f331a400546b773ae1c362deb9", "ppu": 100, "nativeSize": [225,157], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 65, "layerValue": 0, "bounds": [-81.87362,137.92,62.12637,238.4], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/14_box",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 16,
+      "path": "Scale/ITEMS/15_paper",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-15.99001,361.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "15_paper", "guid": "d9292cb9505d7f54f85e4e567670c8a3", "ppu": 100, "nativeSize": [168,174], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 66, "layerValue": 0, "bounds": [-86.9936,175.68,20.52639,287.04], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/15_paper",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 17,
+      "path": "Scale/ITEMS/16_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [52.01003,311.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "16_book", "guid": "83769d4371e969648a1d5ca424f60ba8", "ppu": 100, "nativeSize": [136,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 67, "layerValue": 0, "bounds": [-33.23359,150.08,53.80641,248.64], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/16_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 18,
+      "path": "Scale/ITEMS/17_clock",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-205.4899,539.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "17_clock", "guid": "c01d22244aa66174e8af56210b1815da", "ppu": 100, "nativeSize": [145,160], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 68, "layerValue": 0, "bounds": [-200.9136,294.08,-108.1136,396.48], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/17_clock",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 19,
+      "path": "Scale/ITEMS/18_water",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [146.01,-104.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "18_water", "guid": "f9b1035d7bc4424469a826ba8de153ee", "ppu": 100, "nativeSize": [154,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 69, "layerValue": 0, "bounds": [21.16639,-139.84,119.7264,6.07999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/18_water",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 20,
+      "path": "Scale/ITEMS/19_cup",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [88.00999,-103,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "19_cup", "guid": "20a6a0a9fb0120e44a8acd3eb384ce95", "ppu": 100, "nativeSize": [48,45], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 70, "layerValue": 0, "bounds": [17.96639,-80.31998,48.68639,-51.51999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/19_cup",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 21,
+      "path": "Scale/ITEMS/20_cup",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [120.0101,-117,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "20_cup", "guid": "3c381da13e8b98c44b59cbb00544fbd9", "ppu": 100, "nativeSize": [48,45], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 71, "layerValue": 0, "bounds": [38.44643,-89.28001,69.16643,-60.48], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/20_cup",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 22,
+      "path": "Scale/ITEMS/21_water",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [152.01,20.49999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "21_water", "guid": "aa7e3924fb34dcf42b82c5374d3f6c8c", "ppu": 100, "nativeSize": [116,152], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 72, "layerValue": 0, "bounds": [37.16641,-35.52,111.4064,61.75999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/21_water",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 23,
+      "path": "Scale/ITEMS/22_shelf",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [194.01,-160.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "22_shelf", "guid": "56c80f941dd1e914e9081788ae3179b6", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 73, "layerValue": 0, "bounds": [62.76641,-196.8,139.5664,-8.63996], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/22_shelf",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 24,
+      "path": "Scale/ITEMS/23_shelf",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [311.01,-258.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "23_shelf", "guid": "eb1489a5704ff44448bb9027c64dd980", "ppu": 100, "nativeSize": [326,312], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 74, "layerValue": 0, "bounds": [71.72639,-265.28,280.3664,-65.60001], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/23_shelf",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 25,
+      "path": "Scale/ITEMS/24_earth",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [261.51,-47.00003,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "24_earth", "guid": "a32511b4360f79e45af5d430731a8da7", "ppu": 100, "nativeSize": [163,225], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 79, "layerValue": 0, "bounds": [92.20642,-102.08,196.5264,41.91998], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/24_earth",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 26,
+      "path": "Scale/ITEMS/25_pen",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [335.51,-106.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "25_pen", "guid": "9c15045ed6775224e8c5cc3d21e8d57e", "ppu": 100, "nativeSize": [65,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 80, "layerValue": 0, "bounds": [170.9264,-107.84,212.5264,-28.47997], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/25_pen",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 27,
+      "path": "Scale/ITEMS/26_pen",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [401.51,-100.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "26_pen", "guid": "a5c9f83dda5d28549ad52b60cae165ac", "ppu": 100, "nativeSize": [105,188], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 81, "layerValue": 0, "bounds": [200.3664,-124.48,267.5664,-4.16001], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/26_pen",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 28,
+      "path": "Scale/ITEMS/27_note",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [367.01,-177.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "27_note", "guid": "3790b31f72367374b9e6f45bcf417ae8", "ppu": 100, "nativeSize": [98,114], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 82, "layerValue": 0, "bounds": [180.5264,-150.08,243.2464,-77.11997], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/27_note",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 29,
+      "path": "Scale/ITEMS/28_shelf",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [424.0099,-272.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "28_shelf", "guid": "acf223288bb6b304b98667f2c185dbc7", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 83, "layerValue": 0, "bounds": [209.9664,-268.48,286.7664,-80.32001], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/28_shelf",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 30,
+      "path": "Scale/ITEMS/29_shelf",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [581.5099,-364,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf", "guid": "0627700247368cb46b3f08869d29869f", "ppu": 100, "nativeSize": [401,379], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 84, "layerValue": 0, "bounds": [220.8463,-354.24,477.4863,-111.68], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/29_shelf",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 31,
+      "path": "Scale/ITEMS/30_chess",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [496.5101,-389,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "30_chess", "guid": "e0a1e4e221529a540a0ce5089bf85561", "ppu": 100, "nativeSize": [189,133], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 85, "layerValue": 0, "bounds": [234.2865,-291.52,355.2465,-206.4], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/30_chess",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 32,
+      "path": "Scale/ITEMS/31_xephinh",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [639.01,-449,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "31_xephinh", "guid": "bca70d2e5d56ab8498f68920ba2c0a4d", "ppu": 100, "nativeSize": [204,147], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 86, "layerValue": 0, "bounds": [320.6864,-334.4,451.2464,-240.32], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/31_xephinh",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 33,
+      "path": "Scale/ITEMS/32_tray",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [509.0101,-303.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "32_tray", "guid": "2c0ca2574233fdd4f9bd0a0e9ac4b4af", "ppu": 100, "nativeSize": [202,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 87, "layerValue": 0, "bounds": [238.1264,-239.68,367.4064,-148.8], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/32_tray",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 34,
+      "path": "Scale/ITEMS/33_tray",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [641.5099,-365.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "33_tray", "guid": "9287debfa3488d0449ff32d9efbe46f4", "ppu": 100, "nativeSize": [203,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 88, "layerValue": 0, "bounds": [322.6064,-279.36,452.5264,-188.48], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/33_tray",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 35,
+      "path": "Scale/ITEMS/34_tree",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [492.01,-191.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "34_tree", "guid": "f847a0036f6a7664b90153b4d1364ae9", "ppu": 100, "nativeSize": [178,166], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 89, "layerValue": 0, "bounds": [234.9264,-175.68,348.8464,-69.44], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/34_tree",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 36,
+      "path": "Scale/ITEMS/35_tree",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [584.0101,-235.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "35_tree", "guid": "18fdca04c7a0d61429a11726384ff16f", "ppu": 100, "nativeSize": [134,164], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 90, "layerValue": 0, "bounds": [307.8864,-203.2,393.6464,-98.23997], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/35_tree",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 37,
+      "path": "Scale/ITEMS/36_tree",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [677.5099,-289.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "36_tree", "guid": "2f459ead1781aab45a3bbf332552bb9d", "ppu": 100, "nativeSize": [141,148], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 91, "layerValue": 0, "bounds": [365.4864,-232.64,455.7264,-137.92], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/36_tree",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 38,
+      "path": "Scale/ITEMS/37_plant",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-845.49,-299.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "37_plant", "guid": "91f0160021f01f245917d7071c854d3d", "ppu": 100, "nativeSize": [205,288], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 92, "layerValue": 0, "bounds": [-629.7136,-283.84,-498.5135,-99.51999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/37_plant",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 39,
+      "path": "Scale/ITEMS/38_table",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [50.50999,-381.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 93, "layerValue": 0, "bounds": [-109.3936,-347.2,128.0464,-141.76], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/38_table",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 40,
+      "path": "Scale/ITEMS/39_balo",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-44.99,-476.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo", "guid": "0adc68bf4c5d22b45b9bcec4902e83c2", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 94, "layerValue": 0, "bounds": [-79.9536,-349.76,-23.6336,-260.16], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/39_balo",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 41,
+      "path": "Scale/ITEMS/40_chair",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [160.51,-441.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 96, "layerValue": 0, "bounds": [21.80641,-358.08,137.6464,-207.04], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/40_chair",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 42,
+      "path": "Scale/ITEMS/41_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [56.01002,-299.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "41_book", "guid": "50ea2d4161fa0cd4993d14f0a066164f", "ppu": 100, "nativeSize": [210,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 97, "layerValue": 0, "bounds": [-54.35358,-236.48,80.0464,-146.88], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/41_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 43,
+      "path": "Scale/ITEMS/42_char",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [158.01,-350,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "42_char", "guid": "b4fc41450db0a44439cc757144505442", "ppu": 100, "nativeSize": [186,223], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 98, "layerValue": 0, "bounds": [18.60637,-295.36,137.6464,-152.64], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/42_char",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 44,
+      "path": "Scale/ITEMS/43_table",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-311.49,-555.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 99, "layerValue": 0, "bounds": [-341.0736,-458.56,-103.6336,-253.12], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/43_table",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 45,
+      "path": "Scale/ITEMS/44_balo",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-404.99,-655.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo", "guid": "8d14105d7994e014da820c08c9ba61e5", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 100, "layerValue": 0, "bounds": [-310.3536,-464.32,-254.0336,-374.72], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/44_balo",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 46,
+      "path": "Scale/ITEMS/45_chair",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-206.49,-638.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 102, "layerValue": 0, "bounds": [-213.0736,-484.1599,-97.2336,-333.12], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/45_chair",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 47,
+      "path": "Scale/ITEMS/46_paper",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-271.99,-472.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "46_paper", "guid": "cf463a4e2f3239946b3c9c9bebe689e7", "ppu": 100, "nativeSize": [192,113], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 103, "layerValue": 0, "bounds": [-258.5136,-338.88,-135.6336,-266.56], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/46_paper",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 48,
+      "path": "Scale/ITEMS/47_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-394.49,-490,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "47_book", "guid": "fdf6e2fa89ca66344a890f3b062cea89", "ppu": 100, "nativeSize": [151,115], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 104, "layerValue": 0, "bounds": [-323.7936,-350.4,-227.1536,-276.8], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/47_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 49,
+      "path": "Scale/ITEMS/48_char",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-197.49,-518.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "48_char", "guid": "96fb37341ccda554991d0f6bf25fdf6b", "ppu": 100, "nativeSize": [217,262], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 105, "layerValue": 0, "bounds": [-218.8336,-415.68,-79.95358,-248], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/48_char",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 50,
+      "path": "Scale/ITEMS/49_table",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [446.51,-572.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 106, "layerValue": 0, "bounds": [144.0464,-469.44,381.4864,-264], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/49_table",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 51,
+      "path": "Scale/ITEMS/50_balo",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [365.01,-673.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo", "guid": "4fd29a6d30a94994daad50a8ceb9a659", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 107, "layerValue": 0, "bounds": [182.4464,-475.8399,238.7664,-386.24], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/50_balo",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 52,
+      "path": "Scale/ITEMS/51_chair",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [561.51,-635.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 109, "layerValue": 0, "bounds": [278.4464,-482.24,394.2864,-331.2], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/51_chair",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 53,
+      "path": "Scale/ITEMS/52_char",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [534.51,-547.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "52_char", "guid": "bd6573f0b00cf6644b1bbcb9bb462a33", "ppu": 100, "nativeSize": [167,242], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 110, "layerValue": 0, "bounds": [265.6464,-427.8399,372.5264,-272.9599], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/52_char",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 54,
+      "path": "Scale/ITEMS/53_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [384.0099,-470,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "53_book", "guid": "1beb09b27c5177047a857bc1265e03b7", "ppu": 100, "nativeSize": [144,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 111, "layerValue": 0, "bounds": [176.6864,-352.96,268.8464,-248.64], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/53_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 55,
+      "path": "Scale/ITEMS/54_char",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [273.51,-618,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "54_char", "guid": "3a367e765bc82da45ba687d5e3e77816", "ppu": 100, "nativeSize": [161,253], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 112, "layerValue": 0, "bounds": [100.5264,-476.48,203.5664,-314.56], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/54_char",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 56,
+      "path": "Scale/ITEMS/55_table",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [75.50999,-744,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 113, "layerValue": 0, "bounds": [-93.39361,-578.88,144.0464,-373.44], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/55_table",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 57,
+      "path": "Scale/ITEMS/56_balo",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [1.01,-844.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo", "guid": "04787ae14cf4e3a4e897e0abea1f3876", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 114, "layerValue": 0, "bounds": [-50.5136,-585.2799,5.8064,-495.6799], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/56_balo",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 58,
+      "path": "Scale/ITEMS/57_chair",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [186.5101,-817.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 116, "layerValue": 0, "bounds": [38.44643,-598.7199,154.2864,-447.68], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/57_chair",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 59,
+      "path": "Scale/ITEMS/59_pen",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [126.6,-646.2,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "59_pen", "guid": "086a02ec3ac0f024d9ad6d551f7a1ad0", "ppu": 100, "nativeSize": [148,53], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 117, "layerValue": 0, "bounds": [10.664,-430.528,105.384,-396.608], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/59_pen",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 60,
+      "path": "Scale/ITEMS/60_book",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [11.51005,-661.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "60_book", "guid": "d8318693ba6114d4b9d767573bfd4fc1", "ppu": 100, "nativeSize": [157,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 118, "layerValue": 0, "bounds": [-65.87357,-469.44,34.60643,-377.92], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/60_book",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 61,
+      "path": "Scale/ITEMS/61_machine",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [59.00999,600.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "61_machine", "guid": "c057197a33470d9408a8a9be9e82ede4", "ppu": 100, "nativeSize": [304,234], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 119, "layerValue": 0, "bounds": [-82.5136,309.4399,112.0464,459.2], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/61_machine",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 62,
+      "path": "Scale/ITEMS/62_trash",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [770.5101,-476.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "62_trash", "guid": "058989ceeadac4344b6bdd5cf6370189", "ppu": 100, "nativeSize": [157,198], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 120, "layerValue": 0, "bounds": [419.8864,-368.32,520.3665,-241.6], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/62_trash",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 63,
+      "path": "Scale/ITEMS/63_trash",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [872.5099,-475.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "63_trash", "guid": "5cbf1cbdb0205b140a93c6de875e4067", "ppu": 100, "nativeSize": [199,336], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 121, "layerValue": 0, "bounds": [471.7264,-411.84,599.0863,-196.8], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/63_trash",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 64,
+      "path": "Scale/ITEMS/64_brush",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [892.0101,-479.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_brush", "guid": "da3bf29fdd96e754fa8c05f3ac92248e", "ppu": 100, "nativeSize": [152,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 122, "layerValue": 0, "bounds": [499.2465,-387.52,596.5265,-226.24], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/64_brush",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 65,
+      "path": "Scale/ITEMS/64_board",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-472.49,89.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_board", "guid": "fba8404532ff79c48a667329d32b7c78", "ppu": 100, "nativeSize": [505,545], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 123, "layerValue": 0, "bounds": [-486.9936,-116.8,-163.7936,232], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/64_board",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 66,
+      "path": "Scale/ITEMS/65_board",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-319.99,156.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "65_board", "guid": "db0e12a78a9dc6d42a6852905eda7afe", "ppu": 100, "nativeSize": [200,412], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 124, "layerValue": 0, "bounds": [-291.7936,-31.68002,-163.7936,232], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/65_board",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 67,
+      "path": "Scale/ITEMS/66_maychieu",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-495.99,302.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "66_maychieu", "guid": "7cc1df6109fb4b64fa15bbe37b252af3", "ppu": 100, "nativeSize": [402,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 125, "layerValue": 0, "bounds": [-469.0736,120.64,-211.7936,266.56], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/66_maychieu",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 68,
+      "path": "Scale/ITEMS/67_calendar",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [223.51,195.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "67_calendar", "guid": "a9bec5e30a1ac184f8ff0083903085a6", "ppu": 100, "nativeSize": [197,248], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 126, "layerValue": 0, "bounds": [57.00641,45.76,183.0864,204.48], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/67_calendar",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 69,
+      "path": "Scale/ITEMS/68_lamp",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [881.5099,186.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp", "guid": "d2ff293f366133443b43793e34f0279d", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 127, "layerValue": 0, "bounds": [492.8463,75.83998,589.4864,162.88], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/68_lamp",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 70,
+      "path": "Scale/ITEMS/69_lamp",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [265.51,473.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp", "guid": "d2ff293f366133443b43793e34f0279d", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 128, "layerValue": 0, "bounds": [98.60642,259.52,195.2464,346.56], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/69_lamp",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 71,
+      "path": "Scale/ITEMS/70_lamp",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-476.49,438.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "70_lamp", "guid": "ff8e82e04f1dffb4d9c819a221b55bb9", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 129, "layerValue": 0, "bounds": [-376.2736,237.12,-279.6336,324.16], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/70_lamp",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 72,
+      "path": "Scale/ITEMS/72_table",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-572.4899,-355.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "72_table", "guid": "47a55fef59bc9dc43ac65d80f977b0f4", "ppu": 100, "nativeSize": [349,332], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 130, "layerValue": 0, "bounds": [-501.0735,-333.76,-277.7135,-121.28], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/72_table",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 73,
+      "path": "Scale/ITEMS/73_laptop",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-563.99,-248.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "73_laptop", "guid": "eb3ae0ea6baeee84393d06ea152b04b7", "ppu": 100, "nativeSize": [152,128], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 131, "layerValue": 0, "bounds": [-432.5936,-200,-335.3136,-118.08], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/73_laptop",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 74,
+      "path": "Scale/ITEMS/73_char",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-316.49,-129.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "73_char", "guid": "f240ff7a1e4a7854bace9ac1170530ce", "ppu": 100, "nativeSize": [351,292], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 132, "layerValue": 0, "bounds": [-337.8736,-176.32,-113.2336,10.56], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/73_char",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 75,
+      "path": "Scale/ITEMS/74_ribbon",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [646.0099,449.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_ribbon", "guid": "2205f271db7f0f14e88e8bf28c8fcde7", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 133, "layerValue": 0, "bounds": [188.8464,160.3201,592.0464,415.0401], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/74_ribbon",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 76,
+      "path": "Scale/ITEMS/75_ribbon",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-498.99,595.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "75_ribbon", "guid": "e388f1037ab5e74428b8752a433bb28e", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 134, "layerValue": 0, "bounds": [-543.9536,253.76,-140.7536,508.48], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/75_ribbon",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS",
+      "parentPath": "Scale",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/1_floor",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-337.99,-334.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "1_floor", "guid": "b5b43f97ff748404092e301122b3e82c", "ppu": 100, "nativeSize": [1140,598], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1950, "layerValue": 0, "bounds": [-604.1136,-405.44,125.4864,-22.72003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/1_floor/1_floor_sd",
+      "parentPath": "Scale/SLOTS/1_floor",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "1_floor_sd", "guid": "f6f5770cae0f2484eb4752eb68e33741", "ppu": 100, "nativeSize": [1140,598], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1960, "layerValue": 0, "bounds": [-604.1136,-408,125.4864,-25.28002], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/2_sign",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-803.9899,322.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "2_sign", "guid": "95c168fde9b8a2c42bbf81d429cbc3cb", "ppu": 100, "nativeSize": [218,156], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1930, "layerValue": 0, "bounds": [-607.3135,156.48,-467.7935,256.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/2_sign/2_sign_sd",
+      "parentPath": "Scale/SLOTS/2_sign",
+      "active": true,
+      "pos": [-1.00002,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "2_sign_sd", "guid": "b6b2fb930276cdf48b59c0a3af050e2c", "ppu": 100, "nativeSize": [220,156], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1940, "layerValue": 0, "bounds": [-608.5935,156.48,-467.7935,256.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/3_note",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-817.9899,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "3_note", "guid": "23c5588e3126841429b0ede1011f2606", "ppu": 100, "nativeSize": [152,361], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1910, "layerValue": 0, "bounds": [-595.1536,-117.44,-497.8735,113.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/3_note/3_note_sd",
+      "parentPath": "Scale/SLOTS/3_note",
+      "active": true,
+      "pos": [-2.99997,-2.00005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "3_note_sd", "guid": "46a96cb4f7676b2448828779ee5b8550", "ppu": 100, "nativeSize": [152,361], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1920, "layerValue": 0, "bounds": [-597.0735,-118.72,-499.7935,112.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/4_window",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [612.5101,60.49995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "4_window", "guid": "4f0c1ce4421bbce4bb34916bb17e1265", "ppu": 100, "nativeSize": [429,640], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1890, "layerValue": 0, "bounds": [231.7264,-166.08,506.2864,243.52], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/4_window/4_window_sd",
+      "parentPath": "Scale/SLOTS/4_window",
+      "active": true,
+      "pos": [2.99988,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "4_window_sd", "guid": "e77e93f16e6cac844b1b085e6c00fc86", "ppu": 100, "nativeSize": [429,640], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1900, "layerValue": 0, "bounds": [233.6463,-169.28,508.2064,240.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/SLOTS/5_curtain",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [607.01,171,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "5_curtain", "guid": "e366b9a68aa3c0643ae58d441c7371f7", "ppu": 100, "nativeSize": [500,493], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1870, "layerValue": 0, "bounds": [205.4864,-48.31998,525.4864,267.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/5_curtain/5_curtain_sd",
+      "parentPath": "Scale/SLOTS/5_curtain",
+      "active": true,
+      "pos": [3.9999,-6.00004,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "5_curtain_sd", "guid": "19256d411aae4894dafe6698553ef450", "ppu": 100, "nativeSize": [500,493], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1880, "layerValue": 0, "bounds": [208.0464,-52.16001,528.0463,263.36], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/SLOTS/6_shelf",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-29.49003,77.49996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf", "guid": "4e575873841114a49852e5ce821a890e", "ppu": 100, "nativeSize": [341,560], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1850, "layerValue": 0, "bounds": [-150.9936,-129.6,67.24638,228.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/6_shelf/6_shelf_top3",
+      "parentPath": "Scale/SLOTS/6_shelf",
+      "active": true,
+      "pos": [-1.49994,144.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_top3", "guid": "bf5d821d60462f1449323d8f3871aa39", "ppu": 100, "nativeSize": [278,272], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1610, "layerValue": 0, "bounds": [-131.7936,54.72,46.12642,228.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/6_shelf/6_shelf_top2",
+      "parentPath": "Scale/SLOTS/6_shelf",
+      "active": true,
+      "pos": [10.00004,8.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_top2", "guid": "96da2b3567891404a9b7dd27e9e49ec7", "ppu": 100, "nativeSize": [321,267], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1640, "layerValue": 0, "bounds": [-138.1936,-30.40002,67.2464,140.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/6_shelf/6_shelf_top1",
+      "parentPath": "Scale/SLOTS/6_shelf",
+      "active": true,
+      "pos": [-0.49992,-117.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_top1", "guid": "181c2e8cc64ea184ca831ac290e55e24", "ppu": 100, "nativeSize": [312,306], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1750, "layerValue": 0, "bounds": [-142.0336,-123.84,57.64643,72.00002], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/6_shelf/6_shelf_sd",
+      "parentPath": "Scale/SLOTS/6_shelf",
+      "active": true,
+      "pos": [4,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_sd", "guid": "f006c4ee42177e4498df383feab57096", "ppu": 100, "nativeSize": [341,560], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1860, "layerValue": 0, "bounds": [-148.4336,-132.16,69.80638,226.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff",
+      "parentPath": "Scale/SLOTS/6_shelf",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/On",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff",
+      "active": false,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/On/6_shelf_dooropen2",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff/On",
+      "active": true,
+      "pos": [-14.49995,-211.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_dooropen2", "guid": "794543702b1d4414eb1b9e1a1b3c971a", "ppu": 100, "nativeSize": [112,169], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1710, "layerValue": 0, "bounds": [-86.99358,-139.84,-15.31359,-31.68001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/On/6_shelf_dooropen1",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff/On",
+      "active": true,
+      "pos": [-200.4999,-126.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_dooropen1", "guid": "282f4382555c97f4aaba9b4726f0d4c5", "ppu": 100, "nativeSize": [112,169], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1720, "layerValue": 0, "bounds": [-206.0336,-85.43999,-134.3536,22.72002], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/Off",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/Off/6_shelf_door_close",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff/Off",
+      "active": true,
+      "pos": [-58.99992,-155.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_door_close", "guid": "880004bb93c5fcd40aba4675bcc1613e", "ppu": 100, "nativeSize": [205,217], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1730, "layerValue": 0, "bounds": [-145.2336,-119.36,-14.03357,19.52002], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/6_shelf/Shelf_OnOff/Off/6_shelf_door_close/6_shelf_door_sd",
+      "parentPath": "Scale/SLOTS/6_shelf/Shelf_OnOff/Off/6_shelf_door_close",
+      "active": true,
+      "pos": [1.99995,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "6_shelf_door_sd", "guid": "d5fe8459ed6601748b000e2e749d76a3", "ppu": 100, "nativeSize": [205,217], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1740, "layerValue": 0, "bounds": [-143.9536,-121.28,-12.75361,17.59998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/SLOTS/74_box",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-85.8,-46.9,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_box", "guid": "dad72a65bb137c14a8d159530c03038f", "ppu": 100, "nativeSize": [178,179], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1830, "layerValue": 0, "bounds": [-134.872,-87.296,-20.952,27.264], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/74_box/74_box_sd",
+      "parentPath": "Scale/SLOTS/74_box",
+      "active": true,
+      "pos": [-3.18996,-13.59995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_box_sd", "guid": "30c46d122daf99046ae01fe1d1682c56", "ppu": 100, "nativeSize": [176,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1840, "layerValue": 0, "bounds": [-136.2736,-87.99996,-23.63358,10.56003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/SLOTS/maychieu",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [11.51005,-117.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "maychieu", "guid": "04d270a189d7b864ea62271ba31fe34a", "ppu": 100, "nativeSize": [175,122], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1760, "layerValue": 0, "bounds": [-71.63357,-114.24,40.36643,-36.16001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/maychieu/maychieu_sd",
+      "parentPath": "Scale/SLOTS/maychieu",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "maychieu_sd", "guid": "12c71b443a7aefe449a07fff0540616e", "ppu": 100, "nativeSize": [175,122], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1770, "layerValue": 0, "bounds": [-71.63357,-114.24,40.36643,-36.16001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 8,
+      "path": "Scale/SLOTS/7_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-118.49,106,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "7_book", "guid": "229b47ba498e90444b49d2d7d9c24c34", "ppu": 100, "nativeSize": [113,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1690, "layerValue": 0, "bounds": [-134.9936,22.08003,-62.67358,113.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/7_book/7_book_sd",
+      "parentPath": "Scale/SLOTS/7_book",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "7_book_sd", "guid": "e8d3f5647e4ce774abcba3bc75177331", "ppu": 100, "nativeSize": [113,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1700, "layerValue": 0, "bounds": [-134.9936,19.51997,-62.67358,111.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 9,
+      "path": "Scale/SLOTS/8_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-48.99,72.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "8_book", "guid": "c4998ea734044ff41875621731ced424", "ppu": 100, "nativeSize": [114,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1670, "layerValue": 0, "bounds": [-90.8336,0.31997,-17.8736,93.11996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/8_book/8_book_sd",
+      "parentPath": "Scale/SLOTS/8_book",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "8_book_sd", "guid": "5a254c527fe16ea439329a1a116bd0f1", "ppu": 100, "nativeSize": [114,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1680, "layerValue": 0, "bounds": [-90.8336,-2.24003,-17.8736,90.55997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 10,
+      "path": "Scale/SLOTS/9_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [16.00996,43.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "9_book", "guid": "80cd6a3b385fbc44c95ea4b786b0087d", "ppu": 100, "nativeSize": [110,139], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1650, "layerValue": 0, "bounds": [-47.95362,-16.32003,22.44638,72.63997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/9_book/9_book_sd",
+      "parentPath": "Scale/SLOTS/9_book",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "9_book_sd", "guid": "43e64d15d8c562546acc878fb9c36a59", "ppu": 100, "nativeSize": [110,139], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1660, "layerValue": 0, "bounds": [-47.95362,-18.88002,22.44638,70.07997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 11,
+      "path": "Scale/SLOTS/10_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-88.98996,215.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "10_book", "guid": "45ac35d3bfe706f469be70ee0f958dce", "ppu": 100, "nativeSize": [154,146], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1620, "layerValue": 0, "bounds": [-129.2336,91.20004,-30.67358,184.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/10_book/10_book_sd",
+      "parentPath": "Scale/SLOTS/10_book",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "10_book_sd", "guid": "b8b0fa186c04d1b4b98a5ba8d36d7a5f", "ppu": 100, "nativeSize": [154,146], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1630, "layerValue": 0, "bounds": [-129.2336,88.63998,-30.67358,182.08], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 12,
+      "path": "Scale/SLOTS/11_carpet",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-27.48998,210,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "11_carpet", "guid": "1fa2359142793f74aad69355fe967846", "ppu": 100, "nativeSize": [315,293], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1590, "layerValue": 0, "bounds": [-141.3936,40.64002,60.20641,228.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/11_carpet/11_carpet_sd",
+      "parentPath": "Scale/SLOTS/11_carpet",
+      "active": true,
+      "pos": [0,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "11_carpet_sd", "guid": "c57c757fbd20f9b438192b3bd2e8a30c", "ppu": 100, "nativeSize": [315,293], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1600, "layerValue": 0, "bounds": [-141.3936,38.71997,60.20641,226.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 13,
+      "path": "Scale/SLOTS/12_box",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-104.49,349.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "12_box", "guid": "2d63978118ff1d740a98d6b1f9b829a6", "ppu": 100, "nativeSize": [177,144], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1570, "layerValue": 0, "bounds": [-146.5136,177.6,-33.23362,269.76], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/12_box/12_box_sd",
+      "parentPath": "Scale/SLOTS/12_box",
+      "active": true,
+      "pos": [0,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "12_box_sd", "guid": "9409394fe8e184f4c9ff4fc4d0fe6feb", "ppu": 100, "nativeSize": [177,144], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1580, "layerValue": 0, "bounds": [-146.5136,175.68,-33.23362,267.84], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 14,
+      "path": "Scale/SLOTS/13_box",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-101.99,407,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "13_box", "guid": "a7ab8753c27b1ef46b05bfafdc3ae0c5", "ppu": 100, "nativeSize": [134,109], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1550, "layerValue": 0, "bounds": [-131.1536,225.6,-45.39359,295.36], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/13_box/13_box_sd",
+      "parentPath": "Scale/SLOTS/13_box",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "13_box_sd", "guid": "7d6ea5c198475a04e90bf299406c9a26", "ppu": 100, "nativeSize": [134,109], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1560, "layerValue": 0, "bounds": [-131.1536,223.04,-45.39359,292.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 15,
+      "path": "Scale/SLOTS/14_box",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [20.50997,294.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "14_box", "guid": "f2a656f331a400546b773ae1c362deb9", "ppu": 100, "nativeSize": [225,157], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1530, "layerValue": 0, "bounds": [-81.87362,137.92,62.12637,238.4], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/14_box/14_box_sd",
+      "parentPath": "Scale/SLOTS/14_box",
+      "active": true,
+      "pos": [0,-2.00005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "14_box_sd", "guid": "f2fe6db266f686144a52790b33a27ae4", "ppu": 100, "nativeSize": [225,157], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1540, "layerValue": 0, "bounds": [-81.87362,136.64,62.12637,237.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/14_box/14_box_top",
+      "parentPath": "Scale/SLOTS/14_box",
+      "active": true,
+      "pos": [0,-18.50014,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "14_box_top", "guid": "5a67be24fe2109f42b3ed671ae067044", "ppu": 100, "nativeSize": [225,120], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1500, "layerValue": 0, "bounds": [-81.87362,137.92,62.12637,214.7199], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 16,
+      "path": "Scale/SLOTS/15_paper",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-15.99001,361.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "15_paper", "guid": "d9292cb9505d7f54f85e4e567670c8a3", "ppu": 100, "nativeSize": [168,174], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1520, "layerValue": 0, "bounds": [-86.9936,175.68,20.52639,287.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 17,
+      "path": "Scale/SLOTS/16_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [52.01003,311.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "16_book", "guid": "83769d4371e969648a1d5ca424f60ba8", "ppu": 100, "nativeSize": [136,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1510, "layerValue": 0, "bounds": [-33.23359,150.08,53.80641,248.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 18,
+      "path": "Scale/SLOTS/17_clock",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-205.49,539.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "17_clock", "guid": "c01d22244aa66174e8af56210b1815da", "ppu": 100, "nativeSize": [145,160], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1490, "layerValue": 0, "bounds": [-200.9136,294.08,-108.1136,396.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 19,
+      "path": "Scale/SLOTS/18_water",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [146.01,-104.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "18_water", "guid": "f9b1035d7bc4424469a826ba8de153ee", "ppu": 100, "nativeSize": [154,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1470, "layerValue": 0, "bounds": [21.16639,-139.84,119.7264,6.07999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/18_water/18_water_sd",
+      "parentPath": "Scale/SLOTS/18_water",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "18_water_sd", "guid": "d04dfd9e761aec848b67b9acb8117329", "ppu": 100, "nativeSize": [154,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1480, "layerValue": 0, "bounds": [21.16639,-142.4,119.7264,3.51999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 20,
+      "path": "Scale/SLOTS/19_cup",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [88.00999,-103,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "19_cup", "guid": "20a6a0a9fb0120e44a8acd3eb384ce95", "ppu": 100, "nativeSize": [48,45], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1460, "layerValue": 0, "bounds": [17.96639,-80.31998,48.68639,-51.51999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 21,
+      "path": "Scale/SLOTS/20_cup",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [120.0101,-117,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "20_cup", "guid": "3c381da13e8b98c44b59cbb00544fbd9", "ppu": 100, "nativeSize": [48,45], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1450, "layerValue": 0, "bounds": [38.44643,-89.28001,69.16643,-60.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 22,
+      "path": "Scale/SLOTS/21_water",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [152.01,20.49999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "21_water", "guid": "aa7e3924fb34dcf42b82c5374d3f6c8c", "ppu": 100, "nativeSize": [116,152], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1430, "layerValue": 0, "bounds": [37.16641,-35.52,111.4064,61.75999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/21_water/21_water_sd",
+      "parentPath": "Scale/SLOTS/21_water",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "21_water_sd", "guid": "ff8bacf8a78996949962bb2d9dc2d498", "ppu": 100, "nativeSize": [116,152], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1440, "layerValue": 0, "bounds": [37.16641,-38.08,111.4064,59.19999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 23,
+      "path": "Scale/SLOTS/22_shelf",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [194.01,-160.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "22_shelf", "guid": "56c80f941dd1e914e9081788ae3179b6", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1410, "layerValue": 0, "bounds": [62.76641,-196.8,139.5664,-8.63996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/22_shelf/22_shelf_sd",
+      "parentPath": "Scale/SLOTS/22_shelf",
+      "active": true,
+      "pos": [2.99997,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "22_shelf_sd", "guid": "34ea78186a195b548a4badb8ecdaca37", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1420, "layerValue": 0, "bounds": [64.6864,-198.72,141.4864,-10.56001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 24,
+      "path": "Scale/SLOTS/23_shelf",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [311.01,-258.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "23_shelf", "guid": "eb1489a5704ff44448bb9027c64dd980", "ppu": 100, "nativeSize": [326,312], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1390, "layerValue": 0, "bounds": [71.7264,-265.28,280.3664,-65.60001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/23_shelf_sd",
+      "parentPath": "Scale/SLOTS/23_shelf",
+      "active": true,
+      "pos": [2.99997,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "23_shelf_sd", "guid": "f7ee4f5af67f3254fb0cd881148dc561", "ppu": 100, "nativeSize": [326,312], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1400, "layerValue": 0, "bounds": [73.6464,-267.2,282.2864,-67.51999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo",
+      "parentPath": "Scale/SLOTS/23_shelf",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tudo", "guid": "eb6256416843e7945a3328e19b2ea78e", "ppu": 100, "nativeSize": [326,312], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1389, "layerValue": 0, "bounds": [71.7264,-265.28,280.3664,-65.60001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganTren",
+      "active": false,
+      "pos": [-109.4,-27,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ngantu1", "guid": "6f12d713e471d6440a23bdc99f54cf91", "ppu": 100, "nativeSize": [282,190], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1384, "layerValue": 0, "bounds": [15.79042,-243.52,196.2704,-121.92], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2/ngantu1_1",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2",
+      "active": true,
+      "pos": [0,-21.8,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ngantu1_1", "guid": "7c87e1b17f419ca4e9fe52e44ea5087a", "ppu": 100, "nativeSize": [276,141], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1381, "layerValue": 0, "bounds": [17.71042,-241.792,194.3504,-151.552], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2/baikliemtra",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2",
+      "active": false,
+      "pos": [-13.4,16.69999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "baikliemtra", "guid": "da2da6b8ed55c5942b0156c524e04b94", "ppu": 100, "nativeSize": [175,110], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1383, "layerValue": 0, "bounds": [41.45442,-207.232,153.4544,-136.832], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2/but",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganTren/ngantu2",
+      "active": false,
+      "pos": [42.7,-6,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "but", "guid": "b376c96e838bf9d43a3e034951fcfd0e", "ppu": 100, "nativeSize": [119,70], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1382, "layerValue": 0, "bounds": [95.27842,-208.96,171.4384,-164.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganTren/tu_dong2",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganTren",
+      "active": true,
+      "pos": [-50.3,12.59999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_dong", "guid": "456802452e4137b4e9b60cc7ad6c57df", "ppu": 100, "nativeSize": [189,148], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1388, "layerValue": 0, "bounds": [83.37442,-204.736,204.3344,-110.016], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganDuoi",
+      "active": false,
+      "pos": [-109.4,-103.7,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ngantu1", "guid": "6f12d713e471d6440a23bdc99f54cf91", "ppu": 100, "nativeSize": [282,190], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1388, "layerValue": 0, "bounds": [15.79042,-292.608,196.2704,-171.008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1/ngantu1_1",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1",
+      "active": true,
+      "pos": [0,-21.8,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ngantu1_1", "guid": "7c87e1b17f419ca4e9fe52e44ea5087a", "ppu": 100, "nativeSize": [276,141], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1385, "layerValue": 0, "bounds": [17.71042,-290.88,194.3504,-200.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1/hopmau",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1",
+      "active": false,
+      "pos": [-29.4,23.7,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "hopmau", "guid": "860bd3e61d9d8b84393536a532267d5f", "ppu": 100, "nativeSize": [167,117], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1387, "layerValue": 0, "bounds": [33.77442,-254.08,140.6544,-179.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1/butve",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganDuoi/ngantu1",
+      "active": false,
+      "pos": [38.7,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "butve", "guid": "5923bfc417ddc1b48a0733f2e56ff4de", "ppu": 100, "nativeSize": [154,118], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1386, "layerValue": 0, "bounds": [81.51842,-269.568,180.0784,-194.048], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/23_shelf/tudo/NganDuoi/tu_dong1",
+      "parentPath": "Scale/SLOTS/23_shelf/tudo/NganDuoi",
+      "active": true,
+      "pos": [-50.3,-62.10001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_dong", "guid": "456802452e4137b4e9b60cc7ad6c57df", "ppu": 100, "nativeSize": [189,148], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1388, "layerValue": 0, "bounds": [83.37442,-252.544,204.3344,-157.824], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 25,
+      "path": "Scale/SLOTS/24_earth",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [261.51,-47.00003,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "24_earth", "guid": "a32511b4360f79e45af5d430731a8da7", "ppu": 100, "nativeSize": [163,225], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1370, "layerValue": 0, "bounds": [92.20642,-102.08,196.5264,41.91998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/24_earth/24_earth_sd",
+      "parentPath": "Scale/SLOTS/24_earth",
+      "active": true,
+      "pos": [0,-1.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "24_earth_sd", "guid": "6c9cba0102ebf964a93aec7764185ee9", "ppu": 100, "nativeSize": [163,229], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1380, "layerValue": 0, "bounds": [92.20642,-104.64,196.5264,41.92001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 26,
+      "path": "Scale/SLOTS/25_pen",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [335.51,-106.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "25_pen", "guid": "9c15045ed6775224e8c5cc3d21e8d57e", "ppu": 100, "nativeSize": [65,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1350, "layerValue": 0, "bounds": [170.9264,-107.84,212.5264,-28.47997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/25_pen/25_pen_sd",
+      "parentPath": "Scale/SLOTS/25_pen",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "25_pen_sd", "guid": "53f87063cf98c244baededfe1fc8f707", "ppu": 100, "nativeSize": [65,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1360, "layerValue": 0, "bounds": [170.9264,-110.4,212.5264,-31.03997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 27,
+      "path": "Scale/SLOTS/26_pen",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [401.51,-100.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "26_pen", "guid": "a5c9f83dda5d28549ad52b60cae165ac", "ppu": 100, "nativeSize": [105,188], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1330, "layerValue": 0, "bounds": [200.3664,-124.48,267.5664,-4.16001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/26_pen/26_pen_sd",
+      "parentPath": "Scale/SLOTS/26_pen",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "26_pen_sd", "guid": "9440b51ab9cee83438f05fe585b8cf5a", "ppu": 100, "nativeSize": [105,188], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1340, "layerValue": 0, "bounds": [200.3664,-127.04,267.5664,-6.72001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 28,
+      "path": "Scale/SLOTS/27_note",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [367.01,-177.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "27_note", "guid": "3790b31f72367374b9e6f45bcf417ae8", "ppu": 100, "nativeSize": [98,114], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1310, "layerValue": 0, "bounds": [180.5264,-150.08,243.2464,-77.11997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/27_note/27_note_sd",
+      "parentPath": "Scale/SLOTS/27_note",
+      "active": true,
+      "pos": [1.00002,-2.00005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "27_note_sd", "guid": "6309054dac7bc7a47b77e3c2c039c678", "ppu": 100, "nativeSize": [98,114], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1320, "layerValue": 0, "bounds": [181.1664,-151.36,243.8864,-78.4], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 29,
+      "path": "Scale/SLOTS/28_shelf",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [424.0099,-272.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "28_shelf", "guid": "acf223288bb6b304b98667f2c185dbc7", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1290, "layerValue": 0, "bounds": [209.9664,-268.48,286.7664,-80.32001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/28_shelf/28_shelf_sd",
+      "parentPath": "Scale/SLOTS/28_shelf",
+      "active": true,
+      "pos": [2.00005,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "28_shelf_sd", "guid": "78a45438baf1bab4a94078e1c64065cb", "ppu": 100, "nativeSize": [120,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1300, "layerValue": 0, "bounds": [211.2464,-270.4,288.0464,-82.24001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 30,
+      "path": "Scale/SLOTS/29_shelf",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [581.5099,-364,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf", "guid": "0627700247368cb46b3f08869d29869f", "ppu": 100, "nativeSize": [401,379], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1270, "layerValue": 0, "bounds": [220.8463,-354.24,477.4863,-111.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/29_shelf/29_shelf_top3",
+      "parentPath": "Scale/SLOTS/29_shelf",
+      "active": true,
+      "pos": [77.50015,-8.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf_top3", "guid": "e59ee1c49c0ed9249872deaeac39ebe6", "ppu": 100, "nativeSize": [246,214], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1170, "layerValue": 0, "bounds": [320.0464,-306.88,477.4864,-169.92], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/29_shelf/29_shelf_top1",
+      "parentPath": "Scale/SLOTS/29_shelf",
+      "active": true,
+      "pos": [-2.49996,-48.99998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf_top1", "guid": "5956d894ff2f6684baa41eb7ff9648b8", "ppu": 100, "nativeSize": [380,239], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1220, "layerValue": 0, "bounds": [225.9664,-340.8,469.1664,-187.84], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/29_shelf/29_shelf_sd",
+      "parentPath": "Scale/SLOTS/29_shelf",
+      "active": true,
+      "pos": [2.00005,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf_sd", "guid": "a1300ca33ce72a3418c1e0cd0f34cd20", "ppu": 100, "nativeSize": [401,379], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1280, "layerValue": 0, "bounds": [222.1264,-356.16,478.7664,-113.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/29_shelf/29_shelf_top2",
+      "parentPath": "Scale/SLOTS/29_shelf",
+      "active": true,
+      "pos": [-50,68.00003,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "29_shelf_top2", "guid": "cf1398e4570b6c6499b953d86bb1e0ae", "ppu": 100, "nativeSize": [263,187], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1200, "layerValue": 0, "bounds": [233.0064,-249.28,401.3264,-129.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 31,
+      "path": "Scale/SLOTS/30_chess",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [496.5101,-389,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "30_chess", "guid": "e0a1e4e221529a540a0ce5089bf85561", "ppu": 100, "nativeSize": [189,133], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1250, "layerValue": 0, "bounds": [234.2865,-291.52,355.2465,-206.4], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/30_chess/30_chess_sd",
+      "parentPath": "Scale/SLOTS/30_chess",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "30_chess_sd", "guid": "6dd76aed247acfd40980986a38c89988", "ppu": 100, "nativeSize": [189,133], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1260, "layerValue": 0, "bounds": [234.2865,-294.08,355.2465,-208.96], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 32,
+      "path": "Scale/SLOTS/31_xephinh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [639.01,-449,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "31_xephinh", "guid": "bca70d2e5d56ab8498f68920ba2c0a4d", "ppu": 100, "nativeSize": [204,147], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1230, "layerValue": 0, "bounds": [320.6864,-334.4,451.2464,-240.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/31_xephinh/31_xephinh_sd",
+      "parentPath": "Scale/SLOTS/31_xephinh",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "31_xephinh_sd", "guid": "3f8baa5c6f4b8704099860c0c86aec99", "ppu": 100, "nativeSize": [204,147], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1240, "layerValue": 0, "bounds": [320.6864,-336.96,451.2464,-242.88], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 33,
+      "path": "Scale/SLOTS/32_tray",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [509.0101,-303.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "32_tray", "guid": "2c0ca2574233fdd4f9bd0a0e9ac4b4af", "ppu": 100, "nativeSize": [202,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1210, "layerValue": 0, "bounds": [238.1264,-239.68,367.4064,-148.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 34,
+      "path": "Scale/SLOTS/33_tray",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [641.5099,-365.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "33_tray", "guid": "9287debfa3488d0449ff32d9efbe46f4", "ppu": 100, "nativeSize": [203,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1180, "layerValue": 0, "bounds": [322.6064,-279.36,452.5264,-188.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/33_tray/33_tray_sd",
+      "parentPath": "Scale/SLOTS/33_tray",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "33_tray_sd", "guid": "5bcdc9330d5e6444989400f1ca037b0d", "ppu": 100, "nativeSize": [203,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1190, "layerValue": 0, "bounds": [322.6064,-281.92,452.5264,-191.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 35,
+      "path": "Scale/SLOTS/34_tree",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [492.0101,-191.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "34_tree", "guid": "f847a0036f6a7664b90153b4d1364ae9", "ppu": 100, "nativeSize": [178,166], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1150, "layerValue": 0, "bounds": [234.9264,-175.68,348.8464,-69.44], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/34_tree/34_tree_sd",
+      "parentPath": "Scale/SLOTS/34_tree",
+      "active": true,
+      "pos": [0,-2.49996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "34_tree_sd", "guid": "137bb05ec18d62b419921fa24140c3d8", "ppu": 100, "nativeSize": [178,171], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1160, "layerValue": 0, "bounds": [234.9264,-178.88,348.8464,-69.43996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 36,
+      "path": "Scale/SLOTS/35_tree",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [584.0101,-235.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "35_tree", "guid": "18fdca04c7a0d61429a11726384ff16f", "ppu": 100, "nativeSize": [134,164], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1130, "layerValue": 0, "bounds": [307.8864,-203.2,393.6464,-98.23997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/35_tree/35_tree_sd",
+      "parentPath": "Scale/SLOTS/35_tree",
+      "active": true,
+      "pos": [0,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "35_tree_sd", "guid": "2c4817177f6c32d4982f136ba082924f", "ppu": 100, "nativeSize": [134,170], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1140, "layerValue": 0, "bounds": [307.8864,-207.04,393.6464,-98.24001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 37,
+      "path": "Scale/SLOTS/36_tree",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [677.51,-289.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "36_tree", "guid": "2f459ead1781aab45a3bbf332552bb9d", "ppu": 100, "nativeSize": [141,148], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1110, "layerValue": 0, "bounds": [365.4864,-232.64,455.7264,-137.92], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/36_tree/36_tree_sd",
+      "parentPath": "Scale/SLOTS/36_tree",
+      "active": true,
+      "pos": [0,-3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "36_tree_sd", "guid": "66831aa2be746a04587e5e9231700b16", "ppu": 100, "nativeSize": [141,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1120, "layerValue": 0, "bounds": [365.4864,-236.48,455.7264,-137.92], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 38,
+      "path": "Scale/SLOTS/37_plant",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-845.49,-299.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "37_plant", "guid": "91f0160021f01f245917d7071c854d3d", "ppu": 100, "nativeSize": [205,288], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1090, "layerValue": 0, "bounds": [-629.7136,-283.84,-498.5135,-99.51999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/37_plant/37_plant_sd",
+      "parentPath": "Scale/SLOTS/37_plant",
+      "active": true,
+      "pos": [0,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "37_plant_sd", "guid": "1e2c5e3ce9378be48aa43e0a3050d783", "ppu": 100, "nativeSize": [205,294], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1100, "layerValue": 0, "bounds": [-629.7136,-287.68,-498.5135,-99.51997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 39,
+      "path": "Scale/SLOTS/38_table",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [50.50999,-382,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1070, "layerValue": 0, "bounds": [-109.3936,-347.2,128.0464,-141.76], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/38_table/38_table_sd",
+      "parentPath": "Scale/SLOTS/38_table",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table_sd", "guid": "5849f89cc7691814986ae67e8ee74dad", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1080, "layerValue": 0, "bounds": [-109.3936,-347.2,128.0464,-141.76], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 40,
+      "path": "Scale/SLOTS/39_balo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-44.99,-476.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo", "guid": "0adc68bf4c5d22b45b9bcec4902e83c2", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1050, "layerValue": 0, "bounds": [-79.9536,-349.76,-23.6336,-260.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/39_balo/39_balo_sd",
+      "parentPath": "Scale/SLOTS/39_balo",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo_sd", "guid": "c44760c5ee645f943bbd375708a984ce", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1060, "layerValue": 0, "bounds": [-79.9536,-352.32,-23.6336,-262.72], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/39_balo/balo-1-On-Off",
+      "parentPath": "Scale/SLOTS/39_balo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo_1",
+      "parentPath": "Scale/SLOTS/39_balo/balo-1-On-Off",
+      "active": false,
+      "pos": [1.1,5.60002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo_1", "guid": "3c6884b45b2e9e44bbeda12b9e1df019", "ppu": 100, "nativeSize": [93,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 0, "layerValue": 0, "bounds": [-80.8496,-350.656,-21.3296,-252.096], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo_1/39_balo_1 che",
+      "parentPath": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo_1",
+      "active": true,
+      "pos": [0.6,-27.4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo_1_che", "guid": "200cb8b0f1d044545b770f1e40bd1cdb", "ppu": 100, "nativeSize": [91,98], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 2, "layerValue": 0, "bounds": [-79.82561,-350.272,-21.5856,-287.552], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo_1/hopbut2",
+      "parentPath": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo_1",
+      "active": false,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "hopbut2", "guid": "6d665e8d1e0a9a8478394e4db21adde9", "ppu": 100, "nativeSize": [74,99], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 1, "layerValue": 0, "bounds": [-74.76961,-333.056,-27.4096,-269.696], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/39_balo/balo-1-On-Off/39_balo",
+      "parentPath": "Scale/SLOTS/39_balo/balo-1-On-Off",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "39_balo", "guid": "0adc68bf4c5d22b45b9bcec4902e83c2", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1050, "layerValue": 0, "bounds": [-79.9536,-349.76,-23.6336,-260.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 41,
+      "path": "Scale/SLOTS/40_chair",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [160.51,-441.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1030, "layerValue": 0, "bounds": [21.80641,-358.08,137.6464,-207.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/40_chair/40_chair_top",
+      "parentPath": "Scale/SLOTS/40_chair",
+      "active": true,
+      "pos": [34.99994,39.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair_top", "guid": "5ef53d30c7c9afd4389c6f7cc978b12b", "ppu": 100, "nativeSize": [111,156], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -990, "layerValue": 0, "bounds": [66.60637,-306.88,137.6464,-207.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/40_chair/40_chair_sd",
+      "parentPath": "Scale/SLOTS/40_chair",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair_sd", "guid": "aebc62f0f2431224c8baab3ec49e882b", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1040, "layerValue": 0, "bounds": [21.80641,-358.08,137.6464,-207.04], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 42,
+      "path": "Scale/SLOTS/41_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [56.01002,-299.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "41_book", "guid": "50ea2d4161fa0cd4993d14f0a066164f", "ppu": 100, "nativeSize": [210,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1010, "layerValue": 0, "bounds": [-54.35358,-236.48,80.0464,-146.88], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/41_book/41_book_sd",
+      "parentPath": "Scale/SLOTS/41_book",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "41_book_sd", "guid": "a176077724fea8c4798f2df7bdd78f3d", "ppu": 100, "nativeSize": [210,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1020, "layerValue": 0, "bounds": [-54.35358,-239.04,80.0464,-149.44], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 43,
+      "path": "Scale/SLOTS/42_char",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [158.01,-350,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "42_char", "guid": "b4fc41450db0a44439cc757144505442", "ppu": 100, "nativeSize": [186,223], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -1000, "layerValue": 0, "bounds": [18.60637,-295.36,137.6464,-152.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/42_char/Spine GameObject (HocSinh_02)",
+      "parentPath": "Scale/SLOTS/42_char",
+      "active": true,
+      "pos": [0.8,-124.1,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "render": { "sortingOrder": -1000, "layerValue": 0, "bounds": [78.63837,-303.424,78.63837,-303.424] }
+    },
+    {
+      "siblingIndex": 44,
+      "path": "Scale/SLOTS/43_table",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-311.49,-555.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -970, "layerValue": 0, "bounds": [-341.0736,-458.56,-103.6336,-253.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/43_table/43_table_sd",
+      "parentPath": "Scale/SLOTS/43_table",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table_sd", "guid": "5849f89cc7691814986ae67e8ee74dad", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -980, "layerValue": 0, "bounds": [-341.0736,-458.56,-103.6336,-253.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 45,
+      "path": "Scale/SLOTS/44_balo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-404.99,-655.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo", "guid": "8d14105d7994e014da820c08c9ba61e5", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -950, "layerValue": 0, "bounds": [-310.3536,-464.32,-254.0336,-374.72], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/44_balo/44_balo_sd",
+      "parentPath": "Scale/SLOTS/44_balo",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo_sd", "guid": "5b2a5f0d5d5998744b4a155a5aea07a4", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -960, "layerValue": 0, "bounds": [-310.3536,-466.88,-254.0336,-377.28], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/44_balo/balo-2-On-Off",
+      "parentPath": "Scale/SLOTS/44_balo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo_2",
+      "parentPath": "Scale/SLOTS/44_balo/balo-2-On-Off",
+      "active": false,
+      "pos": [0,5.9,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo_2", "guid": "0b54e141350c67245a71ca0de0f1365b", "ppu": 100, "nativeSize": [93,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -950, "layerValue": 0, "bounds": [-311.9536,-465.024,-252.4336,-366.464], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo_2/hopbut1",
+      "parentPath": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo_2",
+      "active": false,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "hopbut1", "guid": "af487df5b5537c84abcc7915bb2f847a", "ppu": 100, "nativeSize": [74,99], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -949, "layerValue": 0, "bounds": [-305.8736,-447.424,-258.5136,-384.064], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo_2/44_balo_2 che",
+      "parentPath": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo_2",
+      "active": true,
+      "pos": [0.7,-27.8,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo_2_che", "guid": "841c602c15729c745b1aea1c7d2e675c", "ppu": 100, "nativeSize": [91,99], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -948, "layerValue": 0, "bounds": [-310.8656,-465.216,-252.6256,-401.856], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/44_balo/balo-2-On-Off/44_balo",
+      "parentPath": "Scale/SLOTS/44_balo/balo-2-On-Off",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "44_balo", "guid": "8d14105d7994e014da820c08c9ba61e5", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -950, "layerValue": 0, "bounds": [-310.3536,-464.32,-254.0336,-374.72], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 46,
+      "path": "Scale/SLOTS/45_chair",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-206.49,-638.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -930, "layerValue": 0, "bounds": [-213.0736,-484.1599,-97.2336,-333.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/45_chair/45_chair_top",
+      "parentPath": "Scale/SLOTS/45_chair",
+      "active": true,
+      "pos": [35.00004,40.50002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "45_chair_top", "guid": "e008249be51836e46963a649fb46d567", "ppu": 100, "nativeSize": [111,155], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -870, "layerValue": 0, "bounds": [-168.2736,-432.32,-97.23357,-333.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/45_chair/45_chair_sd",
+      "parentPath": "Scale/SLOTS/45_chair",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair_sd", "guid": "aebc62f0f2431224c8baab3ec49e882b", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -940, "layerValue": 0, "bounds": [-213.0736,-484.1599,-97.2336,-333.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 47,
+      "path": "Scale/SLOTS/46_paper",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-271.99,-472.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "46_paper", "guid": "cf463a4e2f3239946b3c9c9bebe689e7", "ppu": 100, "nativeSize": [192,113], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -910, "layerValue": 0, "bounds": [-258.5136,-338.88,-135.6336,-266.56], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/46_paper/46_paper_sd",
+      "parentPath": "Scale/SLOTS/46_paper",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "46_paper_sd", "guid": "dbb5f69c3ce8a8841aa146a3e655c7f4", "ppu": 100, "nativeSize": [192,113], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -920, "layerValue": 0, "bounds": [-258.5136,-341.44,-135.6336,-269.12], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 48,
+      "path": "Scale/SLOTS/47_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-394.49,-490,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "47_book", "guid": "fdf6e2fa89ca66344a890f3b062cea89", "ppu": 100, "nativeSize": [151,115], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -890, "layerValue": 0, "bounds": [-323.7936,-350.4,-227.1536,-276.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/47_book/47_book_sd",
+      "parentPath": "Scale/SLOTS/47_book",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "47_book_sd", "guid": "ab300ed90b8d6ce4a98d5bdc66bca193", "ppu": 100, "nativeSize": [151,115], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -900, "layerValue": 0, "bounds": [-323.7936,-352.96,-227.1536,-279.36], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 49,
+      "path": "Scale/SLOTS/48_char",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-197.49,-518.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "48_char", "guid": "96fb37341ccda554991d0f6bf25fdf6b", "ppu": 100, "nativeSize": [217,262], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -880, "layerValue": 0, "bounds": [-218.8336,-415.68,-79.95358,-248], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/48_char/Spine GameObject (HocSinh_01)",
+      "parentPath": "Scale/SLOTS/48_char",
+      "active": true,
+      "pos": [10.6,-132.9,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "render": { "sortingOrder": -880, "layerValue": 0, "bounds": [-142.6096,-416.896,-142.6096,-416.896] }
+    },
+    {
+      "siblingIndex": 50,
+      "path": "Scale/SLOTS/49_table",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [446.51,-572.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -850, "layerValue": 0, "bounds": [144.0464,-469.44,381.4864,-264], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/49_table/49_table_sd",
+      "parentPath": "Scale/SLOTS/49_table",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table_sd", "guid": "5849f89cc7691814986ae67e8ee74dad", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -860, "layerValue": 0, "bounds": [144.0464,-469.44,381.4864,-264], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 51,
+      "path": "Scale/SLOTS/50_balo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [365.01,-673.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo", "guid": "4fd29a6d30a94994daad50a8ceb9a659", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -830, "layerValue": 0, "bounds": [182.4464,-475.8399,238.7664,-386.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/50_balo/50_balo_sd",
+      "parentPath": "Scale/SLOTS/50_balo",
+      "active": true,
+      "pos": [0,-4.00004,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo_sd", "guid": "be4f11f809fee484492258e5a78cbd5f", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -840, "layerValue": 0, "bounds": [182.4464,-478.4,238.7664,-388.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/50_balo/balo-4-On-Off",
+      "parentPath": "Scale/SLOTS/50_balo",
+      "active": true,
+      "pos": [0,-5.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo_4",
+      "parentPath": "Scale/SLOTS/50_balo/balo-4-On-Off",
+      "active": false,
+      "pos": [0,12.7,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo_4", "guid": "1c567c32746abeb46903cf4f259afd42", "ppu": 100, "nativeSize": [93,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -830, "layerValue": 0, "bounds": [180.8464,-475.712,240.3664,-377.152], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo_4/banh",
+      "parentPath": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo_4",
+      "active": false,
+      "pos": [0,-7.19995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh", "guid": "11e690c8f294032469478aceabfc9c41", "ppu": 100, "nativeSize": [80,101], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -829, "layerValue": 0, "bounds": [185.0064,-463.3599,236.2064,-398.7199], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo_4/50_balo_4 che",
+      "parentPath": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo_4",
+      "active": true,
+      "pos": [1,-30.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo_4_che", "guid": "cfbf5c1fd6f8132469370ea3dabeff54", "ppu": 100, "nativeSize": [91,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -828, "layerValue": 0, "bounds": [182.1264,-476.352,240.3664,-414.912], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/50_balo/balo-4-On-Off/50_balo",
+      "parentPath": "Scale/SLOTS/50_balo/balo-4-On-Off",
+      "active": true,
+      "pos": [0,5.50005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "50_balo", "guid": "4fd29a6d30a94994daad50a8ceb9a659", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -830, "layerValue": 0, "bounds": [182.4464,-475.8399,238.7664,-386.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 52,
+      "path": "Scale/SLOTS/51_chair",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [561.51,-635.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -810, "layerValue": 0, "bounds": [278.4464,-482.24,394.2864,-331.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/51_chair/51_chair_top",
+      "parentPath": "Scale/SLOTS/51_chair",
+      "active": true,
+      "pos": [35.00004,42.99998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "51_chair_top", "guid": "1c14b0aa129cfc94f9350d65ef877eab", "ppu": 100, "nativeSize": [111,150], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -790, "layerValue": 0, "bounds": [323.2464,-427.2,394.2864,-331.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/51_chair/51_chair_sd",
+      "parentPath": "Scale/SLOTS/51_chair",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair_sd", "guid": "aebc62f0f2431224c8baab3ec49e882b", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -820, "layerValue": 0, "bounds": [278.4464,-482.24,394.2864,-331.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 53,
+      "path": "Scale/SLOTS/52_char",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [534.51,-547.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "52_char", "guid": "bd6573f0b00cf6644b1bbcb9bb462a33", "ppu": 100, "nativeSize": [167,242], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -800, "layerValue": 0, "bounds": [265.6464,-427.8399,372.5264,-272.96], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/52_char/Spine GameObject (HocSinh_04)",
+      "parentPath": "Scale/SLOTS/52_char",
+      "active": true,
+      "pos": [21.2,-132.3,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "render": { "sortingOrder": -800, "layerValue": 0, "bounds": [332.6544,-435.072,332.6544,-435.072] }
+    },
+    {
+      "siblingIndex": 54,
+      "path": "Scale/SLOTS/53_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [384.01,-470,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "53_book", "guid": "1beb09b27c5177047a857bc1265e03b7", "ppu": 100, "nativeSize": [144,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -770, "layerValue": 0, "bounds": [176.6864,-352.96,268.8464,-248.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/53_book/53_book_sd",
+      "parentPath": "Scale/SLOTS/53_book",
+      "active": true,
+      "pos": [0,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "53_book_sd", "guid": "a06a5d051f3b988409e09380d97576f5", "ppu": 100, "nativeSize": [144,169], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -780, "layerValue": 0, "bounds": [176.6864,-356.8,268.8464,-248.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 55,
+      "path": "Scale/SLOTS/54_char",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [273.51,-618,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "54_char", "guid": "3a367e765bc82da45ba687d5e3e77816", "ppu": 100, "nativeSize": [161,253], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -750, "layerValue": 0, "bounds": [100.5264,-476.48,203.5664,-314.56], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/54_char/Spine GameObject (HocSinh_03)",
+      "parentPath": "Scale/SLOTS/54_char",
+      "active": true,
+      "pos": [4.3,-124.6,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "render": { "sortingOrder": -750, "layerValue": 0, "bounds": [154.7984,-475.264,154.7984,-475.264] }
+    },
+    {
+      "siblingIndex": 56,
+      "path": "Scale/SLOTS/55_table",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [75.50999,-744,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table", "guid": "6b5cd62eeafb25c459081a34cd785cb8", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -730, "layerValue": 0, "bounds": [-93.39361,-578.88,144.0464,-373.44], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/55_table/55_table_sd",
+      "parentPath": "Scale/SLOTS/55_table",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "38_table_sd", "guid": "5849f89cc7691814986ae67e8ee74dad", "ppu": 100, "nativeSize": [371,321], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -740, "layerValue": 0, "bounds": [-93.39361,-578.88,144.0464,-373.44], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 57,
+      "path": "Scale/SLOTS/56_balo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [1.01,-844.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo", "guid": "04787ae14cf4e3a4e897e0abea1f3876", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -710, "layerValue": 0, "bounds": [-50.5136,-585.28,5.8064,-495.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/56_balo/56_balo_sd",
+      "parentPath": "Scale/SLOTS/56_balo",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo_sd", "guid": "32e533728b3ee0e4a829afb0e32eb985", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -720, "layerValue": 0, "bounds": [-50.5136,-587.84,5.8064,-498.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/56_balo/balo-3-On-Off",
+      "parentPath": "Scale/SLOTS/56_balo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo_3",
+      "parentPath": "Scale/SLOTS/56_balo/balo-3-On-Off",
+      "active": false,
+      "pos": [0.4,7.2,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo_3", "guid": "2085da554844b8142b2308796442bef0", "ppu": 100, "nativeSize": [93,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -710, "layerValue": 0, "bounds": [-51.8576,-585.152,7.6624,-486.592], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo_3/56_balo_3 che",
+      "parentPath": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo_3",
+      "active": true,
+      "pos": [0.8,-29.90002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo_3_che", "guid": "143c29042a7233b48af4214c6c918e96", "ppu": 100, "nativeSize": [92,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -708, "layerValue": 0, "bounds": [-51.0256,-585.728,7.8544,-524.288], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo_3/keptoc",
+      "parentPath": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo_3",
+      "active": false,
+      "pos": [-0.4,-7.1999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "keptoc", "guid": "ccbcfdb654680f74e84c7681dabaa1f6", "ppu": 100, "nativeSize": [74,78], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -709, "layerValue": 0, "bounds": [-46.0336,-565.4399,1.3264,-515.5199], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/56_balo/balo-3-On-Off/56_balo",
+      "parentPath": "Scale/SLOTS/56_balo/balo-3-On-Off",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "56_balo", "guid": "04787ae14cf4e3a4e897e0abea1f3876", "ppu": 100, "nativeSize": [88,140], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -710, "layerValue": 0, "bounds": [-50.5136,-585.28,5.8064,-495.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 58,
+      "path": "Scale/SLOTS/57_chair",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [186.5101,-817.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair", "guid": "f654587bf872d864d9efd96f46e05d2d", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -690, "layerValue": 0, "bounds": [38.44643,-598.7199,154.2864,-447.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/57_chair/57_chair_sd",
+      "parentPath": "Scale/SLOTS/57_chair",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "40_chair_sd", "guid": "aebc62f0f2431224c8baab3ec49e882b", "ppu": 100, "nativeSize": [181,236], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -700, "layerValue": 0, "bounds": [38.44643,-598.7199,154.2864,-447.68], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 59,
+      "path": "Scale/SLOTS/59_pen",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [126.6,-646.2,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "59_pen", "guid": "086a02ec3ac0f024d9ad6d551f7a1ad0", "ppu": 100, "nativeSize": [148,53], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -650, "layerValue": 0, "bounds": [10.664,-430.528,105.384,-396.608], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 60,
+      "path": "Scale/SLOTS/60_book",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [11.51005,-662,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "60_book", "guid": "d8318693ba6114d4b9d767573bfd4fc1", "ppu": 100, "nativeSize": [157,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -630, "layerValue": 0, "bounds": [-65.87357,-469.44,34.60643,-377.92], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/60_book/60_book_sd",
+      "parentPath": "Scale/SLOTS/60_book",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "60_book_sd", "guid": "f16ed970753af8f49b87d96e61a73898", "ppu": 100, "nativeSize": [157,143], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -640, "layerValue": 0, "bounds": [-65.87357,-472,34.60643,-380.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 61,
+      "path": "Scale/SLOTS/61_machine",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [59.00999,600.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "61_machine", "guid": "c057197a33470d9408a8a9be9e82ede4", "ppu": 100, "nativeSize": [304,234], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -610, "layerValue": 0, "bounds": [-82.5136,309.4399,112.0464,459.2], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/61_machine/61_machine_sd",
+      "parentPath": "Scale/SLOTS/61_machine",
+      "active": true,
+      "pos": [4,1.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "61_machine_sd", "guid": "3474fd107a92a4e4b9d1239b3d55e0c1", "ppu": 100, "nativeSize": [304,234], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -620, "layerValue": 0, "bounds": [-79.95361,310.08,114.6064,459.84], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 62,
+      "path": "Scale/SLOTS/62_trash",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [770.5101,-476.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "62_trash", "guid": "058989ceeadac4344b6bdd5cf6370189", "ppu": 100, "nativeSize": [157,198], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -590, "layerValue": 0, "bounds": [419.8864,-368.32,520.3665,-241.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/62_trash/62_trash_sd",
+      "parentPath": "Scale/SLOTS/62_trash",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "62_trash_sd", "guid": "86d527a97da7820448379f62a36e8601", "ppu": 100, "nativeSize": [157,198], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -600, "layerValue": 0, "bounds": [419.8864,-370.88,520.3665,-244.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 63,
+      "path": "Scale/SLOTS/63_trash",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [872.5099,-475.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "63_trash", "guid": "5cbf1cbdb0205b140a93c6de875e4067", "ppu": 100, "nativeSize": [199,336], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -570, "layerValue": 0, "bounds": [471.7264,-411.84,599.0863,-196.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/63_trash/63_trash_top",
+      "parentPath": "Scale/SLOTS/63_trash",
+      "active": true,
+      "pos": [52.00005,-121.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "63_trash_top", "guid": "6324a8f5015f40344a801724251556dd", "ppu": 100, "nativeSize": [95,93], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -540, "layerValue": 0, "bounds": [538.2864,-411.84,599.0864,-352.32], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/63_trash/63_trash_sd",
+      "parentPath": "Scale/SLOTS/63_trash",
+      "active": true,
+      "pos": [2.00005,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "63_trash_sd", "guid": "71dd956d7d9e9154584ae273d28ff201", "ppu": 100, "nativeSize": [199,336], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -580, "layerValue": 0, "bounds": [473.0064,-414.4,600.3663,-199.36], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 64,
+      "path": "Scale/SLOTS/64_brush",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [892.0101,-479.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_brush", "guid": "da3bf29fdd96e754fa8c05f3ac92248e", "ppu": 100, "nativeSize": [152,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -550, "layerValue": 0, "bounds": [499.2465,-387.52,596.5265,-226.24], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/64_brush/64_brush_sd",
+      "parentPath": "Scale/SLOTS/64_brush",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_brush_sd", "guid": "3e16b39e5bee7d540bfa92929139f876", "ppu": 100, "nativeSize": [152,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -560, "layerValue": 0, "bounds": [499.2465,-390.08,596.5265,-228.8], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 65,
+      "path": "Scale/SLOTS/64_board",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-472.49,89.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_board", "guid": "fba8404532ff79c48a667329d32b7c78", "ppu": 100, "nativeSize": [505,545], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -520, "layerValue": 0, "bounds": [-486.9936,-116.8,-163.7936,232], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/64_board/64_board_sd",
+      "parentPath": "Scale/SLOTS/64_board",
+      "active": true,
+      "pos": [-4,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "64_board_sd", "guid": "0e0cfa7c4f7f6eb428920fd1e2cf8636", "ppu": 100, "nativeSize": [505,545], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -530, "layerValue": 0, "bounds": [-489.5536,-119.36,-166.3536,229.44], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 66,
+      "path": "Scale/SLOTS/65_board",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-319.99,156.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "65_board", "guid": "db0e12a78a9dc6d42a6852905eda7afe", "ppu": 100, "nativeSize": [200,412], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -500, "layerValue": 0, "bounds": [-291.7936,-31.68002,-163.7936,232], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/65_board/65_board_sd",
+      "parentPath": "Scale/SLOTS/65_board",
+      "active": true,
+      "pos": [-2.99997,-2.99997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "65_board_sd", "guid": "2702c582174a8e04fbfad3c1939503c1", "ppu": 100, "nativeSize": [200,412], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -510, "layerValue": 0, "bounds": [-293.7136,-33.6,-165.7136,230.08], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 67,
+      "path": "Scale/SLOTS/66_maychieu",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-495.99,302.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "66_maychieu", "guid": "7cc1df6109fb4b64fa15bbe37b252af3", "ppu": 100, "nativeSize": [402,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -480, "layerValue": 0, "bounds": [-469.0736,120.64,-211.7936,266.56], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/66_maychieu/66_maychieu_sd",
+      "parentPath": "Scale/SLOTS/66_maychieu",
+      "active": true,
+      "pos": [-3.00002,-2.99988,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "66_maychieu_sd", "guid": "75343556a88700342a844d541a3cdb5c", "ppu": 100, "nativeSize": [402,228], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -490, "layerValue": 0, "bounds": [-470.9936,118.7201,-213.7136,264.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 68,
+      "path": "Scale/SLOTS/67_calendar",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [223.51,195.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "67_calendar", "guid": "a9bec5e30a1ac184f8ff0083903085a6", "ppu": 100, "nativeSize": [197,248], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -460, "layerValue": 0, "bounds": [57.00641,45.76,183.0864,204.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/67_calendar/67_calendar_sd",
+      "parentPath": "Scale/SLOTS/67_calendar",
+      "active": true,
+      "pos": [4,-1.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "67_calendar_sd", "guid": "cdc5c7e41adbacf45992b824f24d690d", "ppu": 100, "nativeSize": [197,248], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -470, "layerValue": 0, "bounds": [59.56641,45.11998,185.6464,203.84], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 69,
+      "path": "Scale/SLOTS/68_lamp",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [881.5099,186.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp", "guid": "d2ff293f366133443b43793e34f0279d", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -440, "layerValue": 0, "bounds": [492.8463,75.83998,589.4864,162.88], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/68_lamp/68_lamp_sd",
+      "parentPath": "Scale/SLOTS/68_lamp",
+      "active": true,
+      "pos": [4.00009,1.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp_sd", "guid": "2fbf7d84570761b4393b3bfd1e6cfa28", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -450, "layerValue": 0, "bounds": [495.4064,76.48,592.0464,163.52], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 70,
+      "path": "Scale/SLOTS/69_lamp",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [265.51,473.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp", "guid": "d2ff293f366133443b43793e34f0279d", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -420, "layerValue": 0, "bounds": [98.60642,259.52,195.2464,346.56], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/69_lamp/69_lamp_sd",
+      "parentPath": "Scale/SLOTS/69_lamp",
+      "active": true,
+      "pos": [4,0.99983,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "68_lamp_sd", "guid": "2fbf7d84570761b4393b3bfd1e6cfa28", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -430, "layerValue": 0, "bounds": [101.1664,260.1599,197.8064,347.1999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 71,
+      "path": "Scale/SLOTS/70_lamp",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-476.49,438.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "70_lamp", "guid": "ff8e82e04f1dffb4d9c819a221b55bb9", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -400, "layerValue": 0, "bounds": [-376.2736,237.12,-279.6336,324.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/70_lamp/70_lamp_sd",
+      "parentPath": "Scale/SLOTS/70_lamp",
+      "active": true,
+      "pos": [-4,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "70_lamp_sd", "guid": "3fc8b71d97da7de4b82ab2a1d429da62", "ppu": 100, "nativeSize": [151,136], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -410, "layerValue": 0, "bounds": [-378.8336,237.12,-282.1936,324.16], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 72,
+      "path": "Scale/SLOTS/72_table",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-572.49,-355.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "72_table", "guid": "47a55fef59bc9dc43ac65d80f977b0f4", "ppu": 100, "nativeSize": [349,332], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -380, "layerValue": 0, "bounds": [-501.0735,-333.76,-277.7136,-121.28], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/72_table/72_table_top",
+      "parentPath": "Scale/SLOTS/72_table",
+      "active": true,
+      "pos": [52,54,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "72_table_top", "guid": "9ba7321c476a189468457ad30f337e4b", "ppu": 100, "nativeSize": [163,142], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -350, "layerValue": 0, "bounds": [-408.2736,-238.4,-303.9536,-147.52], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/72_table/71_table_sd",
+      "parentPath": "Scale/SLOTS/72_table",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "71_table_sd", "guid": "515a0d6b666aa8449955793e0328382b", "ppu": 100, "nativeSize": [349,332], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -390, "layerValue": 0, "bounds": [-501.0735,-336.32,-277.7136,-123.84], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 73,
+      "path": "Scale/SLOTS/73_laptop",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-563.99,-248.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "73_laptop", "guid": "eb3ae0ea6baeee84393d06ea152b04b7", "ppu": 100, "nativeSize": [152,128], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -360, "layerValue": 0, "bounds": [-432.5936,-200,-335.3136,-118.08], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/73_laptop/73_laptop_sd",
+      "parentPath": "Scale/SLOTS/73_laptop",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "73_laptop_sd", "guid": "22a97e757a0fff74a9c91339afa1eea2", "ppu": 100, "nativeSize": [152,128], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -370, "layerValue": 0, "bounds": [-432.5936,-202.56,-335.3136,-120.64], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 74,
+      "path": "Scale/SLOTS/73_char",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-316.49,-129.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "73_char", "guid": "f240ff7a1e4a7854bace9ac1170530ce", "ppu": 100, "nativeSize": [351,292], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -330, "layerValue": 0, "bounds": [-337.8736,-176.32,-113.2336,10.56], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/73_char/Spine GameObject (GiaoVien)",
+      "parentPath": "Scale/SLOTS/73_char",
+      "active": true,
+      "pos": [52.2,-143.4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "render": { "sortingOrder": -330, "layerValue": 0, "bounds": [-192.1456,-174.656,-192.1456,-174.656] }
+    },
+    {
+      "siblingIndex": 75,
+      "path": "Scale/SLOTS/74_ribbon",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [646.0099,449.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_ribbon", "guid": "2205f271db7f0f14e88e8bf28c8fcde7", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -310, "layerValue": 0, "bounds": [188.8464,160.3201,592.0464,415.0401], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/74_ribbon/74_ribbon_sd",
+      "parentPath": "Scale/SLOTS/74_ribbon",
+      "active": true,
+      "pos": [4.00009,3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "74_ribbon_sd", "guid": "435fcac8fdfcc014bb3870c58492cd50", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -320, "layerValue": 0, "bounds": [191.4064,162.88,594.6064,417.6], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 76,
+      "path": "Scale/SLOTS/75_ribbon",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-498.99,595.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "75_ribbon", "guid": "e388f1037ab5e74428b8752a433bb28e", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -290, "layerValue": 0, "bounds": [-543.9536,253.76,-140.7536,508.48], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/75_ribbon/75_ribbon_sd",
+      "parentPath": "Scale/SLOTS/75_ribbon",
+      "active": true,
+      "pos": [-2.99997,3.00007,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "75_ribbon_sd", "guid": "bcb53fabfeb3ecb4eb046f9f6ae66c66", "ppu": 100, "nativeSize": [630,398], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -300, "layerValue": 0, "bounds": [-545.8736,255.68,-142.6736,510.4], "flipX": false, "flipY": false }
+    }
+  ],
+  "conflicts": [
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/74_box", "rangeB": [-1840,-1830], "overlappingPairs": 12 },
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/maychieu", "rangeB": [-1770,-1760], "overlappingPairs": 10 },
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/7_book", "rangeB": [-1700,-1690], "overlappingPairs": 11 },
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/8_book", "rangeB": [-1680,-1670], "overlappingPairs": 14 },
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/9_book", "rangeB": [-1660,-1650], "overlappingPairs": 14 },
+    { "a": "Scale/SLOTS/6_shelf", "rangeA": [-1860,-1610], "b": "Scale/SLOTS/10_book", "rangeB": [-1630,-1620], "overlappingPairs": 8 },
+    { "a": "Scale/SLOTS/14_box", "rangeA": [-1540,-1500], "b": "Scale/SLOTS/15_paper", "rangeB": [-1520,-1520], "overlappingPairs": 3 },
+    { "a": "Scale/SLOTS/14_box", "rangeA": [-1540,-1500], "b": "Scale/SLOTS/16_book", "rangeB": [-1510,-1510], "overlappingPairs": 3 },
+    { "a": "Scale/SLOTS/29_shelf", "rangeA": [-1280,-1170], "b": "Scale/SLOTS/30_chess", "rangeB": [-1260,-1250], "overlappingPairs": 10 },
+    { "a": "Scale/SLOTS/29_shelf", "rangeA": [-1280,-1170], "b": "Scale/SLOTS/31_xephinh", "rangeB": [-1240,-1230], "overlappingPairs": 10 },
+    { "a": "Scale/SLOTS/29_shelf", "rangeA": [-1280,-1170], "b": "Scale/SLOTS/32_tray", "rangeB": [-1210,-1210], "overlappingPairs": 5 },
+    { "a": "Scale/SLOTS/29_shelf", "rangeA": [-1280,-1170], "b": "Scale/SLOTS/33_tray", "rangeB": [-1190,-1180], "overlappingPairs": 10 },
+    { "a": "Scale/SLOTS/40_chair", "rangeA": [-1040,-990], "b": "Scale/SLOTS/41_book", "rangeB": [-1020,-1010], "overlappingPairs": 6 },
+    { "a": "Scale/SLOTS/40_chair", "rangeA": [-1040,-990], "b": "Scale/SLOTS/42_char", "rangeB": [-1000,-1000], "overlappingPairs": 6 },
+    { "a": "Scale/SLOTS/45_chair", "rangeA": [-940,-870], "b": "Scale/SLOTS/46_paper", "rangeB": [-920,-910], "overlappingPairs": 6 },
+    { "a": "Scale/SLOTS/45_chair", "rangeA": [-940,-870], "b": "Scale/SLOTS/48_char", "rangeB": [-880,-880], "overlappingPairs": 6 },
+    { "a": "Scale/SLOTS/51_chair", "rangeA": [-820,-790], "b": "Scale/SLOTS/52_char", "rangeB": [-800,-800], "overlappingPairs": 5 },
+    { "a": "Scale/SLOTS/63_trash", "rangeA": [-580,-540], "b": "Scale/SLOTS/64_brush", "rangeB": [-560,-550], "overlappingPairs": 6 },
+    { "a": "Scale/SLOTS/72_table", "rangeA": [-390,-350], "b": "Scale/SLOTS/73_laptop", "rangeB": [-370,-360], "overlappingPairs": 6 }
+  ]
+}
