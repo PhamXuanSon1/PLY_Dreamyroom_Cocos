@@ -3,7 +3,7 @@
  * Sử dụng hệ thống âm thanh từ PLY_SoundManager (sm).
  */
 
-import { _decorator, BoxCollider2D, Collider2D, Component, Enum, EventTouch, Node, ParticleSystem2D, sp, Sprite, UITransform, Vec2, Vec3 } from 'cc';
+import { _decorator, BoxCollider2D, Collider2D, Component, Enum, EventTouch, Node, ParticleSystem2D, sp, Sorting2D, Sprite, UITransform, Vec2, Vec3 } from 'cc';
 import { DreamyInputManager, InputPriority, IPointerHandler } from '../core/DreamyInputManager';
 import { ItemGraphic } from './ItemGraphic';
 import { ItemMovement } from './ItemMovement';
@@ -91,6 +91,13 @@ export class ItemController extends Component implements IPointerHandler {
             + 'Đích đã có item ghép vào thì không nhận item khác nữa.',
     })
     sharedTargets: Node[] = [];
+
+    @property({
+        tooltip: 'Dùng cho nhóm item KHÁC hình nhưng đổi chỗ được cho nhau (VD balo khác màu). Ghép vào đích dùng chung '
+            + 'của item khác -> đổi chỗ (vị trí, thứ tự vẽ) Target Point gốc của item này với đích đó, nên hiện đúng hình của item này.',
+        visible(this: ItemController) { return this.sharedTargets.length > 0; },
+    })
+    swapWithSharedTarget = false;
 
     /** Target Point gốc (gán trong Inspector), giữ lại trước khi bị đổi sang đích dùng chung khác. */
     private homeTarget: Node | null = null;
@@ -306,6 +313,41 @@ export class ItemController extends Component implements IPointerHandler {
         // Ghi lại sprite của đích mới để restoreTargetSprites() lúc ghép xong trả đúng màu
         // (đích mới có thể đang bị item khác tô bóng persistent).
         this.itemGraphic.handleTargetSprites(newTarget, true);
+    }
+
+    /**
+     * swapWithSharedTarget: item thả vào chỗ của đích dùng chung `spot` -> đem Target Point gốc của item tới chỗ đó
+     * (đổi vị trí, sibling index, Sorting2D order với `spot`) và trả về Target Point gốc để ghép vào.
+     * Mỗi item luôn ghép vào đích gốc của chính nó nên đích gốc không bao giờ bị item khác chiếm;
+     * `spot` dời về chỗ cũ của đích gốc và vẫn trống cho item khác.
+     */
+    private swapHomeTargetInto(spot: Node): Node {
+        const home = this.homeTarget ?? this.targetPoint;
+        if (!home || !home.isValid || home === spot || ItemController.isTargetClaimed(home)) return spot;
+
+        const homeWorld = home.worldPosition.clone();
+        const spotWorld = spot.worldPosition.clone();
+        home.setWorldPosition(spotWorld);
+        spot.setWorldPosition(homeWorld);
+
+        if (home.parent && home.parent === spot.parent) {
+            const hi = home.getSiblingIndex();
+            const si = spot.getSiblingIndex();
+            home.setSiblingIndex(si);
+            spot.setSiblingIndex(hi);
+        }
+
+        // Sorting2D: dời order cả nhánh theo chênh lệch order của 2 node gốc
+        const hs = Sorting2D ? home.getComponent(Sorting2D) : null;
+        const ss = Sorting2D ? spot.getComponent(Sorting2D) : null;
+        if (hs && ss) {
+            const delta = ss.sortingOrder - hs.sortingOrder;
+            if (delta !== 0) {
+                for (const s of home.getComponentsInChildren(Sorting2D)) s.sortingOrder += delta;
+                for (const s of spot.getComponentsInChildren(Sorting2D)) s.sortingOrder -= delta;
+            }
+        }
+        return home;
     }
 
     /**
@@ -548,7 +590,7 @@ export class ItemController extends Component implements IPointerHandler {
                 this.snapFailed();
                 return;
             }
-            this.switchTarget(snapTarget);
+            this.switchTarget(this.swapWithSharedTarget ? this.swapHomeTargetInto(snapTarget) : snapTarget);
             this.moveToTarget();
         } else {
             this.reportWrongDrop();
