@@ -34,7 +34,7 @@
       "uuid": "cd5cb729-eb3d-4740-9984-ae0a52366814"
     },
     "3.Sprites\\Chung": {
-      "time": 1796351345047.0332,
+      "time": 1796975513963.3022,
       "uuid": "9def9b2b-946d-4e03-9044-3dfbbb6ec505"
     },
     "3.Sprites\\WinCard": {
@@ -70,7 +70,7 @@
       "uuid": "69ef2075-b341-4d91-b7b8-abc5337622d4"
     },
     "7.Scripts\\Tool": {
-      "time": 1795598710327.993,
+      "time": 1796955353976.1978,
       "uuid": "4ee28933-deb0-4266-8f3b-25071b1a6ef8"
     },
     "7.Scripts\\Utils": {
@@ -122,7 +122,7 @@
       "uuid": "59acbb9a-95c1-4780-9edc-f7a5cce7a121"
     },
     "7.Scripts\\MyScript\\item": {
-      "time": 1796287267327.7727,
+      "time": 1796956340599.4167,
       "uuid": "bfadb7c9-2f8a-4ecc-830b-35afa8393bc8"
     },
     "7.Scripts\\MyScript\\managers": {
@@ -346,7 +346,7 @@
       "uuid": "9dd37341-4308-4704-88cb-e8bc39a3cbfb"
     },
     "7.Scripts\\MyScript\\item\\ItemController.ts": {
-      "time": 1796287267327.7727,
+      "time": 1796956340551.9355,
       "uuid": "ffc0c2df-0287-40ef-8beb-7f4381ae1550"
     },
     "7.Scripts\\MyScript\\item\\ItemGraphic.ts": {
@@ -872,7 +872,7 @@
       "uuid": "36219f24-f537-45aa-b30d-0cad073f95ba"
     },
     "4.Sounds": {
-      "time": 1796292991477.1455,
+      "time": 1796975451982.2498,
       "uuid": "5728f6d5-27c9-4801-9b4e-7d211d2831e1"
     },
     "5.Prefabs": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1796955222666.7837,
+      "time": 1796976386126.2458,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -3634,7 +3634,7 @@
       "time": 1796955147716.0813
     },
     "0.Spines\\Spine": {
-      "time": 1796955148018.8506,
+      "time": 1796955242777.3237,
       "uuid": "1485cbc5-768f-4418-b9f8-8eab1149d207"
     },
     "0.Spines\\Spine\\GiaoVien_Material.mat.meta": {
@@ -3888,6 +3888,34 @@
     "0.Spines\\Spine\\GiaoVien.png": {
       "time": 1788755302839.4382,
       "uuid": "38e8a78e-a4e4-4e26-8564-af5191ae5a1a"
+    },
+    "7.Scripts\\Tool\\AutoPlaceCheat.ts.meta": {
+      "time": 1796955353982.254
+    },
+    "7.Scripts\\Tool\\AutoPlaceCheat.ts": {
+      "time": 1796955342594.138,
+      "uuid": "93a4b880-c3a5-4d66-ac13-b2b3ace42a32"
+    },
+    "4.Sounds\\angry.mp3.meta": {
+      "time": 1796956870307.883
+    },
+    "4.Sounds\\angry.mp3": {
+      "time": 1796956847197.5874,
+      "uuid": "e6530822-ea9e-41c1-8beb-3917c592f921"
+    },
+    "4.Sounds\\Cartoon Minions Talking (mp3cut.net).mp3.meta": {
+      "time": 1796975452007.883
+    },
+    "4.Sounds\\Cartoon Minions Talking (mp3cut.net).mp3": {
+      "time": 1796975440537.0073,
+      "uuid": "b7e625bf-be7c-450f-920a-d6a5a64994fc"
+    },
+    "3.Sprites\\Chung\\fx_window_glass_glow_ply45.png.meta": {
+      "time": 1796975513997.6182
+    },
+    "3.Sprites\\Chung\\fx_window_glass_glow_ply45.png": {
+      "time": 1796975508391.578,
+      "uuid": "bf553e84-d377-43aa-813c-18c94134b087"
     }
   },
   "missing": {}
