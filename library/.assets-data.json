@@ -1185,7 +1185,6 @@
         "af84c47e-a79a-4ce7-8f5c-692ce3df2a6b@f9941",
         "95796b53-7eea-4c14-a106-7d941f67da0e@f9941",
         "7f4d2204-9b58-4431-a312-f263d4ce000e",
-        "bf553e84-d377-43aa-813c-18c94134b087@f9941",
         "16552f19-0562-4eed-80ca-7060dfc1e64b@f9941",
         "30b1ad44-c029-42d2-909a-18ff9591ca50@f9941",
         "f1df6d94-8bae-4a11-81fb-97615f41db3a@f9941",
@@ -1298,6 +1297,7 @@
         "6552ad12-84b5-48e0-a939-01d869d4fc5d@f9941",
         "3c03af00-5cf4-45a0-b43f-7be761bb9f8e@f9941",
         "3e8b6649-46cf-4139-85d8-3a6012d465ce@f9941",
+        "85312b50-a475-4439-b95a-3f9586523f6d@f9941",
         "d6d1845b-3dd5-4c4c-b9bd-39a2c21bcc20@f9941",
         "aec0e58d-a986-4070-8e66-119dee330992@f9941",
         "594a757e-637f-4dea-9723-748023f3565f@f9941",
@@ -1324,7 +1324,7 @@
         "ff6bca25-cdd5-4efa-99e9-2d5d80fe41e1@f9941",
         "99f83d0a-864c-402d-8d11-217f38f926ae@f9941",
         "e1fc69b2-618c-4694-9672-0920e014cfe4",
-        "802cbcc6-1640-4b0c-a0c8-e2de13096574",
+        "3c3d013c-0bff-4809-9e92-349b9110e031",
         "02842ae9-80e4-4a46-8329-dec48c04553b",
         "cf290993-bd80-4b5d-9467-489786c65616",
         "a88a5c3e-fe57-4d78-ba1e-73e9803bcce9",
@@ -112306,6 +112306,4323 @@
     "value": {
       "depends": [
         "bf553e84-d377-43aa-813c-18c94134b087@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c57d3210-c1c2-4045-bcde-a84bd987743c": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6ab63c6c-04eb-41bd-bc43-9d4ec745c8dc": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3cae5df0-d7f8-4626-aca8-756ce57d19e2": {
+    "url": "db://assets/3.Sprites/Ply65",
+    "value": {},
+    "versionCode": 1
+  },
+  "75b9fc02-9b49-4139-9413-857554519253": {
+    "url": "db://assets/3.Sprites/Ply65/sprites",
+    "value": {},
+    "versionCode": 1
+  },
+  "54672d9a-4be8-47e0-a3be-611d97eac448": {
+    "url": "db://assets/3.Sprites/Ply65/Level1246_Scale.json",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0d67d607-82b1-4b9b-ab81-0a2e12e4ade9": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_sàn_.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "115e93aa-6f38-41a3-acb4-f3f308d1b7fb": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tuyết.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "108c28c7-fed5-4806-b9dc-9757371f73e8": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tường.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c57d3210-c1c2-4045-bcde-a84bd987743c@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len.png@6c48a",
+    "value": {
+      "depends": [
+        "c57d3210-c1c2-4045-bcde-a84bd987743c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0d67d607-82b1-4b9b-ab81-0a2e12e4ade9@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_sàn_.png@6c48a",
+    "value": {
+      "depends": [
+        "0d67d607-82b1-4b9b-ab81-0a2e12e4ade9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "115e93aa-6f38-41a3-acb4-f3f308d1b7fb@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tuyết.png@6c48a",
+    "value": {
+      "depends": [
+        "115e93aa-6f38-41a3-acb4-f3f308d1b7fb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6ab63c6c-04eb-41bd-bc43-9d4ec745c8dc@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "6ab63c6c-04eb-41bd-bc43-9d4ec745c8dc"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c57d3210-c1c2-4045-bcde-a84bd987743c@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len.png@f9941",
+    "value": {
+      "depends": [
+        "c57d3210-c1c2-4045-bcde-a84bd987743c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5e8922a8-23ab-4c0d-915e-80e5b96cb17a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6ab63c6c-04eb-41bd-bc43-9d4ec745c8dc@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/3_cuộn_len_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "6ab63c6c-04eb-41bd-bc43-9d4ec745c8dc@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "108c28c7-fed5-4806-b9dc-9757371f73e8@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tường.png@6c48a",
+    "value": {
+      "depends": [
+        "108c28c7-fed5-4806-b9dc-9757371f73e8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "502240d8-449e-4135-87ee-7b98066eab37": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "115e93aa-6f38-41a3-acb4-f3f308d1b7fb@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tuyết.png@f9941",
+    "value": {
+      "depends": [
+        "115e93aa-6f38-41a3-acb4-f3f308d1b7fb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4a5a52c4-ceaa-4a34-b312-09a87e463881": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0d67d607-82b1-4b9b-ab81-0a2e12e4ade9@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_sàn_.png@f9941",
+    "value": {
+      "depends": [
+        "0d67d607-82b1-4b9b-ab81-0a2e12e4ade9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a1592df9-1a60-467d-ac16-a1298ceb6c3a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "108c28c7-fed5-4806-b9dc-9757371f73e8@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/base_tường.png@f9941",
+    "value": {
+      "depends": [
+        "108c28c7-fed5-4806-b9dc-9757371f73e8@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "11630330-a7c3-4b72-a7f3-6096c55da57b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4a5a52c4-ceaa-4a34-b312-09a87e463881@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn.png@6c48a",
+    "value": {
+      "depends": [
+        "4a5a52c4-ceaa-4a34-b312-09a87e463881"
+      ]
+    },
+    "versionCode": 1
+  },
+  "502240d8-449e-4135-87ee-7b98066eab37@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "502240d8-449e-4135-87ee-7b98066eab37"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a1592df9-1a60-467d-ac16-a1298ceb6c3a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "a1592df9-1a60-467d-ac16-a1298ceb6c3a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5e8922a8-23ab-4c0d-915e-80e5b96cb17a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_.png@6c48a",
+    "value": {
+      "depends": [
+        "5e8922a8-23ab-4c0d-915e-80e5b96cb17a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "502240d8-449e-4135-87ee-7b98066eab37@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "502240d8-449e-4135-87ee-7b98066eab37@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cd0de7ec-9f6a-4b75-8a8d-10372de35ffc": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4a5a52c4-ceaa-4a34-b312-09a87e463881@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn.png@f9941",
+    "value": {
+      "depends": [
+        "4a5a52c4-ceaa-4a34-b312-09a87e463881@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bbaff36f-b916-448c-8d70-613318eb8aea": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "11630330-a7c3-4b72-a7f3-6096c55da57b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì.png@6c48a",
+    "value": {
+      "depends": [
+        "11630330-a7c3-4b72-a7f3-6096c55da57b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a1592df9-1a60-467d-ac16-a1298ceb6c3a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_tròn_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "a1592df9-1a60-467d-ac16-a1298ceb6c3a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "400863ba-7d5c-4b32-a1c4-b7377073b660": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5e8922a8-23ab-4c0d-915e-80e5b96cb17a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bàn_.png@f9941",
+    "value": {
+      "depends": [
+        "5e8922a8-23ab-4c0d-915e-80e5b96cb17a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "88606cce-c9d3-41bd-9d98-24b19f7eb8be": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cd0de7ec-9f6a-4b75-8a8d-10372de35ffc@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "cd0de7ec-9f6a-4b75-8a8d-10372de35ffc"
+      ]
+    },
+    "versionCode": 1
+  },
+  "400863ba-7d5c-4b32-a1c4-b7377073b660@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "400863ba-7d5c-4b32-a1c4-b7377073b660"
+      ]
+    },
+    "versionCode": 1
+  },
+  "11630330-a7c3-4b72-a7f3-6096c55da57b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì.png@f9941",
+    "value": {
+      "depends": [
+        "11630330-a7c3-4b72-a7f3-6096c55da57b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d8ae1479-fcf6-486a-82a7-815a747675b2": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cd0de7ec-9f6a-4b75-8a8d-10372de35ffc@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bánh_mì_cut.png@f9941",
+    "value": {
+      "depends": [
+        "cd0de7ec-9f6a-4b75-8a8d-10372de35ffc@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "30ee5aa2-fa57-45b5-adc5-c85d66c475e2": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chan.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bbaff36f-b916-448c-8d70-613318eb8aea@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa.png@6c48a",
+    "value": {
+      "depends": [
+        "bbaff36f-b916-448c-8d70-613318eb8aea"
+      ]
+    },
+    "versionCode": 1
+  },
+  "400863ba-7d5c-4b32-a1c4-b7377073b660@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "400863ba-7d5c-4b32-a1c4-b7377073b660@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b4f264c6-b860-4215-a016-48ea06fa053c": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88606cce-c9d3-41bd-9d98-24b19f7eb8be@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà.png@6c48a",
+    "value": {
+      "depends": [
+        "88606cce-c9d3-41bd-9d98-24b19f7eb8be"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bbaff36f-b916-448c-8d70-613318eb8aea@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_hoa.png@f9941",
+    "value": {
+      "depends": [
+        "bbaff36f-b916-448c-8d70-613318eb8aea@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5983537d-5b82-4c9c-83d7-76a54e681659": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88606cce-c9d3-41bd-9d98-24b19f7eb8be@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà.png@f9941",
+    "value": {
+      "depends": [
+        "88606cce-c9d3-41bd-9d98-24b19f7eb8be@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9f4ffbb1-8002-4e06-ad6b-b24ecd99372f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d8ae1479-fcf6-486a-82a7-815a747675b2@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "d8ae1479-fcf6-486a-82a7-815a747675b2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d8ae1479-fcf6-486a-82a7-815a747675b2@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/bình_trà_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "d8ae1479-fcf6-486a-82a7-815a747675b2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7956bb90-2af9-4c88-8746-66ae55437283": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "30ee5aa2-fa57-45b5-adc5-c85d66c475e2@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chan.png@6c48a",
+    "value": {
+      "depends": [
+        "30ee5aa2-fa57-45b5-adc5-c85d66c475e2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9f4ffbb1-8002-4e06-ad6b-b24ecd99372f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ.png@6c48a",
+    "value": {
+      "depends": [
+        "9f4ffbb1-8002-4e06-ad6b-b24ecd99372f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9f4ffbb1-8002-4e06-ad6b-b24ecd99372f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ.png@f9941",
+    "value": {
+      "depends": [
+        "9f4ffbb1-8002-4e06-ad6b-b24ecd99372f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "67d27ac0-caef-40e0-bb42-7dd84b7bf0ea": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "30ee5aa2-fa57-45b5-adc5-c85d66c475e2@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chan.png@f9941",
+    "value": {
+      "depends": [
+        "30ee5aa2-fa57-45b5-adc5-c85d66c475e2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a065205c-1d67-40c7-82ca-374fcad1a3b6": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7956bb90-2af9-4c88-8746-66ae55437283@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2.png@6c48a",
+    "value": {
+      "depends": [
+        "7956bb90-2af9-4c88-8746-66ae55437283"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b4f264c6-b860-4215-a016-48ea06fa053c@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông.png@6c48a",
+    "value": {
+      "depends": [
+        "b4f264c6-b860-4215-a016-48ea06fa053c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "67d27ac0-caef-40e0-bb42-7dd84b7bf0ea@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "67d27ac0-caef-40e0-bb42-7dd84b7bf0ea"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5983537d-5b82-4c9c-83d7-76a54e681659@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "5983537d-5b82-4c9c-83d7-76a54e681659"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7956bb90-2af9-4c88-8746-66ae55437283@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2.png@f9941",
+    "value": {
+      "depends": [
+        "7956bb90-2af9-4c88-8746-66ae55437283@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e9bd2e4d-da6f-45bd-a6d4-85503c252b91": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a065205c-1d67-40c7-82ca-374fcad1a3b6@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "a065205c-1d67-40c7-82ca-374fcad1a3b6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5983537d-5b82-4c9c-83d7-76a54e681659@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "5983537d-5b82-4c9c-83d7-76a54e681659@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0f68bdb6-5450-429a-83a1-b9ac6472be15": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b4f264c6-b860-4215-a016-48ea06fa053c@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chuột_bông.png@f9941",
+    "value": {
+      "depends": [
+        "b4f264c6-b860-4215-a016-48ea06fa053c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "db47682b-64bb-49e7-bdf1-2e963a70ad3c": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a065205c-1d67-40c7-82ca-374fcad1a3b6@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "a065205c-1d67-40c7-82ca-374fcad1a3b6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "67d27ac0-caef-40e0-bb42-7dd84b7bf0ea@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chậu_cây_nhỏ_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "67d27ac0-caef-40e0-bb42-7dd84b7bf0ea@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fbb48900-a74d-4178-934c-501504c63045": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "258e5259-1709-428b-b40b-ea618c1eaf60": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e9bd2e4d-da6f-45bd-a6d4-85503c252b91@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách.png@6c48a",
+    "value": {
+      "depends": [
+        "e9bd2e4d-da6f-45bd-a6d4-85503c252b91"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fbb48900-a74d-4178-934c-501504c63045@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "fbb48900-a74d-4178-934c-501504c63045"
+      ]
+    },
+    "versionCode": 1
+  },
+  "db47682b-64bb-49e7-bdf1-2e963a70ad3c@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len.png@6c48a",
+    "value": {
+      "depends": [
+        "db47682b-64bb-49e7-bdf1-2e963a70ad3c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e9bd2e4d-da6f-45bd-a6d4-85503c252b91@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách.png@f9941",
+    "value": {
+      "depends": [
+        "e9bd2e4d-da6f-45bd-a6d4-85503c252b91@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9cc769dd-daec-422b-a511-f5e1ccd5084b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fbb48900-a74d-4178-934c-501504c63045@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "fbb48900-a74d-4178-934c-501504c63045@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "db47682b-64bb-49e7-bdf1-2e963a70ad3c@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cuộn_len.png@f9941",
+    "value": {
+      "depends": [
+        "db47682b-64bb-49e7-bdf1-2e963a70ad3c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5e9abf63-5918-4907-945e-7522d4500c5e": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8966f420-4790-400b-afe3-50881c56a164": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0f68bdb6-5450-429a-83a1-b9ac6472be15@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "0f68bdb6-5450-429a-83a1-b9ac6472be15"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0f68bdb6-5450-429a-83a1-b9ac6472be15@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/chồng_sách_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "0f68bdb6-5450-429a-83a1-b9ac6472be15@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fb18d7ee-86ec-4b96-88ec-981229a6fb87": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "258e5259-1709-428b-b40b-ea618c1eaf60@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây.png@6c48a",
+    "value": {
+      "depends": [
+        "258e5259-1709-428b-b40b-ea618c1eaf60"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9cc769dd-daec-422b-a511-f5e1ccd5084b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2.png@6c48a",
+    "value": {
+      "depends": [
+        "9cc769dd-daec-422b-a511-f5e1ccd5084b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5e9abf63-5918-4907-945e-7522d4500c5e@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "5e9abf63-5918-4907-945e-7522d4500c5e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8966f420-4790-400b-afe3-50881c56a164@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3.png@6c48a",
+    "value": {
+      "depends": [
+        "8966f420-4790-400b-afe3-50881c56a164"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5e9abf63-5918-4907-945e-7522d4500c5e@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "5e9abf63-5918-4907-945e-7522d4500c5e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "235524a8-65fe-4c41-bee1-65058dee2eb7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "258e5259-1709-428b-b40b-ea618c1eaf60@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây.png@f9941",
+    "value": {
+      "depends": [
+        "258e5259-1709-428b-b40b-ea618c1eaf60@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c1b0ddcb-55b3-44bc-9738-a24cc57aa69e": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9cc769dd-daec-422b-a511-f5e1ccd5084b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_2.png@f9941",
+    "value": {
+      "depends": [
+        "9cc769dd-daec-422b-a511-f5e1ccd5084b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8966f420-4790-400b-afe3-50881c56a164@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3.png@f9941",
+    "value": {
+      "depends": [
+        "8966f420-4790-400b-afe3-50881c56a164@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "76bf4182-0d98-4a10-a0ca-043dc841c2ae": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh__shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3520e4e3-27d8-4c24-9304-12fae58bb8d6": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fb18d7ee-86ec-4b96-88ec-981229a6fb87@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "fb18d7ee-86ec-4b96-88ec-981229a6fb87"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fb18d7ee-86ec-4b96-88ec-981229a6fb87@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_3_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "fb18d7ee-86ec-4b96-88ec-981229a6fb87@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fc67e531-a6b9-4237-a4c0-f560c42886a2": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3520e4e3-27d8-4c24-9304-12fae58bb8d6@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "3520e4e3-27d8-4c24-9304-12fae58bb8d6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c1b0ddcb-55b3-44bc-9738-a24cc57aa69e@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "c1b0ddcb-55b3-44bc-9738-a24cc57aa69e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "76bf4182-0d98-4a10-a0ca-043dc841c2ae@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh__shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "76bf4182-0d98-4a10-a0ca-043dc841c2ae"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c1b0ddcb-55b3-44bc-9738-a24cc57aa69e@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_cut.png@f9941",
+    "value": {
+      "depends": [
+        "c1b0ddcb-55b3-44bc-9738-a24cc57aa69e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "90e37dc7-2bee-45f3-a4e1-80dde16250c7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "235524a8-65fe-4c41-bee1-65058dee2eb7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_.png@6c48a",
+    "value": {
+      "depends": [
+        "235524a8-65fe-4c41-bee1-65058dee2eb7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "76bf4182-0d98-4a10-a0ca-043dc841c2ae@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh__shadow.png@f9941",
+    "value": {
+      "depends": [
+        "76bf4182-0d98-4a10-a0ca-043dc841c2ae@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3520e4e3-27d8-4c24-9304-12fae58bb8d6@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "3520e4e3-27d8-4c24-9304-12fae58bb8d6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7311c61d-c1d4-497d-8aa8-311a46e1ba5b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b3e86d79-5125-4b8e-85b9-e5ff9e4e3ee6": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fc67e531-a6b9-4237-a4c0-f560c42886a2@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời.png@6c48a",
+    "value": {
+      "depends": [
+        "fc67e531-a6b9-4237-a4c0-f560c42886a2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "235524a8-65fe-4c41-bee1-65058dee2eb7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_cảnh_.png@f9941",
+    "value": {
+      "depends": [
+        "235524a8-65fe-4c41-bee1-65058dee2eb7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d78235d3-a1f3-489b-917d-02d6631302bb": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fc67e531-a6b9-4237-a4c0-f560c42886a2@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời.png@f9941",
+    "value": {
+      "depends": [
+        "fc67e531-a6b9-4237-a4c0-f560c42886a2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "636ead8f-2fe3-4812-830d-921a40d27439": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "90e37dc7-2bee-45f3-a4e1-80dde16250c7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "90e37dc7-2bee-45f3-a4e1-80dde16250c7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b3e86d79-5125-4b8e-85b9-e5ff9e4e3ee6@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "b3e86d79-5125-4b8e-85b9-e5ff9e4e3ee6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b3e86d79-5125-4b8e-85b9-e5ff9e4e3ee6@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "b3e86d79-5125-4b8e-85b9-e5ff9e4e3ee6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b5e7831d-8bdc-4242-ae60-dc9bfb44ee7c": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "90e37dc7-2bee-45f3-a4e1-80dde16250c7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_ngoài_trời_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "90e37dc7-2bee-45f3-a4e1-80dde16250c7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "90407175-f6db-48e7-a7a7-35c106ec60ad": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d78235d3-a1f3-489b-917d-02d6631302bb@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết.png@6c48a",
+    "value": {
+      "depends": [
+        "d78235d3-a1f3-489b-917d-02d6631302bb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "636ead8f-2fe3-4812-830d-921a40d27439@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2.png@6c48a",
+    "value": {
+      "depends": [
+        "636ead8f-2fe3-4812-830d-921a40d27439"
+      ]
+    },
+    "versionCode": 1
+  },
+  "636ead8f-2fe3-4812-830d-921a40d27439@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2.png@f9941",
+    "value": {
+      "depends": [
+        "636ead8f-2fe3-4812-830d-921a40d27439@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "810b6efe-bf2c-4cf2-aa56-c16d002957e6": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d78235d3-a1f3-489b-917d-02d6631302bb@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết.png@f9941",
+    "value": {
+      "depends": [
+        "d78235d3-a1f3-489b-917d-02d6631302bb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7e73a2be-a0e7-4573-b909-0e6478217ab0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b5e7831d-8bdc-4242-ae60-dc9bfb44ee7c@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "b5e7831d-8bdc-4242-ae60-dc9bfb44ee7c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7311c61d-c1d4-497d-8aa8-311a46e1ba5b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà.png@6c48a",
+    "value": {
+      "depends": [
+        "7311c61d-c1d4-497d-8aa8-311a46e1ba5b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "90407175-f6db-48e7-a7a7-35c106ec60ad@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "90407175-f6db-48e7-a7a7-35c106ec60ad"
+      ]
+    },
+    "versionCode": 1
+  },
+  "810b6efe-bf2c-4cf2-aa56-c16d002957e6@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi.png@6c48a",
+    "value": {
+      "depends": [
+        "810b6efe-bf2c-4cf2-aa56-c16d002957e6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7311c61d-c1d4-497d-8aa8-311a46e1ba5b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cây_thông_trong_nhà.png@f9941",
+    "value": {
+      "depends": [
+        "7311c61d-c1d4-497d-8aa8-311a46e1ba5b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e2d70654-5c52-4b71-b6cd-7174ec47b32b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "90407175-f6db-48e7-a7a7-35c106ec60ad@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "90407175-f6db-48e7-a7a7-35c106ec60ad@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59e43e53-1b10-4ec1-bfef-7bd82a815b6b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7e73a2be-a0e7-4573-b909-0e6478217ab0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "7e73a2be-a0e7-4573-b909-0e6478217ab0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b5e7831d-8bdc-4242-ae60-dc9bfb44ee7c@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cục_tuyết_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "b5e7831d-8bdc-4242-ae60-dc9bfb44ee7c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44f893c0-5bdb-4370-8785-94e588ea414b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "810b6efe-bf2c-4cf2-aa56-c16d002957e6@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi.png@f9941",
+    "value": {
+      "depends": [
+        "810b6efe-bf2c-4cf2-aa56-c16d002957e6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "43e75c73-c266-48be-9cf8-9d20d5203a23": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7e73a2be-a0e7-4573-b909-0e6478217ab0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/củi_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "7e73a2be-a0e7-4573-b909-0e6478217ab0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c76ebc83-d2a1-407f-8665-cff538b457f0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e2d70654-5c52-4b71-b6cd-7174ec47b32b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa.png@6c48a",
+    "value": {
+      "depends": [
+        "e2d70654-5c52-4b71-b6cd-7174ec47b32b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59e43e53-1b10-4ec1-bfef-7bd82a815b6b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính.png@6c48a",
+    "value": {
+      "depends": [
+        "59e43e53-1b10-4ec1-bfef-7bd82a815b6b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e2d70654-5c52-4b71-b6cd-7174ec47b32b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa.png@f9941",
+    "value": {
+      "depends": [
+        "e2d70654-5c52-4b71-b6cd-7174ec47b32b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59e43e53-1b10-4ec1-bfef-7bd82a815b6b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính.png@f9941",
+    "value": {
+      "depends": [
+        "59e43e53-1b10-4ec1-bfef-7bd82a815b6b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ad785bd5-cc43-4807-8010-7ec9cb940db1": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5aeb5404-e9d1-4284-acc5-ed0f32b38482": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "43e75c73-c266-48be-9cf8-9d20d5203a23@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "43e75c73-c266-48be-9cf8-9d20d5203a23"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c76ebc83-d2a1-407f-8665-cff538b457f0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ.png@6c48a",
+    "value": {
+      "depends": [
+        "c76ebc83-d2a1-407f-8665-cff538b457f0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44f893c0-5bdb-4370-8785-94e588ea414b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính_2.png@6c48a",
+    "value": {
+      "depends": [
+        "44f893c0-5bdb-4370-8785-94e588ea414b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "43e75c73-c266-48be-9cf8-9d20d5203a23@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "43e75c73-c266-48be-9cf8-9d20d5203a23@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "71af7f1e-e80d-4e46-8eff-c915fc1219e8": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c76ebc83-d2a1-407f-8665-cff538b457f0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ.png@f9941",
+    "value": {
+      "depends": [
+        "c76ebc83-d2a1-407f-8665-cff538b457f0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "60afca82-18a6-4d2e-9d64-df0ebbd619ec": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ad785bd5-cc43-4807-8010-7ec9cb940db1@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "ad785bd5-cc43-4807-8010-7ec9cb940db1"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44f893c0-5bdb-4370-8785-94e588ea414b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_kính_2.png@f9941",
+    "value": {
+      "depends": [
+        "44f893c0-5bdb-4370-8785-94e588ea414b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b269451-b53f-45b1-b997-31b1e3200ddc": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5aeb5404-e9d1-4284-acc5-ed0f32b38482@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor.png@6c48a",
+    "value": {
+      "depends": [
+        "5aeb5404-e9d1-4284-acc5-ed0f32b38482"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ad785bd5-cc43-4807-8010-7ec9cb940db1@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/cửa_sổ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "ad785bd5-cc43-4807-8010-7ec9cb940db1@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dec219de-52f9-4774-8c15-64ac6bb22e40": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5aeb5404-e9d1-4284-acc5-ed0f32b38482@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor.png@f9941",
+    "value": {
+      "depends": [
+        "5aeb5404-e9d1-4284-acc5-ed0f32b38482@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c6f9e0c-9cb3-45ad-8889-19858f3254b7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "60afca82-18a6-4d2e-9d64-df0ebbd619ec@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1.png@6c48a",
+    "value": {
+      "depends": [
+        "60afca82-18a6-4d2e-9d64-df0ebbd619ec"
+      ]
+    },
+    "versionCode": 1
+  },
+  "71af7f1e-e80d-4e46-8eff-c915fc1219e8@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "71af7f1e-e80d-4e46-8eff-c915fc1219e8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b269451-b53f-45b1-b997-31b1e3200ddc@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "8b269451-b53f-45b1-b997-31b1e3200ddc"
+      ]
+    },
+    "versionCode": 1
+  },
+  "71af7f1e-e80d-4e46-8eff-c915fc1219e8@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/decor_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "71af7f1e-e80d-4e46-8eff-c915fc1219e8@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "72ed7723-6b0d-4ec3-9545-4088da68d0c9": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8c6f9e0c-9cb3-45ad-8889-19858f3254b7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "8c6f9e0c-9cb3-45ad-8889-19858f3254b7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b269451-b53f-45b1-b997-31b1e3200ddc@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "8b269451-b53f-45b1-b997-31b1e3200ddc@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dec219de-52f9-4774-8c15-64ac6bb22e40@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2.png@6c48a",
+    "value": {
+      "depends": [
+        "dec219de-52f9-4774-8c15-64ac6bb22e40"
+      ]
+    },
+    "versionCode": 1
+  },
+  "607eb882-f83d-4b89-b151-5d065b1b9d04": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "60afca82-18a6-4d2e-9d64-df0ebbd619ec@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_1.png@f9941",
+    "value": {
+      "depends": [
+        "60afca82-18a6-4d2e-9d64-df0ebbd619ec@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "203265a4-ce0f-44b8-9be5-210f684f8f3b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8c6f9e0c-9cb3-45ad-8889-19858f3254b7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "8c6f9e0c-9cb3-45ad-8889-19858f3254b7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b477c6a-91d1-4bf5-b01d-49cc894bf68f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dec219de-52f9-4774-8c15-64ac6bb22e40@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/dép_2.png@f9941",
+    "value": {
+      "depends": [
+        "dec219de-52f9-4774-8c15-64ac6bb22e40@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "54de971d-d0db-4d49-b372-700b7a735d20": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "72ed7723-6b0d-4ec3-9545-4088da68d0c9@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế.png@6c48a",
+    "value": {
+      "depends": [
+        "72ed7723-6b0d-4ec3-9545-4088da68d0c9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "607eb882-f83d-4b89-b151-5d065b1b9d04@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "607eb882-f83d-4b89-b151-5d065b1b9d04"
+      ]
+    },
+    "versionCode": 1
+  },
+  "203265a4-ce0f-44b8-9be5-210f684f8f3b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ.png@6c48a",
+    "value": {
+      "depends": [
+        "203265a4-ce0f-44b8-9be5-210f684f8f3b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "72ed7723-6b0d-4ec3-9545-4088da68d0c9@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế.png@f9941",
+    "value": {
+      "depends": [
+        "72ed7723-6b0d-4ec3-9545-4088da68d0c9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "15111129-adae-4b99-a4db-78a3b405cb48": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "607eb882-f83d-4b89-b151-5d065b1b9d04@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_cut.png@f9941",
+    "value": {
+      "depends": [
+        "607eb882-f83d-4b89-b151-5d065b1b9d04@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c79da22e-8fcc-4421-a4e4-4ac57477a7c5": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8b477c6a-91d1-4bf5-b01d-49cc894bf68f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "8b477c6a-91d1-4bf5-b01d-49cc894bf68f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "54de971d-d0db-4d49-b372-700b7a735d20@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường.png@6c48a",
+    "value": {
+      "depends": [
+        "54de971d-d0db-4d49-b372-700b7a735d20"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b477c6a-91d1-4bf5-b01d-49cc894bf68f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "8b477c6a-91d1-4bf5-b01d-49cc894bf68f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2cd0715-50db-4902-9cd2-3da6f615bb3a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "203265a4-ce0f-44b8-9be5-210f684f8f3b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ghế_nhỏ.png@f9941",
+    "value": {
+      "depends": [
+        "203265a4-ce0f-44b8-9be5-210f684f8f3b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "54de971d-d0db-4d49-b372-700b7a735d20@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường.png@f9941",
+    "value": {
+      "depends": [
+        "54de971d-d0db-4d49-b372-700b7a735d20@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "06147d56-63fc-4f29-ab3c-a2b791b727d0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7227134c-c3fd-458d-9384-b7ec6e8f4505": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c79da22e-8fcc-4421-a4e4-4ac57477a7c5@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ.png@6c48a",
+    "value": {
+      "depends": [
+        "c79da22e-8fcc-4421-a4e4-4ac57477a7c5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "15111129-adae-4b99-a4db-78a3b405cb48@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "15111129-adae-4b99-a4db-78a3b405cb48"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c79da22e-8fcc-4421-a4e4-4ac57477a7c5@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ.png@f9941",
+    "value": {
+      "depends": [
+        "c79da22e-8fcc-4421-a4e4-4ac57477a7c5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "06147d56-63fc-4f29-ab3c-a2b791b727d0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông.png@6c48a",
+    "value": {
+      "depends": [
+        "06147d56-63fc-4f29-ab3c-a2b791b727d0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b67826c-d04e-4834-8d57-9e0af0ad229a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c2cd0715-50db-4902-9cd2-3da6f615bb3a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "c2cd0715-50db-4902-9cd2-3da6f615bb3a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7227134c-c3fd-458d-9384-b7ec6e8f4505@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "7227134c-c3fd-458d-9384-b7ec6e8f4505"
+      ]
+    },
+    "versionCode": 1
+  },
+  "15111129-adae-4b99-a4db-78a3b405cb48@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giường_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "15111129-adae-4b99-a4db-78a3b405cb48@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d6206bf4-89b7-482a-a889-1b688b0119ef": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "06147d56-63fc-4f29-ab3c-a2b791b727d0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông.png@f9941",
+    "value": {
+      "depends": [
+        "06147d56-63fc-4f29-ab3c-a2b791b727d0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa29e909-472e-45dd-8d0f-e87642221ef8": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7227134c-c3fd-458d-9384-b7ec6e8f4505@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gấu_bông_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "7227134c-c3fd-458d-9384-b7ec6e8f4505@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a4268233-f569-4ed5-b1db-a3e58fa2f291": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c2cd0715-50db-4902-9cd2-3da6f615bb3a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/giỏ_đồ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "c2cd0715-50db-4902-9cd2-3da6f615bb3a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "30595fe6-2e53-4024-80ae-b4f901901e10": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8b67826c-d04e-4834-8d57-9e0af0ad229a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ.png@6c48a",
+    "value": {
+      "depends": [
+        "8b67826c-d04e-4834-8d57-9e0af0ad229a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d6206bf4-89b7-482a-a889-1b688b0119ef@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "d6206bf4-89b7-482a-a889-1b688b0119ef"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8b67826c-d04e-4834-8d57-9e0af0ad229a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ.png@f9941",
+    "value": {
+      "depends": [
+        "8b67826c-d04e-4834-8d57-9e0af0ad229a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c9142e4e-4c9d-459c-9b8e-74c8034fe5f5": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_trên_ghế.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a4268233-f569-4ed5-b1db-a3e58fa2f291@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối.png@6c48a",
+    "value": {
+      "depends": [
+        "a4268233-f569-4ed5-b1db-a3e58fa2f291"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa29e909-472e-45dd-8d0f-e87642221ef8@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "fa29e909-472e-45dd-8d0f-e87642221ef8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "30595fe6-2e53-4024-80ae-b4f901901e10@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "30595fe6-2e53-4024-80ae-b4f901901e10"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d6206bf4-89b7-482a-a889-1b688b0119ef@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_cut.png@f9941",
+    "value": {
+      "depends": [
+        "d6206bf4-89b7-482a-a889-1b688b0119ef@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "529d2f23-985d-42b6-8615-f434ad2668d5": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "30595fe6-2e53-4024-80ae-b4f901901e10@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "30595fe6-2e53-4024-80ae-b4f901901e10@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa29e909-472e-45dd-8d0f-e87642221ef8@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gầm_tủ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "fa29e909-472e-45dd-8d0f-e87642221ef8@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "82fbbca5-5ab4-4ef8-b90a-c534c3e1edec": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d0a707d1-a450-492f-8f5f-9892494b2846": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a4268233-f569-4ed5-b1db-a3e58fa2f291@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối.png@f9941",
+    "value": {
+      "depends": [
+        "a4268233-f569-4ed5-b1db-a3e58fa2f291@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3b65da05-d77b-4178-a947-5434bf211e3b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c9142e4e-4c9d-459c-9b8e-74c8034fe5f5@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_trên_ghế.png@6c48a",
+    "value": {
+      "depends": [
+        "c9142e4e-4c9d-459c-9b8e-74c8034fe5f5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "529d2f23-985d-42b6-8615-f434ad2668d5@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn.png@6c48a",
+    "value": {
+      "depends": [
+        "529d2f23-985d-42b6-8615-f434ad2668d5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "529d2f23-985d-42b6-8615-f434ad2668d5@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn.png@f9941",
+    "value": {
+      "depends": [
+        "529d2f23-985d-42b6-8615-f434ad2668d5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2d85ee76-e8df-44bb-9906-6f9121b4e760": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d0a707d1-a450-492f-8f5f-9892494b2846@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào.png@6c48a",
+    "value": {
+      "depends": [
+        "d0a707d1-a450-492f-8f5f-9892494b2846"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3b65da05-d77b-4178-a947-5434bf211e3b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2.png@6c48a",
+    "value": {
+      "depends": [
+        "3b65da05-d77b-4178-a947-5434bf211e3b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "82fbbca5-5ab4-4ef8-b90a-c534c3e1edec@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "82fbbca5-5ab4-4ef8-b90a-c534c3e1edec"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c9142e4e-4c9d-459c-9b8e-74c8034fe5f5@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_trên_ghế.png@f9941",
+    "value": {
+      "depends": [
+        "c9142e4e-4c9d-459c-9b8e-74c8034fe5f5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c9d9155-9674-460f-b50f-f8df9b8e9151": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d0a707d1-a450-492f-8f5f-9892494b2846@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào.png@f9941",
+    "value": {
+      "depends": [
+        "d0a707d1-a450-492f-8f5f-9892494b2846@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "797e11ac-5d49-4ebf-94ff-b58e982ca111": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "82fbbca5-5ab4-4ef8-b90a-c534c3e1edec@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/gối_tròn_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "82fbbca5-5ab4-4ef8-b90a-c534c3e1edec@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9ceab6ea-e484-4da8-940e-2b8876fe785b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3b65da05-d77b-4178-a947-5434bf211e3b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2.png@f9941",
+    "value": {
+      "depends": [
+        "3b65da05-d77b-4178-a947-5434bf211e3b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a040d537-3ac4-42c9-a2b6-37a17eda70d7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2d85ee76-e8df-44bb-9906-6f9121b4e760@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "2d85ee76-e8df-44bb-9906-6f9121b4e760"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c9d9155-9674-460f-b50f-f8df9b8e9151@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3.png@6c48a",
+    "value": {
+      "depends": [
+        "6c9d9155-9674-460f-b50f-f8df9b8e9151"
+      ]
+    },
+    "versionCode": 1
+  },
+  "797e11ac-5d49-4ebf-94ff-b58e982ca111@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "797e11ac-5d49-4ebf-94ff-b58e982ca111"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2d85ee76-e8df-44bb-9906-6f9121b4e760@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "2d85ee76-e8df-44bb-9906-6f9121b4e760@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "413ace07-593f-4a1f-8718-1ca06cb39e81": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9ceab6ea-e484-4da8-940e-2b8876fe785b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4.png@6c48a",
+    "value": {
+      "depends": [
+        "9ceab6ea-e484-4da8-940e-2b8876fe785b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "797e11ac-5d49-4ebf-94ff-b58e982ca111@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "797e11ac-5d49-4ebf-94ff-b58e982ca111@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6c9d9155-9674-460f-b50f-f8df9b8e9151@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_3.png@f9941",
+    "value": {
+      "depends": [
+        "6c9d9155-9674-460f-b50f-f8df9b8e9151@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d4336c9-38c5-473e-8b60-13db717d3dfe": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f2523b84-92e9-4795-b9bc-32dbf20e50c0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a040d537-3ac4-42c9-a2b6-37a17eda70d7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "a040d537-3ac4-42c9-a2b6-37a17eda70d7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9ceab6ea-e484-4da8-940e-2b8876fe785b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4.png@f9941",
+    "value": {
+      "depends": [
+        "9ceab6ea-e484-4da8-940e-2b8876fe785b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6ad7068-b31f-4ec0-b353-bf55f96c1003": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "413ace07-593f-4a1f-8718-1ca06cb39e81@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "413ace07-593f-4a1f-8718-1ca06cb39e81"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a040d537-3ac4-42c9-a2b6-37a17eda70d7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_4_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "a040d537-3ac4-42c9-a2b6-37a17eda70d7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5628bc2b-9767-4036-b83c-0fcd4b55fa8b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f2523b84-92e9-4795-b9bc-32dbf20e50c0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "f2523b84-92e9-4795-b9bc-32dbf20e50c0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "413ace07-593f-4a1f-8718-1ca06cb39e81@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hàng_rào_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "413ace07-593f-4a1f-8718-1ca06cb39e81@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4eff3d3f-91eb-4063-aa6f-e9ceb0e7ac3b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6d4336c9-38c5-473e-8b60-13db717d3dfe@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1.png@6c48a",
+    "value": {
+      "depends": [
+        "6d4336c9-38c5-473e-8b60-13db717d3dfe"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6ad7068-b31f-4ec0-b353-bf55f96c1003@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2.png@6c48a",
+    "value": {
+      "depends": [
+        "a6ad7068-b31f-4ec0-b353-bf55f96c1003"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f2523b84-92e9-4795-b9bc-32dbf20e50c0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "f2523b84-92e9-4795-b9bc-32dbf20e50c0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3586700f-62fa-41d9-abbc-38333e47201f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5628bc2b-9767-4036-b83c-0fcd4b55fa8b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "5628bc2b-9767-4036-b83c-0fcd4b55fa8b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d4336c9-38c5-473e-8b60-13db717d3dfe@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_1.png@f9941",
+    "value": {
+      "depends": [
+        "6d4336c9-38c5-473e-8b60-13db717d3dfe@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "50dfa767-171e-4121-889b-545ac5f1c37a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4eff3d3f-91eb-4063-aa6f-e9ceb0e7ac3b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3.png@6c48a",
+    "value": {
+      "depends": [
+        "4eff3d3f-91eb-4063-aa6f-e9ceb0e7ac3b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6ad7068-b31f-4ec0-b353-bf55f96c1003@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2.png@f9941",
+    "value": {
+      "depends": [
+        "a6ad7068-b31f-4ec0-b353-bf55f96c1003@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "171fc1f4-dc96-48c9-a2c1-c4249ec9cf4b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4eff3d3f-91eb-4063-aa6f-e9ceb0e7ac3b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3.png@f9941",
+    "value": {
+      "depends": [
+        "4eff3d3f-91eb-4063-aa6f-e9ceb0e7ac3b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8328e675-0e30-40ec-aef5-8bf6ab4f4929": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5628bc2b-9767-4036-b83c-0fcd4b55fa8b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "5628bc2b-9767-4036-b83c-0fcd4b55fa8b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44ddf409-9755-482b-8f7a-887e92fca1ab": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "171fc1f4-dc96-48c9-a2c1-c4249ec9cf4b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "171fc1f4-dc96-48c9-a2c1-c4249ec9cf4b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "171fc1f4-dc96-48c9-a2c1-c4249ec9cf4b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "171fc1f4-dc96-48c9-a2c1-c4249ec9cf4b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "84c0fc46-52d4-4ef4-8a02-3db0a0ae9a00": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8328e675-0e30-40ec-aef5-8bf6ab4f4929@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ.png@6c48a",
+    "value": {
+      "depends": [
+        "8328e675-0e30-40ec-aef5-8bf6ab4f4929"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8328e675-0e30-40ec-aef5-8bf6ab4f4929@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ.png@f9941",
+    "value": {
+      "depends": [
+        "8328e675-0e30-40ec-aef5-8bf6ab4f4929@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "88b83733-1def-4a89-a10d-053b9aecdab2": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "50dfa767-171e-4121-889b-545ac5f1c37a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4.png@6c48a",
+    "value": {
+      "depends": [
+        "50dfa767-171e-4121-889b-545ac5f1c37a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3586700f-62fa-41d9-abbc-38333e47201f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "3586700f-62fa-41d9-abbc-38333e47201f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "50dfa767-171e-4121-889b-545ac5f1c37a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_4.png@f9941",
+    "value": {
+      "depends": [
+        "50dfa767-171e-4121-889b-545ac5f1c37a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1437e2e0-cbc4-4799-9568-19f57db69d74": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kính.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "84c0fc46-52d4-4ef4-8a02-3db0a0ae9a00@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh.png@6c48a",
+    "value": {
+      "depends": [
+        "84c0fc46-52d4-4ef4-8a02-3db0a0ae9a00"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3586700f-62fa-41d9-abbc-38333e47201f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_quà_3_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "3586700f-62fa-41d9-abbc-38333e47201f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4c0fd4ec-11a5-4be7-b81a-dd9359fd6310": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88b83733-1def-4a89-a10d-053b9aecdab2@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "88b83733-1def-4a89-a10d-053b9aecdab2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44ddf409-9755-482b-8f7a-887e92fca1ab@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "44ddf409-9755-482b-8f7a-887e92fca1ab"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1437e2e0-cbc4-4799-9568-19f57db69d74@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kính.png@6c48a",
+    "value": {
+      "depends": [
+        "1437e2e0-cbc4-4799-9568-19f57db69d74"
+      ]
+    },
+    "versionCode": 1
+  },
+  "84c0fc46-52d4-4ef4-8a02-3db0a0ae9a00@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh.png@f9941",
+    "value": {
+      "depends": [
+        "84c0fc46-52d4-4ef4-8a02-3db0a0ae9a00@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3923b538-e990-4d82-9717-8169c64cf3e9": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88b83733-1def-4a89-a10d-053b9aecdab2@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/khung_ảnh_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "88b83733-1def-4a89-a10d-053b9aecdab2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c254a1d-a239-4efe-9026-57c7f0fb4772": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1437e2e0-cbc4-4799-9568-19f57db69d74@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kính.png@f9941",
+    "value": {
+      "depends": [
+        "1437e2e0-cbc4-4799-9568-19f57db69d74@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44ddf409-9755-482b-8f7a-887e92fca1ab@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/hộp_đồ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "44ddf409-9755-482b-8f7a-887e92fca1ab@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "50a61989-8533-46f3-8ac7-86ce3740b68b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bf7ed700-16bb-460d-8d2b-af76b8f619dd": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3923b538-e990-4d82-9717-8169c64cf3e9@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "3923b538-e990-4d82-9717-8169c64cf3e9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4c0fd4ec-11a5-4be7-b81a-dd9359fd6310@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ.png@6c48a",
+    "value": {
+      "depends": [
+        "4c0fd4ec-11a5-4be7-b81a-dd9359fd6310"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c254a1d-a239-4efe-9026-57c7f0fb4772@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "8c254a1d-a239-4efe-9026-57c7f0fb4772"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3923b538-e990-4d82-9717-8169c64cf3e9@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_cut.png@f9941",
+    "value": {
+      "depends": [
+        "3923b538-e990-4d82-9717-8169c64cf3e9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5f0912f8-1ced-4b67-ba49-7153a673cfe5": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf_.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4c0fd4ec-11a5-4be7-b81a-dd9359fd6310@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ.png@f9941",
+    "value": {
+      "depends": [
+        "4c0fd4ec-11a5-4be7-b81a-dd9359fd6310@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a6e4820-c473-4606-bce2-43d524c0b3e1": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf__shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bf7ed700-16bb-460d-8d2b-af76b8f619dd@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "bf7ed700-16bb-460d-8d2b-af76b8f619dd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "50a61989-8533-46f3-8ac7-86ce3740b68b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ.png@6c48a",
+    "value": {
+      "depends": [
+        "50a61989-8533-46f3-8ac7-86ce3740b68b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c254a1d-a239-4efe-9026-57c7f0fb4772@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_nhỏ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "8c254a1d-a239-4efe-9026-57c7f0fb4772@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2fa66107-6ab5-4c5c-ac8b-c8ac30a506aa": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bf7ed700-16bb-460d-8d2b-af76b8f619dd@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "bf7ed700-16bb-460d-8d2b-af76b8f619dd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8fadc397-37c5-49e5-b784-f93601a10345": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "50a61989-8533-46f3-8ac7-86ce3740b68b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/kệ_tủ_nhỏ.png@f9941",
+    "value": {
+      "depends": [
+        "50a61989-8533-46f3-8ac7-86ce3740b68b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bb212c41-799c-4ad1-87ba-eab58612bc98": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola__cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5f0912f8-1ced-4b67-ba49-7153a673cfe5@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf_.png@6c48a",
+    "value": {
+      "depends": [
+        "5f0912f8-1ced-4b67-ba49-7153a673cfe5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5f0912f8-1ced-4b67-ba49-7153a673cfe5@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf_.png@f9941",
+    "value": {
+      "depends": [
+        "5f0912f8-1ced-4b67-ba49-7153a673cfe5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a6e4820-c473-4606-bce2-43d524c0b3e1@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf__shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "5a6e4820-c473-4606-bce2-43d524c0b3e1"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a2be9b5-dcc5-4a28-b9f8-d128b01c5aa8": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5a6e4820-c473-4606-bce2-43d524c0b3e1@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_cf__shadow.png@f9941",
+    "value": {
+      "depends": [
+        "5a6e4820-c473-4606-bce2-43d524c0b3e1@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ab50cd98-38ad-48d4-bfa8-86c54d399118": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8fadc397-37c5-49e5-b784-f93601a10345@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "8fadc397-37c5-49e5-b784-f93601a10345"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2fa66107-6ab5-4c5c-ac8b-c8ac30a506aa@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_.png@6c48a",
+    "value": {
+      "depends": [
+        "2fa66107-6ab5-4c5c-ac8b-c8ac30a506aa"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bb212c41-799c-4ad1-87ba-eab58612bc98@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola__cut.png@6c48a",
+    "value": {
+      "depends": [
+        "bb212c41-799c-4ad1-87ba-eab58612bc98"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8fadc397-37c5-49e5-b784-f93601a10345@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "8fadc397-37c5-49e5-b784-f93601a10345@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2c917aa8-3e5d-46c4-96c6-2431971f3123": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bb212c41-799c-4ad1-87ba-eab58612bc98@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola__cut.png@f9941",
+    "value": {
+      "depends": [
+        "bb212c41-799c-4ad1-87ba-eab58612bc98@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2fb2b2f8-35f3-486f-9fb3-107d1076d06b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2fa66107-6ab5-4c5c-ac8b-c8ac30a506aa@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/ly_socola_.png@f9941",
+    "value": {
+      "depends": [
+        "2fa66107-6ab5-4c5c-ac8b-c8ac30a506aa@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d39d8311-f964-48a4-974e-37b74c7d0d9b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9a2be9b5-dcc5-4a28-b9f8-d128b01c5aa8@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi.png@6c48a",
+    "value": {
+      "depends": [
+        "9a2be9b5-dcc5-4a28-b9f8-d128b01c5aa8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ab50cd98-38ad-48d4-bfa8-86c54d399118@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "ab50cd98-38ad-48d4-bfa8-86c54d399118"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ab50cd98-38ad-48d4-bfa8-86c54d399118@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "ab50cd98-38ad-48d4-bfa8-86c54d399118@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e5ae6322-ccac-4e09-9f65-29ee5b2c857c": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2c917aa8-3e5d-46c4-96c6-2431971f3123@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy.png@6c48a",
+    "value": {
+      "depends": [
+        "2c917aa8-3e5d-46c4-96c6-2431971f3123"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a2be9b5-dcc5-4a28-b9f8-d128b01c5aa8@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lò_sưởi.png@f9941",
+    "value": {
+      "depends": [
+        "9a2be9b5-dcc5-4a28-b9f8-d128b01c5aa8@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d39d8311-f964-48a4-974e-37b74c7d0d9b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết.png@6c48a",
+    "value": {
+      "depends": [
+        "d39d8311-f964-48a4-974e-37b74c7d0d9b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0b6e304b-6ec3-4cd8-b37a-adad821eb51b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nơ_sao.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2fb2b2f8-35f3-486f-9fb3-107d1076d06b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "2fb2b2f8-35f3-486f-9fb3-107d1076d06b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d39d8311-f964-48a4-974e-37b74c7d0d9b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết.png@f9941",
+    "value": {
+      "depends": [
+        "d39d8311-f964-48a4-974e-37b74c7d0d9b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b711779-1ea8-4dad-b58e-7607aa21c9ba": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2c917aa8-3e5d-46c4-96c6-2431971f3123@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy.png@f9941",
+    "value": {
+      "depends": [
+        "2c917aa8-3e5d-46c4-96c6-2431971f3123@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6290ca34-c3af-4f1f-935e-894d8251fc71": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2fb2b2f8-35f3-486f-9fb3-107d1076d06b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/lọ_bánh_quy_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "2fb2b2f8-35f3-486f-9fb3-107d1076d06b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2076764f-fa1d-4e44-b206-90cf181068c5": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0b6e304b-6ec3-4cd8-b37a-adad821eb51b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nơ_sao.png@6c48a",
+    "value": {
+      "depends": [
+        "0b6e304b-6ec3-4cd8-b37a-adad821eb51b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b711779-1ea8-4dad-b58e-7607aa21c9ba@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến.png@6c48a",
+    "value": {
+      "depends": [
+        "1b711779-1ea8-4dad-b58e-7607aa21c9ba"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6290ca34-c3af-4f1f-935e-894d8251fc71@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "6290ca34-c3af-4f1f-935e-894d8251fc71"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0b6e304b-6ec3-4cd8-b37a-adad821eb51b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nơ_sao.png@f9941",
+    "value": {
+      "depends": [
+        "0b6e304b-6ec3-4cd8-b37a-adad821eb51b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "87fdb638-e63f-45d3-af96-50d5dae845ea": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2076764f-fa1d-4e44-b206-90cf181068c5@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm.png@6c48a",
+    "value": {
+      "depends": [
+        "2076764f-fa1d-4e44-b206-90cf181068c5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e5ae6322-ccac-4e09-9f65-29ee5b2c857c@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "e5ae6322-ccac-4e09-9f65-29ee5b2c857c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b711779-1ea8-4dad-b58e-7607aa21c9ba@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến.png@f9941",
+    "value": {
+      "depends": [
+        "1b711779-1ea8-4dad-b58e-7607aa21c9ba@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d0733e40-7f75-41a5-9545-1571cadbc4c7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e5ae6322-ccac-4e09-9f65-29ee5b2c857c@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/người_tuyết_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "e5ae6322-ccac-4e09-9f65-29ee5b2c857c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "35672ad6-8403-4a71-bd19-2e2460868295": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_lò_sưởi.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6290ca34-c3af-4f1f-935e-894d8251fc71@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nến_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "6290ca34-c3af-4f1f-935e-894d8251fc71@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5eac8833-e7d1-4fe2-8378-6aad0a7c4a85": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "87fdb638-e63f-45d3-af96-50d5dae845ea@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "87fdb638-e63f-45d3-af96-50d5dae845ea"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2076764f-fa1d-4e44-b206-90cf181068c5@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm.png@f9941",
+    "value": {
+      "depends": [
+        "2076764f-fa1d-4e44-b206-90cf181068c5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "23f64acd-f67f-42d6-8c1c-0a4f8d910d7d": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "87fdb638-e63f-45d3-af96-50d5dae845ea@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/nệm_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "87fdb638-e63f-45d3-af96-50d5dae845ea@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d68fe911-9cd5-4231-9ecb-cf157c197959": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d0733e40-7f75-41a5-9545-1571cadbc4c7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm.png@6c48a",
+    "value": {
+      "depends": [
+        "d0733e40-7f75-41a5-9545-1571cadbc4c7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "35672ad6-8403-4a71-bd19-2e2460868295@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_lò_sưởi.png@6c48a",
+    "value": {
+      "depends": [
+        "35672ad6-8403-4a71-bd19-2e2460868295"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d0733e40-7f75-41a5-9545-1571cadbc4c7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm.png@f9941",
+    "value": {
+      "depends": [
+        "d0733e40-7f75-41a5-9545-1571cadbc4c7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cb3cb1c3-32c6-4a92-9cb6-54ee68f38f22": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "23f64acd-f67f-42d6-8c1c-0a4f8d910d7d@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len.png@6c48a",
+    "value": {
+      "depends": [
+        "23f64acd-f67f-42d6-8c1c-0a4f8d910d7d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d68fe911-9cd5-4231-9ecb-cf157c197959@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "d68fe911-9cd5-4231-9ecb-cf157c197959"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d68fe911-9cd5-4231-9ecb-cf157c197959@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "d68fe911-9cd5-4231-9ecb-cf157c197959@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1dfd92da-b585-4f27-8b32-800236255fc3": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "35672ad6-8403-4a71-bd19-2e2460868295@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_lò_sưởi.png@f9941",
+    "value": {
+      "depends": [
+        "35672ad6-8403-4a71-bd19-2e2460868295@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ac80c713-480d-477c-a0d5-0e60fd6f3294": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "23f64acd-f67f-42d6-8c1c-0a4f8d910d7d@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rổ_len.png@f9941",
+    "value": {
+      "depends": [
+        "23f64acd-f67f-42d6-8c1c-0a4f8d910d7d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c77f4765-b360-40be-88b8-373426724a7a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5eac8833-e7d1-4fe2-8378-6aad0a7c4a85@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "5eac8833-e7d1-4fe2-8378-6aad0a7c4a85"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5eac8833-e7d1-4fe2-8378-6aad0a7c4a85@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/rèm_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "5eac8833-e7d1-4fe2-8378-6aad0a7c4a85@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a5c3b7e-2607-4276-9abb-cc9f19aa219f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1dfd92da-b585-4f27-8b32-800236255fc3@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "1dfd92da-b585-4f27-8b32-800236255fc3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1dfd92da-b585-4f27-8b32-800236255fc3@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "1dfd92da-b585-4f27-8b32-800236255fc3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9d0838bc-2c7a-46d0-82bc-26e3c0e94b81": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ac80c713-480d-477c-a0d5-0e60fd6f3294@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2.png@6c48a",
+    "value": {
+      "depends": [
+        "ac80c713-480d-477c-a0d5-0e60fd6f3294"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c77f4765-b360-40be-88b8-373426724a7a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "c77f4765-b360-40be-88b8-373426724a7a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a5c3b7e-2607-4276-9abb-cc9f19aa219f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở.png@6c48a",
+    "value": {
+      "depends": [
+        "5a5c3b7e-2607-4276-9abb-cc9f19aa219f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cb3cb1c3-32c6-4a92-9cb6-54ee68f38f22@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1.png@6c48a",
+    "value": {
+      "depends": [
+        "cb3cb1c3-32c6-4a92-9cb6-54ee68f38f22"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c77f4765-b360-40be-88b8-373426724a7a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "c77f4765-b360-40be-88b8-373426724a7a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a5c3b7e-2607-4276-9abb-cc9f19aa219f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở.png@f9941",
+    "value": {
+      "depends": [
+        "5a5c3b7e-2607-4276-9abb-cc9f19aa219f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "062f16ad-85cf-48aa-8517-3e864ee18fd6": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e38cd8cf-ecc0-452d-8e18-f9bb56126f28": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ac80c713-480d-477c-a0d5-0e60fd6f3294@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_2.png@f9941",
+    "value": {
+      "depends": [
+        "ac80c713-480d-477c-a0d5-0e60fd6f3294@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "947323b0-e7a1-4933-b75e-4adc0a9b6303": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cb3cb1c3-32c6-4a92-9cb6-54ee68f38f22@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_1.png@f9941",
+    "value": {
+      "depends": [
+        "cb3cb1c3-32c6-4a92-9cb6-54ee68f38f22@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9118836c-8856-4594-9172-83d47503795a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9d0838bc-2c7a-46d0-82bc-26e3c0e94b81@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "9d0838bc-2c7a-46d0-82bc-26e3c0e94b81"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9d0838bc-2c7a-46d0-82bc-26e3c0e94b81@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/sách_mở_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "9d0838bc-2c7a-46d0-82bc-26e3c0e94b81@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7e39835a-f2a0-4510-b57e-5d8653b0ccb8": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e38cd8cf-ecc0-452d-8e18-f9bb56126f28@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "e38cd8cf-ecc0-452d-8e18-f9bb56126f28"
+      ]
+    },
+    "versionCode": 1
+  },
+  "947323b0-e7a1-4933-b75e-4adc0a9b6303@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào.png@6c48a",
+    "value": {
+      "depends": [
+        "947323b0-e7a1-4933-b75e-4adc0a9b6303"
+      ]
+    },
+    "versionCode": 1
+  },
+  "062f16ad-85cf-48aa-8517-3e864ee18fd6@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang.png@6c48a",
+    "value": {
+      "depends": [
+        "062f16ad-85cf-48aa-8517-3e864ee18fd6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9118836c-8856-4594-9172-83d47503795a@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "9118836c-8856-4594-9172-83d47503795a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "947323b0-e7a1-4933-b75e-4adc0a9b6303@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào.png@f9941",
+    "value": {
+      "depends": [
+        "947323b0-e7a1-4933-b75e-4adc0a9b6303@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44df1ec8-c056-43f5-a54a-a7e0153f3a83": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "062f16ad-85cf-48aa-8517-3e864ee18fd6@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang.png@f9941",
+    "value": {
+      "depends": [
+        "062f16ad-85cf-48aa-8517-3e864ee18fd6@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9118836c-8856-4594-9172-83d47503795a@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thanh_rào_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "9118836c-8856-4594-9172-83d47503795a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c5a8892c-7281-4ecc-957a-e5de57dd6770": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e807279e-665c-43cb-8ce7-4da10607f527": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7e39835a-f2a0-4510-b57e-5d8653b0ccb8@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm.png@6c48a",
+    "value": {
+      "depends": [
+        "7e39835a-f2a0-4510-b57e-5d8653b0ccb8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e38cd8cf-ecc0-452d-8e18-f9bb56126f28@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thang_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "e38cd8cf-ecc0-452d-8e18-f9bb56126f28@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "281b734c-68b3-46aa-a86e-29a6f50b59fc": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7e39835a-f2a0-4510-b57e-5d8653b0ccb8@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm.png@f9941",
+    "value": {
+      "depends": [
+        "7e39835a-f2a0-4510-b57e-5d8653b0ccb8@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b1f9a0fa-3659-4948-8575-9e3834bc42db": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c5a8892c-7281-4ecc-957a-e5de57dd6770@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "c5a8892c-7281-4ecc-957a-e5de57dd6770"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e807279e-665c-43cb-8ce7-4da10607f527@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "e807279e-665c-43cb-8ce7-4da10607f527"
+      ]
+    },
+    "versionCode": 1
+  },
+  "281b734c-68b3-46aa-a86e-29a6f50b59fc@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh.png@6c48a",
+    "value": {
+      "depends": [
+        "281b734c-68b3-46aa-a86e-29a6f50b59fc"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44df1ec8-c056-43f5-a54a-a7e0153f3a83@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé.png@6c48a",
+    "value": {
+      "depends": [
+        "44df1ec8-c056-43f5-a54a-a7e0153f3a83"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e807279e-665c-43cb-8ce7-4da10607f527@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "e807279e-665c-43cb-8ce7-4da10607f527@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c5a8892c-7281-4ecc-957a-e5de57dd6770@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "c5a8892c-7281-4ecc-957a-e5de57dd6770@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bee5cf8f-7e4b-43c1-b5af-ea972bcb0a63": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c19d39b9-66a1-4450-98e6-a659bfa76193": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b1f9a0fa-3659-4948-8575-9e3834bc42db@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "b1f9a0fa-3659-4948-8575-9e3834bc42db"
+      ]
+    },
+    "versionCode": 1
+  },
+  "44df1ec8-c056-43f5-a54a-a7e0153f3a83@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/thảm_bé.png@f9941",
+    "value": {
+      "depends": [
+        "44df1ec8-c056-43f5-a54a-a7e0153f3a83@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "281b734c-68b3-46aa-a86e-29a6f50b59fc@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh.png@f9941",
+    "value": {
+      "depends": [
+        "281b734c-68b3-46aa-a86e-29a6f50b59fc@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a57f6f4a-f61f-44d8-b0ec-317b1a4e2bc4": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9c46a59f-ddf6-48ac-be03-203b941c2fd4": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b1f9a0fa-3659-4948-8575-9e3834bc42db@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tranh_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "b1f9a0fa-3659-4948-8575-9e3834bc42db@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fb7e0e56-e042-49eb-be84-dc48c4af6883": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bee5cf8f-7e4b-43c1-b5af-ea972bcb0a63@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf.png@6c48a",
+    "value": {
+      "depends": [
+        "bee5cf8f-7e4b-43c1-b5af-ea972bcb0a63"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c19d39b9-66a1-4450-98e6-a659bfa76193@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "c19d39b9-66a1-4450-98e6-a659bfa76193"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9c46a59f-ddf6-48ac-be03-203b941c2fd4@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut.png@6c48a",
+    "value": {
+      "depends": [
+        "9c46a59f-ddf6-48ac-be03-203b941c2fd4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fb7e0e56-e042-49eb-be84-dc48c4af6883@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_2.png@6c48a",
+    "value": {
+      "depends": [
+        "fb7e0e56-e042-49eb-be84-dc48c4af6883"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bee5cf8f-7e4b-43c1-b5af-ea972bcb0a63@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf.png@f9941",
+    "value": {
+      "depends": [
+        "bee5cf8f-7e4b-43c1-b5af-ea972bcb0a63@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "601115ff-753f-439b-88d7-d8904b0c528e": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c19d39b9-66a1-4450-98e6-a659bfa76193@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tách_cf_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "c19d39b9-66a1-4450-98e6-a659bfa76193@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a3a9ef4-501b-4983-a322-5ce88a0b3f10": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9c46a59f-ddf6-48ac-be03-203b941c2fd4@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut.png@f9941",
+    "value": {
+      "depends": [
+        "9c46a59f-ddf6-48ac-be03-203b941c2fd4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fcbb73d0-c792-4c13-ab29-0b175f204a47": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/v.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fb7e0e56-e042-49eb-be84-dc48c4af6883@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_2.png@f9941",
+    "value": {
+      "depends": [
+        "fb7e0e56-e042-49eb-be84-dc48c4af6883@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "185b2c69-ffab-4124-a2d6-8dc49f672c3f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "601115ff-753f-439b-88d7-d8904b0c528e@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_3.png@6c48a",
+    "value": {
+      "depends": [
+        "601115ff-753f-439b-88d7-d8904b0c528e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a57f6f4a-f61f-44d8-b0ec-317b1a4e2bc4@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach.png@6c48a",
+    "value": {
+      "depends": [
+        "a57f6f4a-f61f-44d8-b0ec-317b1a4e2bc4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "601115ff-753f-439b-88d7-d8904b0c528e@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_cut_3.png@f9941",
+    "value": {
+      "depends": [
+        "601115ff-753f-439b-88d7-d8904b0c528e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9a3a9ef4-501b-4983-a322-5ce88a0b3f10@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "9a3a9ef4-501b-4983-a322-5ce88a0b3f10"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e3c47b02-3b29-4031-95c9-4e5229f6ed96": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a57f6f4a-f61f-44d8-b0ec-317b1a4e2bc4@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach.png@f9941",
+    "value": {
+      "depends": [
+        "a57f6f4a-f61f-44d8-b0ec-317b1a4e2bc4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e0a65926-fb73-4565-8cce-c7c51686a244": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9a3a9ef4-501b-4983-a322-5ce88a0b3f10@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/tủ_sach_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "9a3a9ef4-501b-4983-a322-5ce88a0b3f10@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "53a446f3-a768-4f62-9f57-f919047c7477": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e3c47b02-3b29-4031-95c9-4e5229f6ed96@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "e3c47b02-3b29-4031-95c9-4e5229f6ed96"
+      ]
+    },
+    "versionCode": 1
+  },
+  "185b2c69-ffab-4124-a2d6-8dc49f672c3f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali.png@6c48a",
+    "value": {
+      "depends": [
+        "185b2c69-ffab-4124-a2d6-8dc49f672c3f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e0a65926-fb73-4565-8cce-c7c51686a244@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor.png@6c48a",
+    "value": {
+      "depends": [
+        "e0a65926-fb73-4565-8cce-c7c51686a244"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fcbb73d0-c792-4c13-ab29-0b175f204a47@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/v.png@6c48a",
+    "value": {
+      "depends": [
+        "fcbb73d0-c792-4c13-ab29-0b175f204a47"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e3c47b02-3b29-4031-95c9-4e5229f6ed96@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "e3c47b02-3b29-4031-95c9-4e5229f6ed96@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7f4e12ff-4d12-487e-be3a-b4c41ada508f": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e0a65926-fb73-4565-8cce-c7c51686a244@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor.png@f9941",
+    "value": {
+      "depends": [
+        "e0a65926-fb73-4565-8cce-c7c51686a244@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fcbb73d0-c792-4c13-ab29-0b175f204a47@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/v.png@f9941",
+    "value": {
+      "depends": [
+        "fcbb73d0-c792-4c13-ab29-0b175f204a47@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8431597b-3209-42c6-a7a1-168d43bcb908": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1a4bc2d8-899c-4661-b262-c4799c7e3f64": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "185b2c69-ffab-4124-a2d6-8dc49f672c3f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vali.png@f9941",
+    "value": {
+      "depends": [
+        "185b2c69-ffab-4124-a2d6-8dc49f672c3f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa90a913-dd22-41a7-8d93-25ef7f950150": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "53a446f3-a768-4f62-9f57-f919047c7477@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "53a446f3-a768-4f62-9f57-f919047c7477"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1a4bc2d8-899c-4661-b262-c4799c7e3f64@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "1a4bc2d8-899c-4661-b262-c4799c7e3f64"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8431597b-3209-42c6-a7a1-168d43bcb908@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ.png@6c48a",
+    "value": {
+      "depends": [
+        "8431597b-3209-42c6-a7a1-168d43bcb908"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7f4e12ff-4d12-487e-be3a-b4c41ada508f@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn.png@6c48a",
+    "value": {
+      "depends": [
+        "7f4e12ff-4d12-487e-be3a-b4c41ada508f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "53a446f3-a768-4f62-9f57-f919047c7477@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/vòng_decor_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "53a446f3-a768-4f62-9f57-f919047c7477@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fa90a913-dd22-41a7-8d93-25ef7f950150@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "fa90a913-dd22-41a7-8d93-25ef7f950150"
+      ]
+    },
+    "versionCode": 1
+  },
+  "626a3631-1c54-49db-a8fa-9fdcbc98b596": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7f4e12ff-4d12-487e-be3a-b4c41ada508f@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn.png@f9941",
+    "value": {
+      "depends": [
+        "7f4e12ff-4d12-487e-be3a-b4c41ada508f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8431597b-3209-42c6-a7a1-168d43bcb908@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ.png@f9941",
+    "value": {
+      "depends": [
+        "8431597b-3209-42c6-a7a1-168d43bcb908@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3276781b-2517-4ef1-9692-795fe8ce7bcf": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "61ddf669-d508-4f8a-908e-bd9464cb7e58": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1a4bc2d8-899c-4661-b262-c4799c7e3f64@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_ngủ_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "1a4bc2d8-899c-4661-b262-c4799c7e3f64@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9d3fdd84-e194-41d2-a801-1002b0947b02": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fa90a913-dd22-41a7-8d93-25ef7f950150@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "fa90a913-dd22-41a7-8d93-25ef7f950150@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a13bdeca-924c-49f1-8bf7-363e800b6941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "626a3631-1c54-49db-a8fa-9fdcbc98b596@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo.png@6c48a",
+    "value": {
+      "depends": [
+        "626a3631-1c54-49db-a8fa-9fdcbc98b596"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3276781b-2517-4ef1-9692-795fe8ce7bcf@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2.png@6c48a",
+    "value": {
+      "depends": [
+        "3276781b-2517-4ef1-9692-795fe8ce7bcf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9d3fdd84-e194-41d2-a801-1002b0947b02@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3.png@6c48a",
+    "value": {
+      "depends": [
+        "9d3fdd84-e194-41d2-a801-1002b0947b02"
+      ]
+    },
+    "versionCode": 1
+  },
+  "61ddf669-d508-4f8a-908e-bd9464cb7e58@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "61ddf669-d508-4f8a-908e-bd9464cb7e58"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3276781b-2517-4ef1-9692-795fe8ce7bcf@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2.png@f9941",
+    "value": {
+      "depends": [
+        "3276781b-2517-4ef1-9692-795fe8ce7bcf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "63ee6364-801b-4879-bfe4-c430cac47c40": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a13bdeca-924c-49f1-8bf7-363e800b6941@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "a13bdeca-924c-49f1-8bf7-363e800b6941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "626a3631-1c54-49db-a8fa-9fdcbc98b596@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo.png@f9941",
+    "value": {
+      "depends": [
+        "626a3631-1c54-49db-a8fa-9fdcbc98b596@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "66c9b4da-b06d-4ec9-870b-03d4152f5559": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a13bdeca-924c-49f1-8bf7-363e800b6941@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "a13bdeca-924c-49f1-8bf7-363e800b6941@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d350695-4faa-470a-a2db-dac4cc17f0c0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9d3fdd84-e194-41d2-a801-1002b0947b02@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_3.png@f9941",
+    "value": {
+      "depends": [
+        "9d3fdd84-e194-41d2-a801-1002b0947b02@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "61ddf669-d508-4f8a-908e-bd9464cb7e58@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "61ddf669-d508-4f8a-908e-bd9464cb7e58@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "eeaa560e-7461-41a0-bda6-17b0b922e6c7": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88f21c5c-a394-4d1d-8a53-3b9a34fc6a5b": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "66c9b4da-b06d-4ec9-870b-03d4152f5559@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "66c9b4da-b06d-4ec9-870b-03d4152f5559"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d350695-4faa-470a-a2db-dac4cc17f0c0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "6d350695-4faa-470a-a2db-dac4cc17f0c0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "63ee6364-801b-4879-bfe4-c430cac47c40@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4.png@6c48a",
+    "value": {
+      "depends": [
+        "63ee6364-801b-4879-bfe4-c430cac47c40"
+      ]
+    },
+    "versionCode": 1
+  },
+  "88f21c5c-a394-4d1d-8a53-3b9a34fc6a5b@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2.png@6c48a",
+    "value": {
+      "depends": [
+        "88f21c5c-a394-4d1d-8a53-3b9a34fc6a5b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "63ee6364-801b-4879-bfe4-c430cac47c40@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4.png@f9941",
+    "value": {
+      "depends": [
+        "63ee6364-801b-4879-bfe4-c430cac47c40@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b9ebdd1d-520a-4bf3-95a9-751e406bd92d": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "88f21c5c-a394-4d1d-8a53-3b9a34fc6a5b@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2.png@f9941",
+    "value": {
+      "depends": [
+        "88f21c5c-a394-4d1d-8a53-3b9a34fc6a5b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4dfbc855-f04a-4622-9cd7-78e0d2571f74": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "66c9b4da-b06d-4ec9-870b-03d4152f5559@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_4_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "66c9b4da-b06d-4ec9-870b-03d4152f5559@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d350695-4faa-470a-a2db-dac4cc17f0c0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đèn_treo_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "6d350695-4faa-470a-a2db-dac4cc17f0c0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a733fc05-a3ba-4cda-8ae7-e0f02b5641ca": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "89bed220-e338-4a1d-8261-fccbc3ec0b34": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "eeaa560e-7461-41a0-bda6-17b0b922e6c7@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí.png@6c48a",
+    "value": {
+      "depends": [
+        "eeaa560e-7461-41a0-bda6-17b0b922e6c7"
+      ]
+    },
+    "versionCode": 1
+  },
+  "eeaa560e-7461-41a0-bda6-17b0b922e6c7@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí.png@f9941",
+    "value": {
+      "depends": [
+        "eeaa560e-7461-41a0-bda6-17b0b922e6c7@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2f6703d0-ac60-4c7a-884f-205a43ee0fa1": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4dfbc855-f04a-4622-9cd7-78e0d2571f74@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3.png@6c48a",
+    "value": {
+      "depends": [
+        "4dfbc855-f04a-4622-9cd7-78e0d2571f74"
+      ]
+    },
+    "versionCode": 1
+  },
+  "89bed220-e338-4a1d-8261-fccbc3ec0b34@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4.png@6c48a",
+    "value": {
+      "depends": [
+        "89bed220-e338-4a1d-8261-fccbc3ec0b34"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b9ebdd1d-520a-4bf3-95a9-751e406bd92d@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "b9ebdd1d-520a-4bf3-95a9-751e406bd92d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a733fc05-a3ba-4cda-8ae7-e0f02b5641ca@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "a733fc05-a3ba-4cda-8ae7-e0f02b5641ca"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a733fc05-a3ba-4cda-8ae7-e0f02b5641ca@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "a733fc05-a3ba-4cda-8ae7-e0f02b5641ca@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c4a77d11-d7b3-4d62-abb0-9bfd6af473c0": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "89bed220-e338-4a1d-8261-fccbc3ec0b34@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4.png@f9941",
+    "value": {
+      "depends": [
+        "89bed220-e338-4a1d-8261-fccbc3ec0b34@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b7b7db9-4cc1-4856-bec2-183c91591074": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b9ebdd1d-520a-4bf3-95a9-751e406bd92d@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_2_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "b9ebdd1d-520a-4bf3-95a9-751e406bd92d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4dfbc855-f04a-4622-9cd7-78e0d2571f74@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_3.png@f9941",
+    "value": {
+      "depends": [
+        "4dfbc855-f04a-4622-9cd7-78e0d2571f74@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "53a7cb63-c6b9-4c72-a493-6579c9c40369": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí_shadow.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2f6703d0-ac60-4c7a-884f-205a43ee0fa1@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "2f6703d0-ac60-4c7a-884f-205a43ee0fa1"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2f6703d0-ac60-4c7a-884f-205a43ee0fa1@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_4_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "2f6703d0-ac60-4c7a-884f-205a43ee0fa1@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c4a77d11-d7b3-4d62-abb0-9bfd6af473c0@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "c4a77d11-d7b3-4d62-abb0-9bfd6af473c0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b7b7db9-4cc1-4856-bec2-183c91591074@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí.png@6c48a",
+    "value": {
+      "depends": [
+        "1b7b7db9-4cc1-4856-bec2-183c91591074"
+      ]
+    },
+    "versionCode": 1
+  },
+  "53a7cb63-c6b9-4c72-a493-6579c9c40369@6c48a": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí_shadow.png@6c48a",
+    "value": {
+      "depends": [
+        "53a7cb63-c6b9-4c72-a493-6579c9c40369"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1b7b7db9-4cc1-4856-bec2-183c91591074@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí.png@f9941",
+    "value": {
+      "depends": [
+        "1b7b7db9-4cc1-4856-bec2-183c91591074@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "53a7cb63-c6b9-4c72-a493-6579c9c40369@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đồ_trang_trí_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "53a7cb63-c6b9-4c72-a493-6579c9c40369@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c4a77d11-d7b3-4d62-abb0-9bfd6af473c0@f9941": {
+    "url": "db://assets/3.Sprites/Ply65/sprites/đĩa_trang_trí_shadow.png@f9941",
+    "value": {
+      "depends": [
+        "c4a77d11-d7b3-4d62-abb0-9bfd6af473c0@6c48a"
       ]
     },
     "versionCode": 1
