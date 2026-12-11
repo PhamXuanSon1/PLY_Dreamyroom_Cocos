@@ -277,7 +277,7 @@ Chọn Đạt, Cần sửa hoặc Loại và ghi chú. Kết quả **tự lưu**
 
 - Đây không phải validator chính thức của network. Trước khi gửi, vẫn kiểm 1 bản cho mỗi adapter trên tool preview của network.
 - Chế độ điện thoại chỉ là giả lập. Hiệu năng là của máy tính, không phải điện thoại.
-- Tool không tự chơi game. Muốn tới CTA thì người test tự chơi hoặc bấm nút Install.
+- Tool không tự chơi game: nút **Tự chơi** chỉ có khi game tự cài hook `window.__plyAutoPlay` (Dreamyroom: `assets/7.Scripts/Tool/AutoPlaceCheat.ts`, chỉ ở preview scene). Bản build thì người test tự chơi hoặc bấm nút Install.
 - Store link chỉ đọc được với build từ `playable-ads-builder` (có `PlayableSDK`).
 
 ## Cấu trúc
