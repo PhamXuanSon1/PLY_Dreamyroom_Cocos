@@ -1,0 +1,26 @@
+{
+  "package_version": 2,
+  "name": "spine-upgrader",
+  "version": "1.0.0",
+  "description": "Chuyển spine JSON 4.0 / 4.1 sang 4.2 (bone transform -> inherit, deform -> attachments, version), backup file gốc và reimport.",
+  "author": "PLY",
+  "editor": ">=3.8.0",
+  "main": "./main.js",
+  "contributions": {
+    "menu": [
+      { "path": "Tool/Spine Upgrader", "label": "Chuyển asset đang chọn sang 4.2", "message": "convert-selected" },
+      { "path": "Tool/Spine Upgrader", "label": "Chuyển sang 4.2 + xoá file Unity", "message": "convert-selected-remove-unity" }
+    ],
+    "assets": {
+      "menu": {
+        "methods": "./src/assets-menu.js"
+      }
+    },
+    "messages": {
+      "convert-from-menu": { "methods": ["convertFromMenu"] },
+      "convert-selected": { "methods": ["convertSelected"] },
+      "convert-selected-remove-unity": { "methods": ["convertSelectedRemoveUnity"] },
+      "convert": { "methods": ["convert"] }
+    }
+  }
+}
