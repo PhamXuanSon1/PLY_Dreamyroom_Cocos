@@ -67,6 +67,8 @@ export class DreamyInputManager extends Component {
 
     static instance: DreamyInputManager | null = null;
 
+    private static readonly tmpVec2 = new Vec2();
+
     @property({
         type: Node,
         tooltip: 'Node chứa lớp kéo (item đang cầm sẽ tạm nằm dưới đây để nổi lên trên cùng).\n'
@@ -186,18 +188,21 @@ export class DreamyInputManager extends Component {
         // ItemManager.Update tự poll Input.
         ItemManager.instance?.onAnyPointerDown();
 
-        const candidates = this.handlers
-            .filter((h) => {
-                if (!h.node || !h.node.isValid || !h.node.activeInHierarchy) return false;
-                // UI handler (như UIManager) không bị ràng buộc bởi layer mask của gameplay
-                if (h.inputPriority !== InputPriority.UI && !DreamyInputManager.isNodeInteractable(h.node)) {
-                    return false;
-                }
-                return h.hitTest(worldPos);
-            })
-            .sort((a, b) => (a.inputPriority - b.inputPriority)
-                || (-DreamyInputManager.compareRenderOrder(a.node, b.node)));
-
+        // Lọc handler trúng điểm chạm. siblingPath chỉ dựng 1 lần / handler (trước đây dựng lại
+        // ở MỖI lần so sánh trong sort -> màn nhiều item thì frame chạm đầu bị nặng).
+        const hits: { h: IPointerHandler; path: number[] | null }[] = [];
+        for (const h of this.handlers) {
+            if (!h.node || !h.node.isValid || !h.node.activeInHierarchy) continue;
+            // UI handler (như UIManager) không bị ràng buộc bởi layer mask của gameplay
+            if (h.inputPriority !== InputPriority.UI && !DreamyInputManager.isNodeInteractable(h.node)) continue;
+            if (h.hitTest(worldPos)) hits.push({ h, path: null });
+        }
+        if (hits.length > 1) {
+            for (const c of hits) c.path = DreamyInputManager.siblingPath(c.h.node);
+            hits.sort((a, b) => (a.h.inputPriority - b.h.inputPriority)
+                || -DreamyInputManager.comparePaths(a.path!, b.path!));
+        }
+        const candidates = hits.map((c) => c.h);
 
         for (const h of candidates) {
             if (h.onPointerDown(worldPos, ev)) {
@@ -281,7 +286,7 @@ export class DreamyInputManager extends Component {
         if (!node || !DreamyInputManager.isNodeInteractable(node)) return false;
         const collider = node.getComponent(Collider2D);
         if (!collider || !collider.worldAABB) return false;
-        return collider.worldAABB.contains(new Vec2(worldPos.x, worldPos.y));
+        return collider.worldAABB.contains(DreamyInputManager.tmpVec2.set(worldPos.x, worldPos.y));
     }
 
     /** Tương thích ngược: chuyển hướng về hitTestCollider */
@@ -295,8 +300,10 @@ export class DreamyInputManager extends Component {
      * Đây là thứ thay cho "chọn hit có sortingOrder cao nhất" bên Unity.
      */
     static compareRenderOrder(a: Node, b: Node): number {
-        const pa = DreamyInputManager.siblingPath(a);
-        const pb = DreamyInputManager.siblingPath(b);
+        return DreamyInputManager.comparePaths(DreamyInputManager.siblingPath(a), DreamyInputManager.siblingPath(b));
+    }
+
+    private static comparePaths(pa: number[], pb: number[]): number {
         const n = Math.min(pa.length, pb.length);
         for (let i = 0; i < n; i++) {
             if (pa[i] !== pb[i]) return pa[i] - pb[i];

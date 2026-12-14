@@ -13,6 +13,7 @@
 import { _decorator, Component, Node, Vec3, tween, Tween, randomRange } from 'cc';
 import { ItemGraphic } from './ItemGraphic';
 import { ItemManager } from '../managers/ItemManager';
+import { TweenUtil } from '../core/TweenUtil';
 
 const { ccclass, property } = _decorator;
 
@@ -92,51 +93,95 @@ export class ItemMovement extends Component {
         this.originalRotation = this.node.eulerAngles.clone();
     }
 
+    // ======================================================== tween theo kênh
+    // Mỗi kênh (scale / rotation) giữ 1 tween riêng: chạy tween mới chỉ dừng tween CÙNG kênh,
+    // không dùng Tween.stopAllByTarget (sẽ giết luôn tween scale của khay / tween bay về...).
+    private scaleTween: Tween<Node> | null = null;
+    private rotTween: Tween<Node> | null = null;
+
+    /** Tween scale node gốc (kênh scale). */
+    tweenScale(target: Vec3, duration: number, easing = 'quadOut', onDone?: () => void): void {
+        this.scaleTween?.stop();
+        const tw = tween(this.node)
+            .to(duration, { scale: target.clone() }, { easing: easing as never })
+            .call(() => { if (this.scaleTween === tw) this.scaleTween = null; onDone?.(); });
+        this.scaleTween = tw;
+        tw.start();
+    }
+
+    /** Tween góc xoay node gốc (kênh rotation). */
+    tweenRotation(target: Vec3, duration: number, easing = 'quadOut'): void {
+        this.rotTween?.stop();
+        const tw = tween(this.node)
+            .to(duration, { eulerAngles: target.clone() }, { easing: easing as never })
+            .call(() => { if (this.rotTween === tw) this.rotTween = null; });
+        this.rotTween = tw;
+        tw.start();
+    }
+
+    // ======================================================== phản hồi khi nhấn (click)
+    /** Scale lúc bắt đầu nhấn; != null = đang có hiệu ứng nhấn. */
+    private pressBase: Vec3 | null = null;
+
+    /**
+     * Nhấn xuống: phồng nhẹ item để có phản hồi ngay, CHƯA nhấc item lên.
+     * Bỏ qua nếu node đang có tween scale khác (pop-in / bay về) — đọc scale lúc đó sẽ sai mốc.
+     */
+    pressFeedback(): void {
+        const k = ItemManager.instance?.clickPressScale ?? 1;
+        if (Math.abs(k - 1) < 1e-4) return;     // = 1 -> click không đổi scale
+        if (!this.pressBase) {
+            if (TweenUtil.isTweening(this.node) || ItemMovement.isZeroScale(this.node.scale)) return;
+            this.pressBase = this.node.scale.clone();
+        }
+        const b = this.pressBase;
+        this.tweenScale(new Vec3(b.x * k, b.y * k, b.z), 0.08, 'quadOut');
+    }
+
+    /** Nhả tay mà không kéo (click): nảy về scale lúc nhấn. */
+    releasePress(): void {
+        const b = this.pressBase;
+        if (!b) return;
+        this.tweenScale(b, 0.18, 'backOut', () => { this.pressBase = null; });
+    }
+
+    /** Bắt đầu kéo: bỏ mốc nhấn (tween scale kéo / khay sẽ thay thế). */
+    clearPress(): void {
+        this.pressBase = null;
+    }
+
+    // ======================================================== drag
     /**
      * Unity: StartDragAnimation
-     * @param scaleUp false = giữ nguyên scale hiện tại (item khay đã tự set đúng scale target).
+     * @param scaleUp false = không đụng kênh scale (item khay tự tween về scale thật trong phòng).
      */
     startDragAnimation(scaleUp = true): void {
-        Tween.stopAllByTarget(this.node);
-        this.isScaling = scaleUp;
-
         // Phòng trường hợp originalScale vẫn còn [0,0,0] (bị JSON ghi đè, hoặc item
         // được click ngay khi vừa bay ra khỏi hộp) — nếu không item sẽ scale về 0.
         if (ItemMovement.isZeroScale(this.originalScale)) this.captureOriginal();
 
-        if (scaleUp && ItemMovement.enableDragScale) {
-            const target = new Vec3(
-                this.originalScale.x * ItemMovement.dragScaleAmount,
-                this.originalScale.y * ItemMovement.dragScaleAmount,
-                this.originalScale.z * ItemMovement.dragScaleAmount,
-            );
-            tween(this.node).to(0.2, { scale: target }, { easing: 'quadOut' }).start();
+        this.isScaling = scaleUp && ItemMovement.enableDragScale;
+        if (this.isScaling) {
+            const k = ItemMovement.dragScaleAmount;
+            const o = this.originalScale;
+            this.tweenScale(new Vec3(o.x * k, o.y * k, o.z * k), 0.15, 'quadOut');
         }
 
         // trả lại rotation gốc
-        tween(this.node).to(0.3, { eulerAngles: this.originalRotation.clone() }, { easing: 'quadOut' }).start();
+        this.tweenRotation(this.originalRotation, 0.2, 'quadOut');
     }
 
     /** Unity: CancelDragAnimation */
     cancelDragAnimation(targetScale: Vec3, targetRotation: Vec3): void {
-        Tween.stopAllByTarget(this.node);
         this.isScaling = false;
-        tween(this.node).to(0.2, { scale: targetScale.clone() }, { easing: 'quadOut' }).start();
-        tween(this.node).to(0.2, { eulerAngles: targetRotation.clone() }, { easing: 'quadOut' }).start();
-    }
-
-    /** Unity: MoveToPosition — bám thẳng theo con trỏ, không nội suy. */
-    moveToPosition(worldPos: Vec3): void {
-        this.node.setWorldPosition(worldPos);
+        this.tweenScale(targetScale, 0.2, 'quadOut');
+        this.tweenRotation(targetRotation, 0.2, 'quadOut');
     }
 
     /** Unity: StopDragAnimation */
     stopDragAnimation(): void {
         if (ItemMovement.enableDragScale && this.isScaling) {
-            tween(this.node)
-                .to(0.5, { scale: this.originalScale.clone() }, { easing: 'quadOut' })
-                .call(() => { this.isScaling = false; })
-                .start();
+            this.tweenScale(this.originalScale, 0.2, 'quadOut', () => { this.isScaling = false; });
         } else {
             this.isScaling = false;
         }
@@ -144,14 +189,82 @@ export class ItemMovement extends Component {
 
     /** Unity: SnapFailedAnimation — xoay lệch ngẫu nhiên khi thả hụt. */
     snapFailedAnimation(): void {
-        const randomZ = randomRange(-30, 30);
-        tween(this.node)
-            .to(0.25, { eulerAngles: new Vec3(0, 0, randomZ) }, { easing: 'backOut' })
-            .start();
+        this.tweenRotation(new Vec3(0, 0, randomRange(-30, 30)), 0.25, 'backOut');
+    }
+
+    // ======================================================== bám theo ngón tay
+    private following = false;
+    /** Vị trí ngón tay (world) mới nhất. */
+    private followTouch = new Vec3();
+    /** itemPos - touchPos lúc bắt đầu kéo; co dần về 0 trong centerDuration giây. */
+    private followOffset = new Vec3();
+    private centerElapsed = 0;
+    private followTarget = new Vec3();
+    private static readonly tmp = new Vec3();
+
+    /**
+     * Bắt đầu bám theo con trỏ.
+     * @param touchPos vị trí ngón tay lúc bắt đầu kéo.
+     * Tâm item trượt dần từ chỗ đang cầm về đúng ngón tay trong ItemManager.dragCenterDuration giây
+     * (lerp offset -> 0), vị trí được nội suy trong update() thay vì nhảy theo từng TOUCH_MOVE.
+     */
+    beginFollow(touchPos: Vec3): void {
+        this.following = true;
+        this.followTouch.set(touchPos);
+        Vec3.subtract(this.followOffset, this.node.worldPosition, touchPos);
+        this.centerElapsed = 0;
+        this.followTarget.set(this.node.worldPosition);
+    }
+
+    /** Cập nhật vị trí ngón tay (world). */
+    setFollowTarget(touchPos: Vec3): void {
+        this.followTouch.set(touchPos);
+        if (!this.following) this.node.setWorldPosition(touchPos);
+    }
+
+    /** Thả tay: chốt item vào đúng vị trí đích hiện tại (để snap tính đúng chỗ người chơi thả). */
+    endFollow(): void {
+        if (!this.following) return;
+        this.following = false;
+        this.node.setWorldPosition(this.followTarget);
+    }
+
+    update(dt: number): void {
+        if (!this.following) return;
+        const im = ItemManager.instance;
+
+        // 1. Offset co dần về 0 -> tâm item về đúng ngón tay sau centerDuration giây (quadOut)
+        const dur = im?.dragCenterDuration ?? 0.2;
+        this.centerElapsed += dt;
+        const t = dur > 0 ? Math.min(this.centerElapsed / dur, 1) : 1;
+        const keep = (1 - t) * (1 - t);          // 1 - quadOut(t)
+        Vec3.scaleAndAdd(this.followTarget, this.followTouch, this.followOffset, keep);
+
+        // 2. Làm mượt vị trí theo ngón tay (độc lập framerate)
+        const k = im?.dragFollowSharpness ?? 30;
+        if (k <= 0 || dt <= 0) {
+            this.node.setWorldPosition(this.followTarget);
+            return;
+        }
+        const a = 1 - Math.exp(-k * dt);
+        const out = ItemMovement.tmp;
+        Vec3.lerp(out, this.node.worldPosition, this.followTarget, a);
+        if (Vec3.squaredDistance(out, this.followTarget) < 0.01) out.set(this.followTarget);
+        this.node.setWorldPosition(out);
+    }
+
+    onDisable(): void {
+        this.following = false;
+    }
+
+    /** Unity: MoveToPosition — bám thẳng theo con trỏ, không nội suy. */
+    moveToPosition(worldPos: Vec3): void {
+        this.node.setWorldPosition(worldPos);
     }
 
     /** Unity: MoveToTarget — bay vào vị trí đích rồi gọi callback. */
     moveToTarget(target: Node, duration: number, onComplete?: () => void): void {
+        this.following = false;
         const dest = target.worldPosition.clone();
         tween(this.node)
             .to(duration, { worldPosition: dest }, { easing: 'quadOut' })

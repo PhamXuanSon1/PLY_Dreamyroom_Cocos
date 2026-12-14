@@ -3,7 +3,7 @@
  * Sử dụng hệ thống âm thanh từ PLY_SoundManager (sm).
  */
 
-import { _decorator, BoxCollider2D, Collider2D, Component, Enum, EventTouch, Node, ParticleSystem2D, sp, Sorting2D, Sprite, UITransform, Vec2, Vec3 } from 'cc';
+import { _decorator, BoxCollider2D, director, Collider2D, Component, Enum, EventTouch, Node, ParticleSystem2D, sp, Sorting2D, Sprite, UITransform, Vec2, Vec3 } from 'cc';
 import { DreamyInputManager, InputPriority, IPointerHandler } from '../core/DreamyInputManager';
 import { ItemGraphic } from './ItemGraphic';
 import { ItemMovement } from './ItemMovement';
@@ -159,7 +159,12 @@ export class ItemController extends Component implements IPointerHandler {
 
     readonly inputPriority = InputPriority.Item;
 
+    /** Đang nhấn giữ item (đã bắt sự kiện). */
     private dragging = false;
+    /** Đã kéo quá ngưỡng dragStartThreshold -> item thực sự được nhấc lên. Chưa nhấc mà nhả = click. */
+    private lifted = false;
+    /** Vị trí chạm lúc nhấn (để đo ngưỡng kéo). */
+    private pressWorldPos = new Vec3();
     private moving = false;
     private itemCollider: Collider2D | null = null;
     private initialWorldPos = new Vec3();
@@ -417,16 +422,17 @@ export class ItemController extends Component implements IPointerHandler {
         // Đích nằm trong ngăn kéo đang đóng -> mở ngăn ra để thấy bóng đích
         if (this.canShowTargetShadow()) DrawerHandler.findFor(this.targetPoint)?.openDrawer();
 
-        // Item trong khay: đổi NGAY về scale thật trong phòng (= target), không tween phóng to
-        const inTray = ItemTray.instance?.onItemPicked(this) ?? false;
+        ItemTray.instance?.onItemTouched(this);
 
-        // 1. Phát âm thanh Pick từ Ply_SoundManager
+        // 1. Phát âm thanh Pick từ Ply_SoundManager (phản hồi ngay cả khi chỉ click)
         Ply_SoundManager.Ins?.playFx(FxType.PickItem);
 
-        // 2. Animation & đưa lên lớp kéo trên cùng
-        this.itemMovement.startDragAnimation(!inTray);
+        // 2. Chỉ ghi nhận nhấn + phồng nhẹ. Việc nhấc item (scale kéo, đổi layer, rời ô) để tới khi
+        //    ngón tay đi quá dragStartThreshold (lift()) -> click không làm item nhảy layer / xoay.
         this.dragging = true;
-        this.itemGraphic.bringToFront();
+        this.lifted = false;
+        this.pressWorldPos.set(worldPos);
+        this.itemMovement.pressFeedback();
 
         // 3. Hiện bóng (shadow) ở vị trí đích — chỉ hiện khi đang kéo item này, và chỉ
         //    khi chưa dùng hết shadowItemCount lượt (ItemManager.canShowDragShadow)
@@ -459,23 +465,44 @@ export class ItemController extends Component implements IPointerHandler {
             im.resetIdleTimer();
         }
 
-        this.currentHolderSlot?.stopBobbingAnimation();
-        WorldScrollManager.instance?.itemPickedUp(this);
-
         return true;
+    }
+
+    /** Ngón tay đã đi quá ngưỡng: nhấc item lên thật sự (trước đây làm ngay lúc nhấn). */
+    private lift(touchPos: Vec3): void {
+        this.lifted = true;
+        this.itemMovement.clearPress();
+        // Dừng mọi tween đang chạy trên node (pop-in, bay về ô/holder, nhấp nhô, phồng khi nhấn)
+        TweenUtil.killAll(this.node);
+        this.currentHolderSlot?.stopBobbingAnimation();
+
+        // Đưa lên lớp kéo trên cùng TRƯỚC, khay tính scale theo cha mới (giữ world transform)
+        this.itemGraphic.bringToFront();
+        // Item trong khay: tween nhanh về scale thật trong phòng (= target), không phóng to thêm
+        const inTray = ItemTray.instance?.liftItem(this) ?? false;
+        this.itemMovement.startDragAnimation(!inTray);
+
+        WorldScrollManager.instance?.itemPickedUp(this);
+        // Offset tính lại SAU bringToFront/scale: tâm item trượt từ chỗ đang cầm về ngón tay
+        this.itemMovement.beginFollow(touchPos);
     }
 
     /** Di chuyển theo ngón tay / chuột */
     onPointerMove(worldPos: Vec3, _ev: EventTouch): void {
         if (!this.dragging) return;
-        this.itemMovement.moveToPosition(worldPos);
+        if (!this.lifted) {
+            const threshold = ItemManager.instance?.dragStartThreshold ?? 10;
+            if (Vec3.squaredDistance(worldPos, this.pressWorldPos) < threshold * threshold) return;
+            this.lift(worldPos);
+        }
+        // ItemMovement.update() kéo tâm item về ngón tay trong dragCenterDuration giây
+        this.itemMovement.setFollowTarget(worldPos);
     }
 
     /** Thả tay (Pointer Up) */
     onPointerUp(_worldPos: Vec3, _ev: EventTouch): void {
         if (!this.dragging) return;
         this.dragging = false;
-        this.itemMovement.stopDragAnimation();
 
         const im = ItemManager.instance;
         if (im) {
@@ -483,6 +510,13 @@ export class ItemController extends Component implements IPointerHandler {
             im.resetIdleTimer();
         }
 
+        if (!this.lifted) {
+            this.clickReleased();
+            return;
+        }
+        this.lifted = false;
+        this.itemMovement.endFollow();
+        this.itemMovement.stopDragAnimation();
         this.checkSnap();
     }
 
@@ -490,9 +524,29 @@ export class ItemController extends Component implements IPointerHandler {
     onPointerCancel(): void {
         if (!this.dragging) return;
         this.dragging = false;
-        this.itemMovement.stopDragAnimation();
         if (ItemManager.instance) ItemManager.instance.isDragging = false;
+
+        if (!this.lifted) {
+            this.clickReleased();
+            return;
+        }
+        this.lifted = false;
+        this.itemMovement.endFollow();
+        this.itemMovement.stopDragAnimation();
         this.snapFailed();
+    }
+
+    /**
+     * Nhả tay khi chưa kéo (click): item chưa rời chỗ nên chỉ nảy về scale cũ, tắt bóng đích.
+     * Không xoay lệch, không bay về, không đổi layer. MistakeHintMode vẫn đếm như thả hụt.
+     */
+    private clickReleased(): void {
+        this.itemMovement.releasePress();
+        this.usedDragShadow = false;
+        ItemController.refreshDrawer(DrawerHandler.findFor(this.targetPoint));
+        this.hideTargetShadow();
+        this.reportWrongDrop();
+        ItemManager.instance?.showStuckHintAgain();
     }
 
     // ======================================================== Target shadow
@@ -544,6 +598,16 @@ export class ItemController extends Component implements IPointerHandler {
 
     /** Mọi item của màn: lấy từ ItemManager.itemList (gồm cả item chưa active), trống thì lấy item đã onLoad. */
     private static getAllItems(): ItemController[] {
+        // Cache theo frame: getLockingParentItem/refreshDrawer gọi lặp lại nhiều lần trong cùng 1 frame
+        const frame = director.getTotalFrames();
+        if (ItemController.allItemsCache && ItemController.allItemsFrame === frame) return ItemController.allItemsCache;
+        ItemController.allItemsFrame = frame;
+        return (ItemController.allItemsCache = ItemController.collectAllItems());
+    }
+    private static allItemsCache: ItemController[] | null = null;
+    private static allItemsFrame = -1;
+
+    private static collectAllItems(): ItemController[] {
         const itemList = ItemManager.instance?.itemList;
         if (!itemList || itemList.length === 0) return [...ItemController.instances];
         const out: ItemController[] = [];
@@ -618,14 +682,13 @@ export class ItemController extends Component implements IPointerHandler {
             return;
         }
 
-        this.itemMovement.snapFailedAnimation();
-
         // Thả hụt -> ẩn bóng đi, chỉ hiện lại khi cầm item lên lần sau
         this.hideTargetShadow();
 
         if (this.currentHolderSlot) {
             // Thả hụt: GIỮ NGUYÊN vị trí vừa thả, KHÔNG bay về lại Holder.
-            TweenUtil.killAll(this.node);
+            // Không killAll nữa: để tween thu scale (stopDragAnimation) chạy hết cho mượt.
+            // (Trước đây killAll giết luôn cả tween xoay lệch lẫn thu scale -> item kẹt ở scale kéo.)
             this.itemGraphic.restoreOriginalLayers();
             this.currentHolderSlot.startBobbingAnimation();   // nhấp nhô tiếp ngay tại vị trí vừa thả
             ItemManager.instance?.showStuckHintAgain();
@@ -633,7 +696,7 @@ export class ItemController extends Component implements IPointerHandler {
             WorldScrollManager.instance.itemReturned(this);
             ItemManager.instance?.showStuckHintAgain();
         } else {
-            TweenUtil.killAll(this.node);
+            // Không killAll: giữ tween thu scale (stopDragAnimation) chạy song song với bay về
             TweenUtil.moveTo(this.node, this.initialWorldPos, this.moveDuration, 'quadOut', () => {
                 this.itemGraphic.restoreOriginalLayers();
                 ItemManager.instance?.showStuckHintAgain();

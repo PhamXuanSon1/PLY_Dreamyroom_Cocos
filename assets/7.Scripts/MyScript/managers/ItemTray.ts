@@ -100,7 +100,7 @@ export class ItemTray extends Component {
 
     /**
      * Chụp kích thước trong phòng của mọi item rồi đặt scale 0. Phải chụp TRƯỚC khi về 0,
-     * vì fitScale/onItemPicked tính từ scale + bounds lúc item còn nằm trong phòng.
+     * vì fitScale/liftItem tính từ scale + bounds lúc item còn nằm trong phòng.
      */
     private hideWaitingItems(): void {
         const items = this.node.scene?.getComponentsInChildren(ItemController) ?? [];
@@ -230,29 +230,39 @@ export class ItemTray extends Component {
     }
 
     // ======================================================== hook từ ItemController
-    /**
-     * Item trong khay vừa được cầm lên: NGAY LẬP TỨC (1 frame) đổi về đúng kích thước thật
-     * trong phòng (= scale ở target). Trả về true nếu item thuộc khay.
-     */
-    onItemPicked(item: ItemController): boolean {
-        const info = this.roomInfo.get(item);
-        if (!info) return false;
+    /** Thời gian item phóng từ cỡ ô về kích thước thật trong phòng khi bắt đầu kéo (giây). */
+    private static readonly LIFT_SCALE_DURATION = 0.12;
 
+    /** Item trong khay vừa được nhấn (chưa chắc đã kéo). Trả về true nếu item thuộc khay. */
+    onItemTouched(item: ItemController): boolean {
+        if (!this.roomInfo.has(item)) return false;
         if (!this.autoEndStarted) {
-            // Box cũ bắt đầu đồng hồ auto-end từ lần click Box đầu tiên -> giờ là lần cầm item đầu tiên
+            // Box cũ bắt đầu đồng hồ auto-end từ lần click Box đầu tiên -> giờ là lần chạm item đầu tiên
             this.autoEndStarted = true;
             UIManager.instance?.startAutoEndTimer();
         }
+        return true;
+    }
+
+    /**
+     * Item trong khay bắt đầu được kéo (đã ở lớp kéo — ItemGraphic.bringToFront): tween nhanh về
+     * đúng kích thước thật trong phòng (= scale ở target). Trả về true nếu item thuộc khay.
+     * Scale tính theo cha HIỆN TẠI của item, nên phải gọi SAU bringToFront.
+     */
+    liftItem(item: ItemController): boolean {
+        const info = this.roomInfo.get(item);
+        if (!info) return false;
 
         const parentWS = item.node.parent ? Math.abs(item.node.parent.worldScale.x) || 1 : 1;
         const w = this.roomWorldScale(info);
         const dragScale = new Vec3(w.x / parentWS, w.y / parentWS, 1);
-        TweenUtil.killAll(item.node);              // dừng tween pop-in / bay về ô đang chạy dở
-        item.node.setScale(dragScale);
         const mv = item.itemMovement;
         if (mv) {
             mv.originalScale = dragScale.clone();
             mv.originalRotation = info.euler.clone();
+            mv.tweenScale(dragScale, ItemTray.LIFT_SCALE_DURATION, 'quadOut');
+        } else {
+            item.node.setScale(dragScale);
         }
         this.restoreCollider(item);
         return true;

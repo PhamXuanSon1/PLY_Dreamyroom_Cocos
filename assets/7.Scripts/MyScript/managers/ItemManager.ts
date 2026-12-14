@@ -83,6 +83,18 @@ export class ItemManager extends Component {
     @property({ tooltip: 'Lượng scale của item khi đang kéo (mặc định 1.1).' })
     dragScaleAmount = 1.1;
 
+    @property({ tooltip: 'Độ bám ngón tay khi kéo (lerp theo frame). Lớn = bám sát hơn, nhỏ = trôi mượt hơn. 0 = bám tức thì (như cũ).', min: 0 })
+    dragFollowSharpness = 30;
+
+    @property({ tooltip: 'Ngón tay phải di chuyển quá N px (toạ độ UI) mới tính là KÉO. Dưới ngưỡng rồi nhả = CLICK: item không bị nhấc / đổi layer / xoay.', min: 0 })
+    dragStartThreshold = 10;
+
+    @property({ tooltip: 'Bắt đầu kéo: tâm item trượt (lerp) từ chỗ đang cầm về đúng vị trí ngón tay trong N giây. 0 = nhảy tâm về ngón tay ngay.', min: 0 })
+    dragCenterDuration = 0.2;
+
+    @property({ tooltip: 'Scale item khi nhấn (click) mà chưa kéo. 1 = không đổi scale; 1.06 = phồng nhẹ 6% làm phản hồi.', min: 0.5 })
+    clickPressScale = 1;
+
     // ---------------- First Click Settings ----------------
     @property({ type: [Node], tooltip: 'Các object sẽ được bật lên khi người chơi click lần đầu tiên.' })
     objsToEnableOnFirstClick: Node[] = [];
