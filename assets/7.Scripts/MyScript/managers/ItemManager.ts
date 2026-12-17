@@ -53,6 +53,9 @@ export class ItemManager extends Component {
     /** MapPhaseManager bật trong lúc chuyển lượt: không hiện Idle / Stuck / First-drag hint. */
     private hintsBlocked = false;
 
+    /** Intro đặt item có sẵn đang giữ quyền điều phối hộp và tay hướng dẫn. */
+    openingPlacementActive = false;
+
     // ---------------- Elements ----------------
     @property({ tooltip: 'Lấy item từ cuối danh sách (từ dưới lên trên).' })
     spawnFromLast = false;
@@ -345,6 +348,7 @@ export class ItemManager extends Component {
 
     // ======================================================== Unity: Update
     update(dt: number) {
+        if (this.openingPlacementActive) return;
         if (UIManager.instance?.isGameEnded) {
             this.updateEndGameIdleHint(dt);
             return;
@@ -454,6 +458,7 @@ export class ItemManager extends Component {
 
     /** Hộp rớt hết item được phép (cả list, hoặc tới spawnLimit) -> báo BoxManager. */
     private checkSpawnExhausted(): void {
+        if (this.openingPlacementActive) return;
         const isListEmpty = this.spawnFromLast
             ? (this.currentItemIndex < 0)
             : (this.currentItemIndex >= this.spawnEnd);
@@ -482,15 +487,19 @@ export class ItemManager extends Component {
     // ======================================================== item / holder
     /** Unity: GetCurrentItem — lấy item ở vị trí currentItemIndex trong itemList. */
     getCurrentItem(): Node | null {
+        if (this.openingPlacementActive) return null;
         const end = this.spawnFromLast ? this.itemList.length : this.spawnEnd;
-        if (this.currentItemIndex >= 0 && this.currentItemIndex < end) {
+        while (this.currentItemIndex >= 0 && this.currentItemIndex < end) {
             const indexToReturn = this.currentItemIndex;
 
             // cập nhật index cho lần lấy tiếp theo
             if (this.spawnFromLast) this.currentItemIndex--;
             else this.currentItemIndex++;
 
-            return this.itemList[indexToReturn];
+            const node = this.itemList[indexToReturn];
+            // Item được đặt sẵn trong intro vẫn thuộc lượt và tiến độ, nhưng không nhả lại từ hộp.
+            if (node?.getComponent(ItemController)?.isPlaced) continue;
+            return node;
         }
         return null;
     }

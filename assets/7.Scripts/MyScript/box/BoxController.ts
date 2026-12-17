@@ -116,6 +116,7 @@ export class BoxController extends Component implements IPointerHandler {
     // ======================================================== logic
     /** Unity: OnClick */
     private onClick(): void {
+        if (ItemManager.instance?.openingPlacementActive) return;
         if (UIManager.instance?.isGameEnded) {
             UIManager.instance.gotoStore();
             return;
@@ -167,7 +168,12 @@ export class BoxController extends Component implements IPointerHandler {
                 this.isClicked = false;
             };
 
-            if (BaseRoomManager.instance) BaseRoomManager.instance.playIntroAnimation(finish);
+            const room = BaseRoomManager.instance;
+            // Ver có intro đặt cây đã đưa phòng tới Map 1: chỉ chờ nhả item, không chạy lại camera.
+            if (room?.hasCompletedIntro) {
+                if (this.firstItemDelay > 0) TweenUtil.delayedCall(this, this.firstItemDelay, finish);
+                else finish();
+            } else if (room) room.playIntroAnimation(finish);
             else finish();
 
             return;

@@ -74,7 +74,7 @@
       "uuid": "4ee28933-deb0-4266-8f3b-25071b1a6ef8"
     },
     "7.Scripts\\Utils": {
-      "time": 1796287267328.776,
+      "time": 1797474940422.9846,
       "uuid": "2a85486d-eb51-4b6b-b8a9-36c6434b4a19"
     },
     "8.Models\\Materials": {
@@ -322,7 +322,7 @@
       "uuid": "a67b6921-a62c-42ff-972e-fbff2f501453"
     },
     "7.Scripts\\MyScript\\box\\BoxController.ts": {
-      "time": 1794206337781.1968,
+      "time": 1797475145337.6892,
       "uuid": "7ced8a7d-fd09-44e8-b1af-b41522ee13b2"
     },
     "7.Scripts\\MyScript\\box\\BoxGraphic.ts": {
@@ -362,7 +362,7 @@
       "uuid": "d19dc367-6f7d-42be-b55b-721063ea1aef"
     },
     "7.Scripts\\MyScript\\managers\\BaseRoomManager.ts": {
-      "time": 1794993593268.763,
+      "time": 1797475145334.1575,
       "uuid": "d9861e9b-d60a-4605-8e0f-c42436b51e4c"
     },
     "7.Scripts\\MyScript\\managers\\BoxManager.ts": {
@@ -370,7 +370,7 @@
       "uuid": "a6ea4dda-3a5c-40cf-a6c5-7e2bba4057f1"
     },
     "7.Scripts\\MyScript\\managers\\ItemManager.ts": {
-      "time": 1797213637197.6,
+      "time": 1797474939803.4878,
       "uuid": "7443b598-ce0a-4555-8222-8eb8d76d1a1c"
     },
     "7.Scripts\\MyScript\\managers\\ItemTray.ts": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1797472229099.5198,
+      "time": 1797477853415.082,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -3251,6 +3251,20 @@
     "3.Sprites\\Ply55\\sprites\\base.png": {
       "time": 1791341528091.598,
       "uuid": "bd36fe40-b1b9-44b6-8d66-4b4a46161ff4"
+    },
+    "7.Scripts\\Utils\\RandomLightFade.ts.meta": {
+      "time": 1797472781399.953
+    },
+    "7.Scripts\\Utils\\RandomLightFade.ts": {
+      "time": 1797472781368.0881,
+      "uuid": "b4b036b2-67c7-41fa-9dbd-65d1f0de9d35"
+    },
+    "7.Scripts\\Utils\\OpeningPlacementIntro.ts.meta": {
+      "time": 1797474940428.6216
+    },
+    "7.Scripts\\Utils\\OpeningPlacementIntro.ts": {
+      "time": 1797475389218.4446,
+      "uuid": "e77331a3-70a7-4cba-b817-dc6a64642af8"
     }
   },
   "missing": {}

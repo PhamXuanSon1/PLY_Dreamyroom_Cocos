@@ -33,6 +33,9 @@ export class BaseRoomManager extends Component {
 
     private baseRoomOriginalScale = new Vec3(1, 1, 1);
     private baseRoomOriginalWorldPos = new Vec3(0, 0, 0);
+    private introCompleted = false;
+
+    get hasCompletedIntro(): boolean { return this.introCompleted; }
 
     onLoad() {
         BaseRoomManager.instance = this;
@@ -118,6 +121,10 @@ export class BaseRoomManager extends Component {
      * scale gốc + baseRoomEndPos, giới hạn kéo là panLeft/Right/Up/Down (px) của BaseRoom quanh vị trí đó.
      */
     playIntroAnimation(onComplete?: () => void): void {
+        if (this.introCompleted) {
+            onComplete?.();
+            return;
+        }
         if (!this.baseRoom) {
             onComplete?.();
             return;
@@ -129,6 +136,7 @@ export class BaseRoomManager extends Component {
             panRange: null,
         };
         const finish = () => {
+            this.introCompleted = true;
             this.applyView(view);
             const room = this.baseRoom?.getComponent(BaseRoom);
             room?.warnIfOutsideLimits();
