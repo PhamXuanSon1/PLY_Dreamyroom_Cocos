@@ -868,7 +868,7 @@
       "uuid": "54e1328d-b163-4b60-8f36-be68be73c75c"
     },
     "3.Sprites": {
-      "time": 1796984482422.2676,
+      "time": 1797472191833.0461,
       "uuid": "36219f24-f537-45aa-b30d-0cad073f95ba"
     },
     "4.Sounds": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1797216704292.5664,
+      "time": 1797472229099.5198,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -2741,1601 +2741,516 @@
       "time": 1796983711714.4568,
       "uuid": "84dd635e-23b1-4bf0-ba46-f9b45842c662"
     },
-    "3.Sprites\\Ply66.meta": {
-      "time": 1796984482428.4395
-    },
-    "3.Sprites\\Ply66\\sprites.meta": {
-      "time": 1796984482429.4592
-    },
-    "3.Sprites\\Ply66": {
-      "time": 1796984484297.77,
-      "uuid": "d3bb5c5f-0de2-4ea7-ba86-8aa98b839000"
-    },
-    "3.Sprites\\Ply66\\sprites": {
-      "time": 1797213955081.761,
-      "uuid": "716293a6-0b00-47a4-ae03-8b02cde0bd60"
-    },
-    "3.Sprites\\Ply66\\sprites\\94_hoa.png.meta": {
-      "time": 1796984482489.656
-    },
-    "3.Sprites\\Ply66\\sprites\\9_mai.png.meta": {
-      "time": 1796984482513.5857
-    },
-    "3.Sprites\\Ply66\\sprites\\9_mai_Shadow.png.meta": {
-      "time": 1796984482511.4949
-    },
-    "3.Sprites\\Ply66\\sprites\\la_phong.png.meta": {
-      "time": 1796984482492.1482
-    },
-    "3.Sprites\\Ply66\\sprites\\la_phong_Shadow.png.meta": {
-      "time": 1796984482482.1494
-    },
-    "3.Sprites\\Ply66\\sprites\\la_phong_Shadow.png": {
-      "time": 1788754658180.3066,
-      "uuid": "f2401447-674a-4482-9a34-ac6e07384275"
-    },
-    "3.Sprites\\Ply66\\sprites\\94_hoa.png": {
-      "time": 1788754658166.6287,
-      "uuid": "1d8409bd-693a-4141-8141-76695169ce63"
-    },
-    "3.Sprites\\Ply66\\sprites\\la_phong.png": {
-      "time": 1788754658179.2986,
-      "uuid": "d30371b4-2555-4890-94e6-375b5d485786"
-    },
-    "3.Sprites\\Ply66\\sprites\\9_mai_Shadow.png": {
-      "time": 1788754658172.8086,
-      "uuid": "02d0f3d9-2d96-4da5-bc21-1d0c7ac0fe89"
-    },
-    "3.Sprites\\Ply66\\sprites\\9_mai.png": {
-      "time": 1788754658171.296,
-      "uuid": "a3e5434b-8a92-40e0-9ae4-cca97d08467b"
-    },
-    "3.Sprites\\Ply66\\Level1253_Level_373.json.meta": {
-      "time": 1796984484563.051
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay.png.meta": {
-      "time": 1796984484582.8208
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_cut.png.meta": {
-      "time": 1796984484581.836
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_cut1.png.meta": {
-      "time": 1796984484584.7751
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_Shadow.png.meta": {
-      "time": 1796984484581.836
-    },
-    "3.Sprites\\Ply66\\sprites\\11_cap.png.meta": {
-      "time": 1796984484604.163
-    },
-    "3.Sprites\\Ply66\\sprites\\11_cap_Shadow.png.meta": {
-      "time": 1796984484610.6743
-    },
-    "3.Sprites\\Ply66\\sprites\\12_tui.png.meta": {
-      "time": 1796984484625.0151
-    },
-    "3.Sprites\\Ply66\\sprites\\12_tui_Shadow.png.meta": {
-      "time": 1796984484609.689
-    },
-    "3.Sprites\\Ply66\\sprites\\13_vi.png.meta": {
-      "time": 1796984484619.5503
-    },
-    "3.Sprites\\Ply66\\sprites\\13_vi_Shadow.png.meta": {
-      "time": 1796984484632.96
-    },
-    "3.Sprites\\Ply66\\sprites\\14_giay_nam.png.meta": {
-      "time": 1796984484637.9194
-    },
-    "3.Sprites\\Ply66\\sprites\\14_giay_nam_s_Drop_Shadow.png.meta": {
-      "time": 1796984484642.87
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung.png.meta": {
-      "time": 1796984484658.7173
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung_cut.png.meta": {
-      "time": 1796984484662.244
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung_Shadow.png.meta": {
-      "time": 1796984484667.962
-    },
-    "3.Sprites\\Ply66\\sprites\\15_cua.png.meta": {
-      "time": 1796984484686.7444
-    },
-    "3.Sprites\\Ply66\\sprites\\15_cua_Shadow.png.meta": {
-      "time": 1796984484698.6255
-    },
-    "3.Sprites\\Ply66\\sprites\\15_giay_nu.png.meta": {
-      "time": 1796984484703.1123
-    },
-    "3.Sprites\\Ply66\\sprites\\15_giay_nu_Shadow.png.meta": {
-      "time": 1796984484704.0898
-    },
-    "3.Sprites\\Ply66\\sprites\\16_dep.png.meta": {
-      "time": 1796984484705.6018
-    },
-    "3.Sprites\\Ply66\\sprites\\16_dep_Shadow.png.meta": {
-      "time": 1796984484719.753
-    },
-    "3.Sprites\\Ply66\\sprites\\16_tham.png.meta": {
-      "time": 1796984484725.6892
-    },
-    "3.Sprites\\Ply66\\sprites\\16_tham_Shadow.png.meta": {
-      "time": 1796984484741.5984
-    },
-    "3.Sprites\\Ply66\\sprites\\17_dep.png.meta": {
-      "time": 1796984484735.649
-    },
-    "3.Sprites\\Ply66\\sprites\\17_dep_Shadow.png.meta": {
-      "time": 1796984484734.6714
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu.png.meta": {
-      "time": 1796984484782.9717
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut1.png.meta": {
-      "time": 1796984484775.54
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut2.png.meta": {
-      "time": 1796984484780
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut4.png.meta": {
-      "time": 1796984484776.5176
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut_3.png.meta": {
-      "time": 1796984484786.9204
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_full.png.meta": {
-      "time": 1796984484827.8215
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_Shadow.png.meta": {
-      "time": 1796984484825.8574
-    },
-    "3.Sprites\\Ply66\\sprites\\18_khan.png.meta": {
-      "time": 1796984484828.799
-    },
-    "3.Sprites\\Ply66\\sprites\\18_khan_Shadow.png.meta": {
-      "time": 1796984484824.8484
-    },
-    "3.Sprites\\Ply66\\sprites\\19_tui.png.meta": {
-      "time": 1796984484822.8892
-    },
-    "3.Sprites\\Ply66\\sprites\\19_tui_Shadow.png.meta": {
-      "time": 1796984484844.6467
-    },
-    "3.Sprites\\Ply66\\sprites\\1_base.png.meta": {
-      "time": 1796984484940.556
-    },
-    "3.Sprites\\Ply66\\sprites\\1_base_Shadow.png.meta": {
-      "time": 1796984484919.6118
-    },
-    "3.Sprites\\Ply66\\sprites\\20_vi.png.meta": {
-      "time": 1796984484859.595
-    },
-    "3.Sprites\\Ply66\\sprites\\20_vi_Shadow.png.meta": {
-      "time": 1796984484864.0886
-    },
-    "3.Sprites\\Ply66\\sprites\\21_tui.png.meta": {
-      "time": 1796984484944.0564
-    },
-    "3.Sprites\\Ply66\\sprites\\21_tui__Shadow.png.meta": {
-      "time": 1796984484954.9841
-    },
-    "3.Sprites\\Ply66\\sprites\\22_ao.png.meta": {
-      "time": 1796984484959.4995
-    },
-    "3.Sprites\\Ply66\\sprites\\23_hon_do.png.meta": {
-      "time": 1796984484963.9563
-    },
-    "3.Sprites\\Ply66\\sprites\\23_hon_do_Shadow.png.meta": {
-      "time": 1796984484972.1467
-    },
-    "3.Sprites\\Ply66\\sprites\\24_belt.png.meta": {
-      "time": 1796984484976.6172
-    },
-    "3.Sprites\\Ply66\\sprites\\24_belt_Shadow.png.meta": {
-      "time": 1796984484979.5854
-    },
-    "3.Sprites\\Ply66\\sprites\\25_ribb.png.meta": {
-      "time": 1796984484983.1206
-    },
-    "3.Sprites\\Ply66\\sprites\\25_ribb_Shadow.png.meta": {
-      "time": 1796984484993.5967
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket.png.meta": {
-      "time": 1796984484998.5334
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket_top.png.meta": {
-      "time": 1796984485018.7822
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket__Shadow.png.meta": {
-      "time": 1796984485026.6802
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric.png.meta": {
-      "time": 1796984485029.641
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric1.png.meta": {
-      "time": 1796984485033.6755
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric2.png.meta": {
-      "time": 1796984485049.5557
-    },
-    "3.Sprites\\Ply66\\sprites\\28_tree.png.meta": {
-      "time": 1796984485048.542
-    },
-    "3.Sprites\\Ply66\\sprites\\28_tree_Shadow.png.meta": {
-      "time": 1796984485057.646
-    },
-    "3.Sprites\\Ply66\\sprites\\29_hon_do.png.meta": {
-      "time": 1796984485062.178
-    },
-    "3.Sprites\\Ply66\\sprites\\29_hon_do_Shadow.png.meta": {
-      "time": 1796984485078.564
-    },
-    "3.Sprites\\Ply66\\sprites\\2_base.png.meta": {
-      "time": 1796984485101.7922
-    },
-    "3.Sprites\\Ply66\\sprites\\2_base_Shadow.png.meta": {
-      "time": 1796984485097.8406
-    },
-    "3.Sprites\\Ply66\\sprites\\30_Ao.png.meta": {
-      "time": 1796984485098.8252
-    },
-    "3.Sprites\\Ply66\\sprites\\30_Ao_Shadow.png.meta": {
-      "time": 1796984485112.1958
-    },
-    "3.Sprites\\Ply66\\sprites\\30_vali.png.meta": {
-      "time": 1796984485130.6116
-    },
-    "3.Sprites\\Ply66\\sprites\\30_vali_Shadow.png.meta": {
-      "time": 1796984485140.5679
-    },
-    "3.Sprites\\Ply66\\sprites\\31_Ao.png.meta": {
-      "time": 1796984485143.0896
-    },
-    "3.Sprites\\Ply66\\sprites\\31_ao1.png.meta": {
-      "time": 1796984485146.5608
-    },
-    "3.Sprites\\Ply66\\sprites\\31_Ao_Shadow.png.meta": {
-      "time": 1796984485156.9534
-    },
-    "3.Sprites\\Ply66\\sprites\\32_vay.png.meta": {
-      "time": 1796984485161.94
-    },
-    "3.Sprites\\Ply66\\sprites\\32_vay__Shadow.png.meta": {
-      "time": 1796984485171.841
-    },
-    "3.Sprites\\Ply66\\sprites\\33_ao.png.meta": {
-      "time": 1796984485176.608
-    },
-    "3.Sprites\\Ply66\\sprites\\33_ao_Shadow.png.meta": {
-      "time": 1796984485178.5989
-    },
-    "3.Sprites\\Ply66\\sprites\\34_ao.png.meta": {
-      "time": 1796984485190.5386
-    },
-    "3.Sprites\\Ply66\\sprites\\34_ao_Shadow.png.meta": {
-      "time": 1796984485199.005
-    },
-    "3.Sprites\\Ply66\\sprites\\35_cua.png.meta": {
-      "time": 1796984485205.4514
-    },
-    "3.Sprites\\Ply66\\sprites\\35_cua1.png.meta": {
-      "time": 1796984485213.9458
-    },
-    "3.Sprites\\Ply66\\sprites\\36_giuong.png.meta": {
-      "time": 1796984485234.733
-    },
-    "3.Sprites\\Ply66\\sprites\\36_giuong_Shadow.png.meta": {
-      "time": 1796984485239.6782
-    },
-    "3.Sprites\\Ply66\\sprites\\36_rem.png.meta": {
-      "time": 1796984485244.175
-    },
-    "3.Sprites\\Ply66\\sprites\\36_rem_Shadow.png.meta": {
-      "time": 1796984485252.1255
-    },
-    "3.Sprites\\Ply66\\sprites\\37_nem.png.meta": {
-      "time": 1796984485266.65
-    },
-    "3.Sprites\\Ply66\\sprites\\37_nem_Shadow.png.meta": {
-      "time": 1796984485270.5967
-    },
-    "3.Sprites\\Ply66\\sprites\\37_rem.png.meta": {
-      "time": 1796984485278.0894
-    },
-    "3.Sprites\\Ply66\\sprites\\37_rem_Shadow.png.meta": {
-      "time": 1796984485284.0876
-    },
-    "3.Sprites\\Ply66\\sprites\\38_cua.png.meta": {
-      "time": 1796984485295.0132
-    },
-    "3.Sprites\\Ply66\\sprites\\38_cua_Shadow.png.meta": {
-      "time": 1796984485303.908
-    },
-    "3.Sprites\\Ply66\\sprites\\39_Cot.png.meta": {
-      "time": 1796984485305.8933
-    },
-    "3.Sprites\\Ply66\\sprites\\39_Cot_Shadow.png.meta": {
-      "time": 1796984485309.8486
-    },
-    "3.Sprites\\Ply66\\sprites\\3_base.png.meta": {
-      "time": 1796984485343.8533
-    },
-    "3.Sprites\\Ply66\\sprites\\40_Rem.png.meta": {
-      "time": 1796984485340.881
-    },
-    "3.Sprites\\Ply66\\sprites\\40_Rem_Shadow.png.meta": {
-      "time": 1796984485340.881
-    },
-    "3.Sprites\\Ply66\\sprites\\41_tham.png.meta": {
-      "time": 1796984485339.9026
-    },
-    "3.Sprites\\Ply66\\sprites\\41_tham_Shadow.png.meta": {
-      "time": 1796984485366.7734
-    },
-    "3.Sprites\\Ply66\\sprites\\42_goi.png.meta": {
-      "time": 1796984485368.1826
-    },
-    "3.Sprites\\Ply66\\sprites\\43_goi.png.meta": {
-      "time": 1796984485377.875
-    },
-    "3.Sprites\\Ply66\\sprites\\43_goi_Shadow.png.meta": {
-      "time": 1796984485369.6929
-    },
-    "3.Sprites\\Ply66\\sprites\\44_chan.png.meta": {
-      "time": 1796984485397.712
-    },
-    "3.Sprites\\Ply66\\sprites\\44_chan_Shadow.png.meta": {
-      "time": 1796984485398.698
-    },
-    "3.Sprites\\Ply66\\sprites\\45_ro.png.meta": {
-      "time": 1796984485399.6753
-    },
-    "3.Sprites\\Ply66\\sprites\\45_ro_Shadow.png.meta": {
-      "time": 1796984485409.6157
-    },
-    "3.Sprites\\Ply66\\sprites\\46_ao.png.meta": {
-      "time": 1796984485414.6458
-    },
-    "3.Sprites\\Ply66\\sprites\\46_ao_Shadow.png.meta": {
-      "time": 1796984485424.073
-    },
-    "3.Sprites\\Ply66\\sprites\\47_anh.png.meta": {
-      "time": 1796984485428.5178
-    },
-    "3.Sprites\\Ply66\\sprites\\47_anh_Shadow.png.meta": {
-      "time": 1796984485431.0215
-    },
-    "3.Sprites\\Ply66\\sprites\\48_binh_hoa.png.meta": {
-      "time": 1796984485439.9375
-    },
-    "3.Sprites\\Ply66\\sprites\\48_binh_hoa_shadow.png.meta": {
-      "time": 1796984485443.891
-    },
-    "3.Sprites\\Ply66\\sprites\\49_tu.png.meta": {
-      "time": 1796984485457.781
-    },
-    "3.Sprites\\Ply66\\sprites\\49_tu_shadow.png.meta": {
-      "time": 1796984485454.8108
-    },
-    "3.Sprites\\Ply66\\sprites\\4_base.png.meta": {
-      "time": 1796984485548.629
-    },
-    "3.Sprites\\Ply66\\sprites\\50_cay.png.meta": {
-      "time": 1796984485474.718
-    },
-    "3.Sprites\\Ply66\\sprites\\50_cay_Shadow.png.meta": {
-      "time": 1796984485478.67
-    },
-    "3.Sprites\\Ply66\\sprites\\51_kinh.png.meta": {
-      "time": 1796984485554.6658
-    },
-    "3.Sprites\\Ply66\\sprites\\51_kinh_shadow.png.meta": {
-      "time": 1796984485552.129
-    },
-    "3.Sprites\\Ply66\\sprites\\52_kinh.png.meta": {
-      "time": 1796984485563.2053
-    },
-    "3.Sprites\\Ply66\\sprites\\52_kinh_Shadow.png.meta": {
-      "time": 1796984485567.7124
-    },
-    "3.Sprites\\Ply66\\sprites\\53_ghe.png.meta": {
-      "time": 1796984485596.7988
-    },
-    "3.Sprites\\Ply66\\sprites\\53_ghe_shadow.png.meta": {
-      "time": 1796984485599.7908
-    },
-    "3.Sprites\\Ply66\\sprites\\53_kinh.png.meta": {
-      "time": 1796984485618.6345
-    },
-    "3.Sprites\\Ply66\\sprites\\53_kinh_shadow.png.meta": {
-      "time": 1796984485617.6453
-    },
-    "3.Sprites\\Ply66\\sprites\\54_den.png.meta": {
-      "time": 1796984485627.7522
-    },
-    "3.Sprites\\Ply66\\sprites\\54_den_Shadow.png.meta": {
-      "time": 1796984485643.254
-    },
-    "3.Sprites\\Ply66\\sprites\\55_sach.png.meta": {
-      "time": 1796984485644.2312
-    },
-    "3.Sprites\\Ply66\\sprites\\55_sach_Shadow.png.meta": {
-      "time": 1796984485652.1858
-    },
-    "3.Sprites\\Ply66\\sprites\\56_cay.png.meta": {
-      "time": 1796984485654.7173
-    },
-    "3.Sprites\\Ply66\\sprites\\56_cay_Shadow.png.meta": {
-      "time": 1796984485662.267
-    },
-    "3.Sprites\\Ply66\\sprites\\57_ly.png.meta": {
-      "time": 1796984485673.7273
-    },
-    "3.Sprites\\Ply66\\sprites\\57_ly_shadow.png.meta": {
-      "time": 1796984485675.6924
-    },
-    "3.Sprites\\Ply66\\sprites\\58_ban.png.meta": {
-      "time": 1796984485683.158
-    },
-    "3.Sprites\\Ply66\\sprites\\58_ban_Shadow.png.meta": {
-      "time": 1796984485687.5984
-    },
-    "3.Sprites\\Ply66\\sprites\\59_goi.png.meta": {
-      "time": 1796984485697.566
-    },
-    "3.Sprites\\Ply66\\sprites\\59_goi_Shadow.png.meta": {
-      "time": 1796984485737.6812
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan.png.meta": {
-      "time": 1796984485704.9485
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan1.png.meta": {
-      "time": 1796984485711.897
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan1_cut.png.meta": {
-      "time": 1796984485715.8572
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan_cut.png.meta": {
-      "time": 1796984485726.7424
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan_Shadow.png.meta": {
-      "time": 1796984485732.197
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe.png.meta": {
-      "time": 1796984485752.0935
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe1.png.meta": {
-      "time": 1796984485754.619
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe1_cut.png.meta": {
-      "time": 1796984485760.0688
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe_cut.png.meta": {
-      "time": 1796984485767.688
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe_shadow.png.meta": {
-      "time": 1796984485770.662
-    },
-    "3.Sprites\\Ply66\\sprites\\62_char.png.meta": {
-      "time": 1796984485795.6077
-    },
-    "3.Sprites\\Ply66\\sprites\\62_char_Shadow.png.meta": {
-      "time": 1796984485790.5884
-    },
-    "3.Sprites\\Ply66\\sprites\\63_thang.png.meta": {
-      "time": 1796984485800.5403
-    },
-    "3.Sprites\\Ply66\\sprites\\63_thang_Shadow.png.meta": {
-      "time": 1796984485808.4978
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa.png.meta": {
-      "time": 1796984485814.9802
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa1.png.meta": {
-      "time": 1796984485823.8645
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa1_Shadow.png.meta": {
-      "time": 1796984485825.8506
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa2.png.meta": {
-      "time": 1796984485836.737
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa2_Shadow.png.meta": {
-      "time": 1796984485839.7288
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa_Shadow.png.meta": {
-      "time": 1796984485848.667
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam.png.meta": {
-      "time": 1796984485930.5793
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_cut.png.meta": {
-      "time": 1796984485867.838
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_Shadow.png.meta": {
-      "time": 1796984485871.822
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_vfx.png.meta": {
-      "time": 1796984485877.7744
-    },
-    "3.Sprites\\Ply66\\sprites\\67_san.png.meta": {
-      "time": 1796984485898.8965
-    },
-    "3.Sprites\\Ply66\\sprites\\67_san_Shadow.png.meta": {
-      "time": 1796984485903.815
-    },
-    "3.Sprites\\Ply66\\sprites\\68_nuoc.png.meta": {
-      "time": 1796984485906.7888
-    },
-    "3.Sprites\\Ply66\\sprites\\69_cua_so.png.meta": {
-      "time": 1796984485927.6106
-    },
-    "3.Sprites\\Ply66\\sprites\\69_cua_so_Shadow.png.meta": {
-      "time": 1796984485937.5698
-    },
-    "3.Sprites\\Ply66\\sprites\\6_roof.png.meta": {
-      "time": 1796984485950.9006
-    },
-    "3.Sprites\\Ply66\\sprites\\6_roof_Shadow.png.meta": {
-      "time": 1796984485952.8901
-    },
-    "3.Sprites\\Ply66\\sprites\\70_cay1.png.meta": {
-      "time": 1796984485965.8503
-    },
-    "3.Sprites\\Ply66\\sprites\\70_cay_Shadow.png.meta": {
-      "time": 1796984485970.7908
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly.png.meta": {
-      "time": 1796984485975.3816
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly1.png.meta": {
-      "time": 1796984485984.7603
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly_Shadow.png.meta": {
-      "time": 1796984485985.7678
-    },
-    "3.Sprites\\Ply66\\sprites\\72_nen.png.meta": {
-      "time": 1796984485998.704
-    },
-    "3.Sprites\\Ply66\\sprites\\72_nen_Shadow.png.meta": {
-      "time": 1796984486003.192
-    },
-    "3.Sprites\\Ply66\\sprites\\73_khay.png.meta": {
-      "time": 1796984486005.6821
-    },
-    "3.Sprites\\Ply66\\sprites\\73_khay_Shadow.png.meta": {
-      "time": 1796984486030.823
-    },
-    "3.Sprites\\Ply66\\sprites\\74_hoa.png.meta": {
-      "time": 1796984486026.875
-    },
-    "3.Sprites\\Ply66\\sprites\\74_hoa_Shadow.png.meta": {
-      "time": 1796984486038.7637
-    },
-    "3.Sprites\\Ply66\\sprites\\75_ruou.png.meta": {
-      "time": 1796984486043.7092
-    },
-    "3.Sprites\\Ply66\\sprites\\75_ruou_shadow.png.meta": {
-      "time": 1796984486049.7178
-    },
-    "3.Sprites\\Ply66\\sprites\\76_khan.png.meta": {
-      "time": 1796984486060.2505
-    },
-    "3.Sprites\\Ply66\\sprites\\76_khan1.png.meta": {
-      "time": 1796984486066.7424
-    },
-    "3.Sprites\\Ply66\\sprites\\77_khan.png.meta": {
-      "time": 1796984486072.2014
-    },
-    "3.Sprites\\Ply66\\sprites\\77_khan_Shadow.png.meta": {
-      "time": 1796984486076.6987
-    },
-    "3.Sprites\\Ply66\\sprites\\78_tham.png.meta": {
-      "time": 1796984486086.6572
-    },
-    "3.Sprites\\Ply66\\sprites\\78_tham_Shadow.png.meta": {
-      "time": 1796984486092.1162
-    },
-    "3.Sprites\\Ply66\\sprites\\79_guong.png.meta": {
-      "time": 1796984486103.066
-    },
-    "3.Sprites\\Ply66\\sprites\\79_guong_Shadow.png.meta": {
-      "time": 1796984486106.0293
-    },
-    "3.Sprites\\Ply66\\sprites\\7_cua_so.png.meta": {
-      "time": 1796984486114.9568
-    },
-    "3.Sprites\\Ply66\\sprites\\7_cua_so_Shadow.png.meta": {
-      "time": 1796984486120.9812
-    },
-    "3.Sprites\\Ply66\\sprites\\80_cay.png.meta": {
-      "time": 1796984486129.881
-    },
-    "3.Sprites\\Ply66\\sprites\\80_cay_Shadow.png.meta": {
-      "time": 1796984486150.7798
-    },
-    "3.Sprites\\Ply66\\sprites\\81_thanh_xa.png.meta": {
-      "time": 1796984486153.7847
-    },
-    "3.Sprites\\Ply66\\sprites\\81_thanh_xa_Shadow.png.meta": {
-      "time": 1796984486160.2297
-    },
-    "3.Sprites\\Ply66\\sprites\\82_chau.png.meta": {
-      "time": 1796984486168.6714
-    },
-    "3.Sprites\\Ply66\\sprites\\82_chau_Shadow.png.meta": {
-      "time": 1796984486182.1746
-    },
-    "3.Sprites\\Ply66\\sprites\\83_char.png.meta": {
-      "time": 1796984486207.708
-    },
-    "3.Sprites\\Ply66\\sprites\\83_char_shadow.png.meta": {
-      "time": 1796984486186.6333
-    },
-    "3.Sprites\\Ply66\\sprites\\84_guong.png.meta": {
-      "time": 1796984486193.6228
-    },
-    "3.Sprites\\Ply66\\sprites\\84_guong_Shadow.png.meta": {
-      "time": 1796984486202.999
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia.png.meta": {
-      "time": 1796984486217.6733
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia_cut.png.meta": {
-      "time": 1796984486220.6238
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia_Shadow.png.meta": {
-      "time": 1796984486230.5967
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du.png.meta": {
-      "time": 1796984486234.7366
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du_cut.png.meta": {
-      "time": 1796984486255.6033
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du_Shadow.png.meta": {
-      "time": 1796984486248.612
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag.png.meta": {
-      "time": 1796984486254.63
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag_cut.png.meta": {
-      "time": 1796984486265.641
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag_Shadow.png.meta": {
-      "time": 1796984486269.586
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay.png.meta": {
-      "time": 1796984486282.0059
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay_copy.png.meta": {
-      "time": 1796984486289.906
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay_copy_2.png.meta": {
-      "time": 1796984486285.958
-    },
-    "3.Sprites\\Ply66\\sprites\\89_gian.png.meta": {
-      "time": 1796984486305.7427
-    },
-    "3.Sprites\\Ply66\\sprites\\89_gian_Shadow.png.meta": {
-      "time": 1796984486306.728
-    },
-    "3.Sprites\\Ply66\\sprites\\8_buc.png.meta": {
-      "time": 1796984486324.146
-    },
-    "3.Sprites\\Ply66\\sprites\\8_buc_Shadow.png.meta": {
-      "time": 1796984486326.6384
-    },
-    "3.Sprites\\Ply66\\sprites\\90_cay.png.meta": {
-      "time": 1796984486327.6162
-    },
-    "3.Sprites\\Ply66\\sprites\\90_cay_Shadow.png.meta": {
-      "time": 1796984486343.0947
-    },
-    "3.Sprites\\Ply66\\sprites\\91_cay.png.meta": {
-      "time": 1796984486340.55
-    },
-    "3.Sprites\\Ply66\\sprites\\91_cay_Shadow.png.meta": {
-      "time": 1796984486402.0264
-    },
-    "3.Sprites\\Ply66\\sprites\\92_cay.png.meta": {
-      "time": 1796984486421.8257
-    },
-    "3.Sprites\\Ply66\\sprites\\92_cay_Shadow.png.meta": {
-      "time": 1796984486418.8604
-    },
-    "3.Sprites\\Ply66\\sprites\\93_hoa.png.meta": {
-      "time": 1796984486419.8381
-    },
-    "3.Sprites\\Ply66\\Level1253_Level_373.json": {
-      "time": 1796961880772.8171,
-      "uuid": "3dd240cd-a49d-4da0-96fd-ade27c765b8b"
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_Shadow.png": {
-      "time": 1788754657940.1235,
-      "uuid": "c29a3e2b-6cef-42c8-a927-10c509e1d658"
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_cut.png": {
-      "time": 1788754657941.4827,
-      "uuid": "bc1daa46-1bae-46d2-ac41-43573d59c331"
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay.png": {
-      "time": 1788754657939.1252,
-      "uuid": "f3cf2dd7-019d-4e45-8fe2-0b37f7ab8300"
-    },
-    "3.Sprites\\Ply66\\sprites\\10_tu_giay_cut1.png": {
-      "time": 1788754657942.4846,
-      "uuid": "a45d4a77-8240-4879-9403-b76fe8c10f7d"
-    },
-    "3.Sprites\\Ply66\\sprites\\11_cap.png": {
-      "time": 1788754657943.4832,
-      "uuid": "65a5260d-a60e-415d-ab45-fdbe30d3e28a"
-    },
-    "3.Sprites\\Ply66\\sprites\\12_tui_Shadow.png": {
-      "time": 1788754657944.4834,
-      "uuid": "c31d351d-3185-45ad-8c32-06a6810d7e58"
-    },
-    "3.Sprites\\Ply66\\sprites\\11_cap_Shadow.png": {
-      "time": 1788754657944.4834,
-      "uuid": "7deeb702-5865-4743-b94d-0dca5e31780e"
-    },
-    "3.Sprites\\Ply66\\sprites\\13_vi.png": {
-      "time": 1788754657946.1357,
-      "uuid": "ed356542-a11b-4584-b28e-c2ba2df02720"
-    },
-    "3.Sprites\\Ply66\\sprites\\12_tui.png": {
-      "time": 1788754657944.4834,
-      "uuid": "eded1b04-1877-45d9-89e9-f70c408188af"
-    },
-    "3.Sprites\\Ply66\\sprites\\13_vi_Shadow.png": {
-      "time": 1788754657947.648,
-      "uuid": "82c07d21-7a88-4f38-86a2-8a3aa642a2ee"
-    },
-    "3.Sprites\\Ply66\\sprites\\14_giay_nam.png": {
-      "time": 1788754657947.648,
-      "uuid": "79b7c54b-d367-4553-8d2e-441eb0edc878"
-    },
-    "3.Sprites\\Ply66\\sprites\\14_giay_nam_s_Drop_Shadow.png": {
-      "time": 1788754657948.7893,
-      "uuid": "545becb4-b16c-4939-997d-81be4449bb6c"
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung.png": {
-      "time": 1788754657949.787,
-      "uuid": "5f02974e-4a69-4a64-ab70-acb256f40a32"
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung_cut.png": {
-      "time": 1788754657953.002,
-      "uuid": "cf833936-1bbb-49f6-9a81-e9a4eeec39b1"
-    },
-    "3.Sprites\\Ply66\\sprites\\14_khung_Shadow.png": {
-      "time": 1788754657950.7888,
-      "uuid": "5824600f-ca88-4bf6-9d65-c03d159862cc"
-    },
-    "3.Sprites\\Ply66\\sprites\\15_cua.png": {
-      "time": 1788754657954.5186,
-      "uuid": "fbd50071-7468-4a51-a42a-22746167fe6d"
-    },
-    "3.Sprites\\Ply66\\sprites\\15_cua_Shadow.png": {
-      "time": 1788754657955.5264,
-      "uuid": "a99d6936-3537-472a-ab21-27e1937ba731"
-    },
-    "3.Sprites\\Ply66\\sprites\\15_giay_nu.png": {
-      "time": 1788754657956.5344,
-      "uuid": "ec9e5d32-ff77-4a44-99d6-51ce954e9b6a"
-    },
-    "3.Sprites\\Ply66\\sprites\\15_giay_nu_Shadow.png": {
-      "time": 1788754657957.535,
-      "uuid": "18e8e3f5-617a-480a-ba25-cc0940a71abd"
-    },
-    "3.Sprites\\Ply66\\sprites\\16_dep.png": {
-      "time": 1788754657958.798,
-      "uuid": "1b43a32a-13ab-46e6-a1b6-b5ace94b625b"
-    },
-    "3.Sprites\\Ply66\\sprites\\16_dep_Shadow.png": {
-      "time": 1788754657958.798,
-      "uuid": "7283a645-98cc-45b7-92a3-6d592664848e"
-    },
-    "3.Sprites\\Ply66\\sprites\\16_tham.png": {
-      "time": 1788754657960.3035,
-      "uuid": "e7f0e677-ff06-4a43-af78-346af92d0b3b"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_dep_Shadow.png": {
-      "time": 1788754657962.512,
-      "uuid": "979f3fe7-7455-48a8-953b-24d5c5366e7b"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_dep.png": {
-      "time": 1788754657961.3098,
-      "uuid": "f0694b88-a067-479b-b669-1a7826ea303b"
-    },
-    "3.Sprites\\Ply66\\sprites\\16_tham_Shadow.png": {
-      "time": 1788754657960.3035,
-      "uuid": "cae34631-4bc7-49a4-b556-ca5df14e2b0a"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut1.png": {
-      "time": 1788754657969.6985,
-      "uuid": "b45acd54-38c3-44e7-a078-57540ed5f5cf"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut4.png": {
-      "time": 1788754657971.7048,
-      "uuid": "7e3d9d00-ee26-4800-93d9-8bb7ac496d18"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut2.png": {
-      "time": 1788754657970.7075,
-      "uuid": "7ef04985-ea81-46a2-8d36-d7b9d0463220"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu.png": {
-      "time": 1788754657967.7566,
-      "uuid": "1ddc5c27-c72e-40dd-9c8e-41be0533473f"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_cut_3.png": {
-      "time": 1788754657972.7068,
-      "uuid": "98265c95-97ec-43d0-9742-dd707a689dfe"
-    },
-    "3.Sprites\\Ply66\\sprites\\19_tui.png": {
-      "time": 1788754657975.4946,
-      "uuid": "e2acb2c1-9daf-4f24-8e83-17694235bd27"
-    },
-    "3.Sprites\\Ply66\\sprites\\18_khan_Shadow.png": {
-      "time": 1788754657974.489,
-      "uuid": "46f43b00-f430-4344-a439-657dc5e782f3"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_Shadow.png": {
-      "time": 1788754657968.762,
-      "uuid": "e5bad694-3ee7-4611-9776-3ab95d08a6dc"
-    },
-    "3.Sprites\\Ply66\\sprites\\17_tu_full.png": {
-      "time": 1788754657965.0176,
-      "uuid": "5a2f8b4c-bf86-4c95-8b2e-d1e1a1d70f61"
-    },
-    "3.Sprites\\Ply66\\sprites\\18_khan.png": {
-      "time": 1788754657973.984,
-      "uuid": "b52ac4c8-0baa-408e-a0af-1987dcce4bdf"
-    },
-    "3.Sprites\\Ply66\\sprites\\19_tui_Shadow.png": {
-      "time": 1788754657975.4946,
-      "uuid": "0eb14a5a-1411-471b-87f9-bae645ae9245"
-    },
-    "3.Sprites\\Ply66\\sprites\\20_vi.png": {
-      "time": 1788754657979.7473,
-      "uuid": "f0f4d0c5-8517-4f33-99b5-3a2680ed13cb"
-    },
-    "3.Sprites\\Ply66\\sprites\\20_vi_Shadow.png": {
-      "time": 1788754657980.751,
-      "uuid": "8dd31c99-87d6-448c-aaaa-a495089a2d38"
-    },
-    "3.Sprites\\Ply66\\sprites\\1_base_Shadow.png": {
-      "time": 1788754657979.7473,
-      "uuid": "ff05882a-8b6a-479c-9ca7-fdb0163f90e1"
-    },
-    "3.Sprites\\Ply66\\sprites\\1_base.png": {
-      "time": 1788754657978.2415,
-      "uuid": "512131b7-d6fa-4341-82b0-80287718252c"
-    },
-    "3.Sprites\\Ply66\\sprites\\21_tui.png": {
-      "time": 1788754657981.8867,
-      "uuid": "1c3b2c4d-af63-47ab-b4cc-fe1b47c213aa"
-    },
-    "3.Sprites\\Ply66\\sprites\\21_tui__Shadow.png": {
-      "time": 1788754657982.8867,
-      "uuid": "fbb6da1f-77f9-495d-999b-ca88bd3166db"
-    },
-    "3.Sprites\\Ply66\\sprites\\22_ao.png": {
-      "time": 1788754657983.8877,
-      "uuid": "97355f62-a1f8-4229-9663-31a5fe84c3ee"
-    },
-    "3.Sprites\\Ply66\\sprites\\23_hon_do.png": {
-      "time": 1788754657983.8877,
-      "uuid": "20565384-85c1-4fca-8537-9f17edaa39c2"
-    },
-    "3.Sprites\\Ply66\\sprites\\23_hon_do_Shadow.png": {
-      "time": 1788754657985.0645,
-      "uuid": "752fdbc6-4e87-4ce8-91f3-50a25a3d57de"
-    },
-    "3.Sprites\\Ply66\\sprites\\24_belt.png": {
-      "time": 1788754657985.0645,
-      "uuid": "ad99cde1-350f-47d6-87db-1eadaee36c4e"
-    },
-    "3.Sprites\\Ply66\\sprites\\24_belt_Shadow.png": {
-      "time": 1788754657986.571,
-      "uuid": "892c64b4-0c56-4f79-807c-8266f0f8fdac"
-    },
-    "3.Sprites\\Ply66\\sprites\\25_ribb.png": {
-      "time": 1788754657987.5786,
-      "uuid": "9cf355ed-3158-49c7-b0e2-7e2ff2151d05"
-    },
-    "3.Sprites\\Ply66\\sprites\\25_ribb_Shadow.png": {
-      "time": 1788754657988.861,
-      "uuid": "bc5cc97d-9893-4c8c-8af6-946189ac60fb"
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket.png": {
-      "time": 1788754657989.8677,
-      "uuid": "e3d9bf3e-7516-4adb-9874-27c8beea7dee"
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket_top.png": {
-      "time": 1788754657990.8684,
-      "uuid": "0efe0b6e-c26e-464c-9ae0-7a8526c4ace5"
-    },
-    "3.Sprites\\Ply66\\sprites\\26_basket__Shadow.png": {
-      "time": 1788754657990.8684,
-      "uuid": "fcb5a18b-9ee8-4267-96ee-71286db4a372"
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric.png": {
-      "time": 1788754657993.541,
-      "uuid": "7808b584-20c2-419a-92df-6e51313dde0d"
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric1.png": {
-      "time": 1788754657994.548,
-      "uuid": "1a54a723-33f7-4ae3-a51f-5eeb8684ee06"
-    },
-    "3.Sprites\\Ply66\\sprites\\28_tree.png": {
-      "time": 1788754657996.2148,
-      "uuid": "33876fcc-7df9-4371-9eca-610741cc5613"
-    },
-    "3.Sprites\\Ply66\\sprites\\27_fabric2.png": {
-      "time": 1788754657994.548,
-      "uuid": "64e98971-14c0-4b2d-ab68-92de2510cdd0"
-    },
-    "3.Sprites\\Ply66\\sprites\\28_tree_Shadow.png": {
-      "time": 1788754657997.2224,
-      "uuid": "63a69146-22ed-4257-a730-c6376e1dc44a"
-    },
-    "3.Sprites\\Ply66\\sprites\\29_hon_do.png": {
-      "time": 1788754657997.2224,
-      "uuid": "5d40b28e-7eb8-405b-8e78-9a63addc09c8"
-    },
-    "3.Sprites\\Ply66\\sprites\\29_hon_do_Shadow.png": {
-      "time": 1788754657998.2212,
-      "uuid": "c2fab32e-5c43-4153-afa3-884d13f1008b"
-    },
-    "3.Sprites\\Ply66\\sprites\\2_base_Shadow.png": {
-      "time": 1788754658000.4548,
-      "uuid": "a70d05db-a147-4ea1-8fab-103d72a7bc89"
-    },
-    "3.Sprites\\Ply66\\sprites\\30_Ao.png": {
-      "time": 1788754658001.4531,
-      "uuid": "30785fe8-666f-4521-a51d-efcfa9e07886"
-    },
-    "3.Sprites\\Ply66\\sprites\\2_base.png": {
-      "time": 1788754657999.4539,
-      "uuid": "4bfb4142-9994-4d67-82d4-a983a0592d3b"
-    },
-    "3.Sprites\\Ply66\\sprites\\30_Ao_Shadow.png": {
-      "time": 1788754658001.4531,
-      "uuid": "fe99df50-9f5c-4ca0-adc9-af57b8d40e7d"
-    },
-    "3.Sprites\\Ply66\\sprites\\30_vali.png": {
-      "time": 1788754658003.1626,
-      "uuid": "9061fe97-202a-44af-80ed-ecfab46283c2"
-    },
-    "3.Sprites\\Ply66\\sprites\\30_vali_Shadow.png": {
-      "time": 1788754658004.1702,
-      "uuid": "0344812c-5541-4d45-969e-4ccced51cc16"
-    },
-    "3.Sprites\\Ply66\\sprites\\31_Ao.png": {
-      "time": 1788754658005.1714,
-      "uuid": "931a3c1f-7b53-4135-958c-0ff42966603a"
-    },
-    "3.Sprites\\Ply66\\sprites\\31_ao1.png": {
-      "time": 1788754658006.4514,
-      "uuid": "d6975696-42e5-4385-a300-7b3b468708a9"
-    },
-    "3.Sprites\\Ply66\\sprites\\31_Ao_Shadow.png": {
-      "time": 1788754658006.4514,
-      "uuid": "d913d453-a7cd-4e1a-9808-9175207dc15f"
-    },
-    "3.Sprites\\Ply66\\sprites\\32_vay.png": {
-      "time": 1788754658007.9685,
-      "uuid": "e6b0cbb9-4c72-4e22-8d02-ed073d4e6761"
-    },
-    "3.Sprites\\Ply66\\sprites\\32_vay__Shadow.png": {
-      "time": 1788754658008.9758,
-      "uuid": "8131d71a-75be-4fb7-8444-df554ed10bbb"
-    },
-    "3.Sprites\\Ply66\\sprites\\33_ao.png": {
-      "time": 1788754658008.9758,
-      "uuid": "a8bfb040-fe55-475d-bcda-2db95710cdf1"
-    },
-    "3.Sprites\\Ply66\\sprites\\33_ao_Shadow.png": {
-      "time": 1788754658010.2512,
-      "uuid": "31103928-4c75-4f0d-9429-cb7d07c67cb5"
-    },
-    "3.Sprites\\Ply66\\sprites\\34_ao.png": {
-      "time": 1788754658011.251,
-      "uuid": "efb0092e-4951-42f0-9194-8c11089f08f1"
-    },
-    "3.Sprites\\Ply66\\sprites\\34_ao_Shadow.png": {
-      "time": 1788754658011.251,
-      "uuid": "f2444587-882c-4ffb-a43d-d92da75bde62"
-    },
-    "3.Sprites\\Ply66\\sprites\\35_cua.png": {
-      "time": 1788754658012.7578,
-      "uuid": "f84184e6-0ddb-4251-b7f0-1729300f7e2c"
-    },
-    "3.Sprites\\Ply66\\sprites\\35_cua1.png": {
-      "time": 1788754658013.9326,
-      "uuid": "7e24603c-6620-421a-94fd-66b9f7360858"
-    },
-    "3.Sprites\\Ply66\\sprites\\36_giuong.png": {
-      "time": 1788754658014.9353,
-      "uuid": "0287a832-601c-479b-8d23-320e4d6af30b"
-    },
-    "3.Sprites\\Ply66\\sprites\\36_giuong_Shadow.png": {
-      "time": 1788754658016.442,
-      "uuid": "625ed1a5-ee97-4ae3-b556-895269201e39"
-    },
-    "3.Sprites\\Ply66\\sprites\\36_rem.png": {
-      "time": 1788754658017.449,
-      "uuid": "7f67fd2a-7a00-4d70-a90a-d13922b3938d"
-    },
-    "3.Sprites\\Ply66\\sprites\\36_rem_Shadow.png": {
-      "time": 1788754658017.9575,
-      "uuid": "9deadfd2-6c54-4353-a8cd-9ce586adadfb"
-    },
-    "3.Sprites\\Ply66\\sprites\\37_nem.png": {
-      "time": 1788754658019.9607,
-      "uuid": "5d2827ee-99f7-4ade-9437-2d428224fb95"
-    },
-    "3.Sprites\\Ply66\\sprites\\37_nem_Shadow.png": {
-      "time": 1788754658021.3352,
-      "uuid": "53b26e88-ea43-4cb1-9cba-ef87bfcd4cb0"
-    },
-    "3.Sprites\\Ply66\\sprites\\37_rem.png": {
-      "time": 1788754658022.8433,
-      "uuid": "6be6ff3c-7dc5-49e0-8b6d-479aaec61698"
-    },
-    "3.Sprites\\Ply66\\sprites\\37_rem_Shadow.png": {
-      "time": 1788754658023.8467,
-      "uuid": "54ea00ff-8d37-46de-8b83-2a72074aaa8f"
-    },
-    "3.Sprites\\Ply66\\sprites\\38_cua.png": {
-      "time": 1788754658024.9983,
-      "uuid": "083ec67f-2fbc-4278-8e02-d86cf08fd6a1"
-    },
-    "3.Sprites\\Ply66\\sprites\\38_cua_Shadow.png": {
-      "time": 1788754658024.9983,
-      "uuid": "28310b91-03c3-4717-a0ff-be30a50463f8"
-    },
-    "3.Sprites\\Ply66\\sprites\\39_Cot.png": {
-      "time": 1788754658027.0068,
-      "uuid": "3df097bb-c9e4-4b45-baf6-c3ae065bfb4d"
-    },
-    "3.Sprites\\Ply66\\sprites\\39_Cot_Shadow.png": {
-      "time": 1788754658027.0068,
-      "uuid": "34d7b9a5-3a68-430c-a664-8395c64ba504"
-    },
-    "3.Sprites\\Ply66\\sprites\\41_tham.png": {
-      "time": 1788754658032.8425,
-      "uuid": "1ee515cb-8eaa-497e-b848-c9bf8bb9fd86"
-    },
-    "3.Sprites\\Ply66\\sprites\\40_Rem.png": {
-      "time": 1788754658030.1382,
-      "uuid": "9dfad16a-1419-4d53-9114-05496667de02"
-    },
-    "3.Sprites\\Ply66\\sprites\\40_Rem_Shadow.png": {
-      "time": 1788754658030.1382,
-      "uuid": "1f0169fc-e0ff-4679-ad0d-4c72ff32796c"
-    },
-    "3.Sprites\\Ply66\\sprites\\3_base.png": {
-      "time": 1788754658028.1394,
-      "uuid": "ec156161-2e4e-4a07-a77b-acc39b3d39f6"
-    },
-    "3.Sprites\\Ply66\\sprites\\41_tham_Shadow.png": {
-      "time": 1788754658033.8435,
-      "uuid": "755ff08d-5b56-4d4f-ace1-860052dc2aa6"
-    },
-    "3.Sprites\\Ply66\\sprites\\42_goi.png": {
-      "time": 1788754658035.5757,
-      "uuid": "f0eaeccd-fe0b-474c-a493-b924afaa2325"
-    },
-    "3.Sprites\\Ply66\\sprites\\43_goi_Shadow.png": {
-      "time": 1788754658036.5835,
-      "uuid": "83c99b3d-a1a7-4774-8b0b-51a59a0da6cb"
-    },
-    "3.Sprites\\Ply66\\sprites\\43_goi.png": {
-      "time": 1788754658036.5835,
-      "uuid": "40d38264-90df-451a-8cd3-1319ef5fdb79"
-    },
-    "3.Sprites\\Ply66\\sprites\\44_chan.png": {
-      "time": 1788754658040.0078,
-      "uuid": "0212d43f-2b3e-4e30-ac78-3411636e03a2"
-    },
-    "3.Sprites\\Ply66\\sprites\\44_chan_Shadow.png": {
-      "time": 1788754658040.0078,
-      "uuid": "9eb93d08-3cb3-4b30-9069-7175c417756a"
-    },
-    "3.Sprites\\Ply66\\sprites\\45_ro.png": {
-      "time": 1788754658041.514,
-      "uuid": "24ab1e0f-00ce-4553-9287-12cc6204a112"
-    },
-    "3.Sprites\\Ply66\\sprites\\45_ro_Shadow.png": {
-      "time": 1788754658041.514,
-      "uuid": "b5d2f2d6-46cd-4a8c-9017-876bc2fafd49"
-    },
-    "3.Sprites\\Ply66\\sprites\\46_ao.png": {
-      "time": 1788754658042.735,
-      "uuid": "f842d993-3bc8-45e0-9850-9911f11ad67c"
-    },
-    "3.Sprites\\Ply66\\sprites\\46_ao_Shadow.png": {
-      "time": 1788754658043.7349,
-      "uuid": "d7ba09ca-b369-4736-a907-7f53ce0ded8e"
-    },
-    "3.Sprites\\Ply66\\sprites\\47_anh.png": {
-      "time": 1788754658045.2397,
-      "uuid": "83cbbb66-09cf-4614-86d6-7336c54d1c86"
-    },
-    "3.Sprites\\Ply66\\sprites\\47_anh_Shadow.png": {
-      "time": 1788754658045.2397,
-      "uuid": "15638de9-e730-4224-a687-a61f1fd33078"
-    },
-    "3.Sprites\\Ply66\\sprites\\48_binh_hoa.png": {
-      "time": 1788754658046.7559,
-      "uuid": "12478a5a-bb04-4156-ac27-2bbe73875b27"
-    },
-    "3.Sprites\\Ply66\\sprites\\48_binh_hoa_shadow.png": {
-      "time": 1788754658047.7593,
-      "uuid": "d99b1c1c-627c-46f2-b2de-c436bf7719df"
-    },
-    "3.Sprites\\Ply66\\sprites\\49_tu_shadow.png": {
-      "time": 1788754658048.7585,
-      "uuid": "3b9a4b89-1251-46c9-9a1b-cc763f5ee84e"
-    },
-    "3.Sprites\\Ply66\\sprites\\49_tu.png": {
-      "time": 1788754658048.7585,
-      "uuid": "6d19f4c6-f5eb-451e-bdf8-0fea792d75fe"
-    },
-    "3.Sprites\\Ply66\\sprites\\50_cay.png": {
-      "time": 1788754658052.853,
-      "uuid": "f5010e4a-6152-4842-9e94-46606e80315e"
-    },
-    "3.Sprites\\Ply66\\sprites\\50_cay_Shadow.png": {
-      "time": 1788754658053.8557,
-      "uuid": "faee7328-8264-4c4b-9e0e-f446b8b17ded"
-    },
-    "3.Sprites\\Ply66\\sprites\\4_base.png": {
-      "time": 1788754658051.4397,
-      "uuid": "493d44ac-4061-45b4-ba79-b28e60fe2b88"
-    },
-    "3.Sprites\\Ply66\\sprites\\51_kinh_shadow.png": {
-      "time": 1788754658057.0583,
-      "uuid": "b3582153-ade2-4a9d-8ddc-4e97391da674"
-    },
-    "3.Sprites\\Ply66\\sprites\\51_kinh.png": {
-      "time": 1788754658055.8687,
-      "uuid": "ba5c5a7f-09f8-46d2-8751-1a198c39ac74"
-    },
-    "3.Sprites\\Ply66\\sprites\\52_kinh.png": {
-      "time": 1788754658058.058,
-      "uuid": "f10b0975-d20d-40f4-a7fe-d65bfa552059"
-    },
-    "3.Sprites\\Ply66\\sprites\\52_kinh_Shadow.png": {
-      "time": 1788754658059.0583,
-      "uuid": "8b5e9abb-90ba-4f3e-8bcd-7e9c7d024670"
-    },
-    "3.Sprites\\Ply66\\sprites\\53_ghe.png": {
-      "time": 1788754658059.0583,
-      "uuid": "c6e247f4-9f4b-4e05-96b0-935182288aef"
-    },
-    "3.Sprites\\Ply66\\sprites\\53_ghe_shadow.png": {
-      "time": 1788754658060.7275,
-      "uuid": "65fdf528-e282-4420-84b8-d0a9589fa783"
-    },
-    "3.Sprites\\Ply66\\sprites\\53_kinh_shadow.png": {
-      "time": 1788754658065.45,
-      "uuid": "126fd248-77b7-433e-9448-0f60c432508f"
-    },
-    "3.Sprites\\Ply66\\sprites\\53_kinh.png": {
-      "time": 1788754658064.4436,
-      "uuid": "72da5085-5d49-4f46-a62c-9d231f568e38"
-    },
-    "3.Sprites\\Ply66\\sprites\\54_den.png": {
-      "time": 1788754658065.957,
-      "uuid": "993f1afa-d021-4003-8142-03d7f665ac69"
-    },
-    "3.Sprites\\Ply66\\sprites\\54_den_Shadow.png": {
-      "time": 1788754658067.0825,
-      "uuid": "34389feb-65cc-4ff8-8a56-375f1e7cfc3f"
-    },
-    "3.Sprites\\Ply66\\sprites\\55_sach.png": {
-      "time": 1788754658068.085,
-      "uuid": "8e9d035b-c84b-476a-b45b-8f57483e7fdb"
-    },
-    "3.Sprites\\Ply66\\sprites\\55_sach_Shadow.png": {
-      "time": 1788754658069.4307,
-      "uuid": "7b9befc1-c88f-4659-8f82-8e7703beecf1"
-    },
-    "3.Sprites\\Ply66\\sprites\\56_cay.png": {
-      "time": 1788754658070.0842,
-      "uuid": "fd893df6-645f-4fd0-ba44-c61ac8bb2e06"
-    },
-    "3.Sprites\\Ply66\\sprites\\56_cay_Shadow.png": {
-      "time": 1788754658070.595,
-      "uuid": "999a60ee-1da5-449a-85ae-21018d3fb559"
-    },
-    "3.Sprites\\Ply66\\sprites\\57_ly.png": {
-      "time": 1788754658071.5996,
-      "uuid": "f9417e20-c1d3-4566-9f88-8bc2f1bf28f5"
-    },
-    "3.Sprites\\Ply66\\sprites\\57_ly_shadow.png": {
-      "time": 1788754658072.5996,
-      "uuid": "df79a3fa-4a6e-4331-848e-8ff3b5f5bd52"
-    },
-    "3.Sprites\\Ply66\\sprites\\58_ban.png": {
-      "time": 1788754658072.5996,
-      "uuid": "f67727b5-901d-4ae5-8476-4af60d63c58b"
-    },
-    "3.Sprites\\Ply66\\sprites\\58_ban_Shadow.png": {
-      "time": 1788754658074.3933,
-      "uuid": "42bb36f0-6f4e-43c3-865b-3a51d7d6cdd3"
-    },
-    "3.Sprites\\Ply66\\sprites\\59_goi.png": {
-      "time": 1788754658074.9187,
-      "uuid": "3105017e-2b05-4e9b-8813-e35e8fbc37c8"
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan.png": {
-      "time": 1788754658077.1897,
-      "uuid": "d7ff66da-e788-4d05-b8ea-d5842ea0cc3a"
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan1.png": {
-      "time": 1788754658078.189,
-      "uuid": "8161eb4c-5c7e-4bf1-8f01-09f95307f94a"
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan1_cut.png": {
-      "time": 1788754658174.314,
-      "uuid": "7c2fa312-dbd9-4db0-af00-3bb12c45a255"
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan_cut.png": {
-      "time": 1788754658175.538,
-      "uuid": "92c33918-151c-424d-bc32-7f870076cfa4"
-    },
-    "3.Sprites\\Ply66\\sprites\\60_khan_Shadow.png": {
-      "time": 1788754658078.189,
-      "uuid": "2ac0fe43-aa21-429e-85f6-0dc6cadfb54e"
-    },
-    "3.Sprites\\Ply66\\sprites\\59_goi_Shadow.png": {
-      "time": 1788754658075.928,
-      "uuid": "70d25fd4-8784-4a32-a54b-b5988ac2edb1"
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe.png": {
-      "time": 1788754658081.87,
-      "uuid": "adbad09c-715f-4a4b-892a-73c50fb5d047"
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe1.png": {
-      "time": 1788754658082.8518,
-      "uuid": "ff58cc4f-050e-4a23-8de9-bcf15705e6a2"
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe1_cut.png": {
-      "time": 1788754658176.5388,
-      "uuid": "a6bba03f-1ceb-477a-8a37-a0b549141e31"
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe_cut.png": {
-      "time": 1788754658177.5388,
-      "uuid": "ec5c3da1-88ec-4077-aea8-58ad3100c0a8"
-    },
-    "3.Sprites\\Ply66\\sprites\\61_ghe_shadow.png": {
-      "time": 1788754658084.489,
-      "uuid": "b420ac5c-7fec-4c03-838f-3b3ea398fde8"
-    },
-    "3.Sprites\\Ply66\\sprites\\62_char_Shadow.png": {
-      "time": 1788754658088.8452,
-      "uuid": "56294a13-7262-4e29-ba85-ce2fd1e429db"
-    },
-    "3.Sprites\\Ply66\\sprites\\62_char.png": {
-      "time": 1788754658086.8428,
-      "uuid": "8c1e0b6d-ba72-4869-b764-718bf7cbd0ba"
-    },
-    "3.Sprites\\Ply66\\sprites\\63_thang.png": {
-      "time": 1788754658089.3523,
-      "uuid": "50bf0ebb-3fe4-4f19-9002-97a01c8f23f1"
-    },
-    "3.Sprites\\Ply66\\sprites\\63_thang_Shadow.png": {
-      "time": 1788754658090.3606,
-      "uuid": "c69fd9c4-49bd-4194-8fe5-b3eb12a16d3c"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa.png": {
-      "time": 1788754658091.5771,
-      "uuid": "0de0e346-1900-408b-a346-eebe88528db9"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa1.png": {
-      "time": 1788754658092.577,
-      "uuid": "24d6479a-023b-4f84-a629-db1090c5cf44"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa1_Shadow.png": {
-      "time": 1788754658092.577,
-      "uuid": "d8fe7011-60c6-42b6-bc72-2d333905ce64"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa2.png": {
-      "time": 1788754658094.084,
-      "uuid": "f64a7222-6f21-48ac-887f-ecb7b7d25cdf"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa2_Shadow.png": {
-      "time": 1788754658094.084,
-      "uuid": "90bf1054-0b4f-4885-91f9-443aead348af"
-    },
-    "3.Sprites\\Ply66\\sprites\\65_hoa_Shadow.png": {
-      "time": 1788754658095.3416,
-      "uuid": "b5d2467d-b88e-47dc-bd9a-4c5e7d589841"
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_cut.png": {
-      "time": 1788754658099.0962,
-      "uuid": "346cefb3-6d9f-4e3c-9cb3-2f55a366349e"
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_Shadow.png": {
-      "time": 1788754658097.3423,
-      "uuid": "58e2e628-d4b9-447b-8d05-e1baff6919b0"
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam_vfx.png": {
-      "time": 1788754658100.1052,
-      "uuid": "b2bdd487-41fb-4a6f-9a0e-4ac95373dd79"
-    },
-    "3.Sprites\\Ply66\\sprites\\67_san.png": {
-      "time": 1788754658101.1057,
-      "uuid": "070b88a2-8b0c-4423-b044-187e5c80e4d8"
-    },
-    "3.Sprites\\Ply66\\sprites\\67_san_Shadow.png": {
-      "time": 1788754658102.33,
-      "uuid": "253753b6-2f5e-4f4f-aab6-76f57a149e90"
-    },
-    "3.Sprites\\Ply66\\sprites\\68_nuoc.png": {
-      "time": 1788754658103.8376,
-      "uuid": "5b6194f0-d60e-4fbd-8631-d2065e1213e8"
-    },
-    "3.Sprites\\Ply66\\sprites\\69_cua_so.png": {
-      "time": 1788754658104.847,
-      "uuid": "7fb56cfe-1737-4564-b780-6e5e69fb6b41"
-    },
-    "3.Sprites\\Ply66\\sprites\\66_bon_tam.png": {
-      "time": 1788754658096.342,
-      "uuid": "d5fe01c2-e990-497a-89d3-823c4002930e"
-    },
-    "3.Sprites\\Ply66\\sprites\\69_cua_so_Shadow.png": {
-      "time": 1788754658104.847,
-      "uuid": "c688c74a-bab5-4683-beca-af2e725a95b5"
-    },
-    "3.Sprites\\Ply66\\sprites\\6_roof.png": {
-      "time": 1788754658107.616,
-      "uuid": "ebd0941f-e364-4710-9503-0f338833e3e3"
-    },
-    "3.Sprites\\Ply66\\sprites\\6_roof_Shadow.png": {
-      "time": 1788754658108.6128,
-      "uuid": "ab20afed-e9a1-4666-8015-2057ceab5254"
-    },
-    "3.Sprites\\Ply66\\sprites\\70_cay1.png": {
-      "time": 1788754658109.8594,
-      "uuid": "c8adb92b-556b-4d4b-b7c4-0c746a1830da"
-    },
-    "3.Sprites\\Ply66\\sprites\\70_cay_Shadow.png": {
-      "time": 1788754658110.859,
-      "uuid": "614bd4ac-0384-466a-94ca-69d84468cda2"
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly.png": {
-      "time": 1788754658111.3662,
-      "uuid": "55919287-e39c-4476-8421-f4cc2bfa4799"
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly1.png": {
-      "time": 1788754658112.3716,
-      "uuid": "c93bbfcc-8e5d-42e9-a489-18060f5af5d0"
-    },
-    "3.Sprites\\Ply66\\sprites\\71_ly_Shadow.png": {
-      "time": 1788754658113.371,
-      "uuid": "302490a0-ac02-4339-8189-c89889c3a78b"
-    },
-    "3.Sprites\\Ply66\\sprites\\72_nen.png": {
-      "time": 1788754658113.879,
-      "uuid": "72db106f-34bf-4bc9-bbe5-b0c153342f0f"
-    },
-    "3.Sprites\\Ply66\\sprites\\72_nen_Shadow.png": {
-      "time": 1788754658114.8818,
-      "uuid": "e512295f-7bc8-4afa-9415-8cbe6b544f6d"
-    },
-    "3.Sprites\\Ply66\\sprites\\73_khay.png": {
-      "time": 1788754658115.8838,
-      "uuid": "ee5fd7d2-b9c1-4a5c-91d7-54e2805b605c"
-    },
-    "3.Sprites\\Ply66\\sprites\\74_hoa.png": {
-      "time": 1788754658118.0508,
-      "uuid": "7f148621-4b91-4264-9ae0-b58601f84e60"
-    },
-    "3.Sprites\\Ply66\\sprites\\73_khay_Shadow.png": {
-      "time": 1788754658117.0554,
-      "uuid": "c3f27063-a3f8-4152-a37a-87c23b288b91"
-    },
-    "3.Sprites\\Ply66\\sprites\\74_hoa_Shadow.png": {
-      "time": 1788754658118.0508,
-      "uuid": "0d59aa07-d8c8-4156-89b0-3a808333b2d2"
-    },
-    "3.Sprites\\Ply66\\sprites\\75_ruou.png": {
-      "time": 1788754658119.6055,
-      "uuid": "89699388-881a-4d57-a355-46de33bb45dc"
-    },
-    "3.Sprites\\Ply66\\sprites\\75_ruou_shadow.png": {
-      "time": 1788754658120.6084,
-      "uuid": "74a9f4fb-0908-49ad-aeac-c345922fff84"
-    },
-    "3.Sprites\\Ply66\\sprites\\76_khan.png": {
-      "time": 1788754658120.6084,
-      "uuid": "fd76d5b2-fa00-4480-a275-12e63c996580"
-    },
-    "3.Sprites\\Ply66\\sprites\\76_khan1.png": {
-      "time": 1788754658121.6067,
-      "uuid": "963a0adc-7d3c-43e8-b8eb-063e2dbe5199"
-    },
-    "3.Sprites\\Ply66\\sprites\\77_khan.png": {
-      "time": 1788754658122.6067,
-      "uuid": "1a60378f-e918-4083-b0d1-d7c81927d78e"
-    },
-    "3.Sprites\\Ply66\\sprites\\77_khan_Shadow.png": {
-      "time": 1788754658123.2727,
-      "uuid": "c52a97e7-d788-4f90-bb53-f3231f27cd72"
-    },
-    "3.Sprites\\Ply66\\sprites\\78_tham.png": {
-      "time": 1788754658124.2808,
-      "uuid": "2db5a48e-e5f2-46c4-aeb0-b4274872d29d"
-    },
-    "3.Sprites\\Ply66\\sprites\\78_tham_Shadow.png": {
-      "time": 1788754658125.2793,
-      "uuid": "3679ef1d-d984-4d30-ab0d-0685d6bbd05f"
-    },
-    "3.Sprites\\Ply66\\sprites\\79_guong.png": {
-      "time": 1788754658127.7827,
-      "uuid": "62d8639c-5610-4dce-a7f7-f51887a89a22"
-    },
-    "3.Sprites\\Ply66\\sprites\\79_guong_Shadow.png": {
-      "time": 1788754658127.7827,
-      "uuid": "ac802a39-e930-476a-8eda-d523895c4e5e"
-    },
-    "3.Sprites\\Ply66\\sprites\\7_cua_so.png": {
-      "time": 1788754658129.786,
-      "uuid": "a9f6c256-8594-4383-9e77-5884430478e1"
-    },
-    "3.Sprites\\Ply66\\sprites\\7_cua_so_Shadow.png": {
-      "time": 1788754658129.786,
-      "uuid": "417daab5-8dea-4680-a317-6b56131add88"
-    },
-    "3.Sprites\\Ply66\\sprites\\80_cay.png": {
-      "time": 1788754658133.004,
-      "uuid": "4a258a72-4b43-4ae1-8c69-15e389de3163"
-    },
-    "3.Sprites\\Ply66\\sprites\\80_cay_Shadow.png": {
-      "time": 1788754658134.1453,
-      "uuid": "6745d31d-31e8-439a-871e-ce90a16312d7"
-    },
-    "3.Sprites\\Ply66\\sprites\\81_thanh_xa.png": {
-      "time": 1788754658135.147,
-      "uuid": "6fdb9235-0250-4baa-bbf9-bc0a3da7bd68"
-    },
-    "3.Sprites\\Ply66\\sprites\\81_thanh_xa_Shadow.png": {
-      "time": 1788754658135.147,
-      "uuid": "b0b4b040-2b91-495e-8428-5e4fe71d3bd9"
-    },
-    "3.Sprites\\Ply66\\sprites\\82_chau.png": {
-      "time": 1788754658136.6543,
-      "uuid": "a581d9fd-fab4-48ee-98cb-f39509e12ab0"
-    },
-    "3.Sprites\\Ply66\\sprites\\82_chau_Shadow.png": {
-      "time": 1788754658137.9019,
-      "uuid": "c2aecf09-7e07-43c4-b599-350f35dfa6f0"
-    },
-    "3.Sprites\\Ply66\\sprites\\83_char_shadow.png": {
-      "time": 1788754658139.9016,
-      "uuid": "14aab750-5365-4318-9658-9a05753423df"
-    },
-    "3.Sprites\\Ply66\\sprites\\84_guong.png": {
-      "time": 1788754658139.9016,
-      "uuid": "797e6871-00b8-4f60-acff-716287b623d9"
-    },
-    "3.Sprites\\Ply66\\sprites\\84_guong_Shadow.png": {
-      "time": 1788754658141.6404,
-      "uuid": "27197998-7cd7-454c-88ab-1a9a93b4e342"
-    },
-    "3.Sprites\\Ply66\\sprites\\83_char.png": {
-      "time": 1788754658138.9014,
-      "uuid": "1f66dd6f-c5a4-4eb8-99c9-17655ae4a522"
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia.png": {
-      "time": 1788754658142.6487,
-      "uuid": "a2ab8015-de18-4310-bf89-605d8d52b101"
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia_cut.png": {
-      "time": 1788754658144.2876,
-      "uuid": "70cc7c61-c1c1-4e7e-bee3-b63fe4dc9389"
-    },
-    "3.Sprites\\Ply66\\sprites\\85_gia_Shadow.png": {
-      "time": 1788754658143.1565,
-      "uuid": "9f1eadf9-731c-46ab-82c6-86e3e2b2d80b"
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du.png": {
-      "time": 1788754658145.2874,
-      "uuid": "7c59c7d1-f871-4ed0-8044-68d70490b6bc"
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du_Shadow.png": {
-      "time": 1788754658145.2874,
-      "uuid": "cf853206-4bc1-4100-917b-00ab5b60a2d2"
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag.png": {
-      "time": 1788754658147.4163,
-      "uuid": "e36d95cd-6966-44c7-b9d4-7080768dd0a5"
-    },
-    "3.Sprites\\Ply66\\sprites\\86_du_cut.png": {
-      "time": 1788754658146.2876,
-      "uuid": "c6c7096d-79c5-46f3-bec3-385d503be1fa"
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag_cut.png": {
-      "time": 1788754658148.4153,
-      "uuid": "d8171989-12d5-4aa6-9ba7-6b02b973d625"
-    },
-    "3.Sprites\\Ply66\\sprites\\87_bag_Shadow.png": {
-      "time": 1788754658148.4153,
-      "uuid": "a1862b6d-4430-411d-a72d-64e52c328d3f"
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay.png": {
-      "time": 1788754658152.5964,
-      "uuid": "17c7bd1c-3092-4f41-8023-0fdb1b506854"
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay_copy_2.png": {
-      "time": 1788754658151.0837,
-      "uuid": "3a6f7c37-1988-4058-9815-ad047782abea"
-    },
-    "3.Sprites\\Ply66\\sprites\\88_cay_copy.png": {
-      "time": 1788754658151.0837,
-      "uuid": "51255101-d7c8-4ea3-a737-09aaef15c2a8"
-    },
-    "3.Sprites\\Ply66\\sprites\\89_gian.png": {
-      "time": 1788754658153.4668,
-      "uuid": "4e92483d-25a6-4cfd-8e05-61add77cd246"
-    },
-    "3.Sprites\\Ply66\\sprites\\89_gian_Shadow.png": {
-      "time": 1788754658154.7732,
-      "uuid": "59486678-feb4-4024-bee6-693e86e6a9a5"
-    },
-    "3.Sprites\\Ply66\\sprites\\8_buc.png": {
-      "time": 1788754658156.275,
-      "uuid": "7ece9ae3-d34a-4d6f-a193-e4ef3abf15b4"
-    },
-    "3.Sprites\\Ply66\\sprites\\8_buc_Shadow.png": {
-      "time": 1788754658157.2788,
-      "uuid": "60457d4c-d2e1-4e4d-8efc-6913b623f03d"
-    },
-    "3.Sprites\\Ply66\\sprites\\90_cay.png": {
-      "time": 1788754658158.4749,
-      "uuid": "e5c9e400-7016-4f9e-ad53-86c08180b5a4"
-    },
-    "3.Sprites\\Ply66\\sprites\\91_cay.png": {
-      "time": 1788754658160.4744,
-      "uuid": "e8bce97a-1ea2-46fd-bb13-2dd3debc5292"
-    },
-    "3.Sprites\\Ply66\\sprites\\90_cay_Shadow.png": {
-      "time": 1788754658158.4749,
-      "uuid": "f6d14214-668a-44e5-9135-873b9e08968a"
-    },
-    "3.Sprites\\Ply66\\sprites\\91_cay_Shadow.png": {
-      "time": 1788754658160.4744,
-      "uuid": "23782372-202b-4f13-875e-f3aea3e5764a"
-    },
-    "3.Sprites\\Ply66\\sprites\\92_cay_Shadow.png": {
-      "time": 1788754658164.121,
-      "uuid": "2e04f499-117a-4937-ae7f-189e0f268fbc"
-    },
-    "3.Sprites\\Ply66\\sprites\\93_hoa.png": {
-      "time": 1788754658165.6252,
-      "uuid": "83b98dc0-7f9b-41ad-ab82-2adfdbed678a"
-    },
-    "3.Sprites\\Ply66\\sprites\\92_cay.png": {
-      "time": 1788754658163.117,
-      "uuid": "442c6ad7-a90c-4efa-8a32-f0671f207566"
-    },
-    "3.Sprites\\Ply66\\sprites\\BG.png.meta": {
-      "time": 1797213955098.3762
-    },
-    "3.Sprites\\Ply66\\sprites\\BG.png": {
-      "time": 1788754658172.8086,
-      "uuid": "762ba33a-395b-4380-ba11-5c377368f9e9"
-    },
     "4.Sounds\\Beri Hanayu.mp3.meta": {
       "time": 1797214464668.119
     },
     "4.Sounds\\Beri Hanayu.mp3": {
       "time": 1797214434109.495,
       "uuid": "0075682a-3b7a-43a4-a663-3e089de067f1"
+    },
+    "3.Sprites\\Ply55.meta": {
+      "time": 1797472129497.196
+    },
+    "3.Sprites\\Ply55\\sprites.meta": {
+      "time": 1797472129497.196
+    },
+    "3.Sprites\\Ply55": {
+      "time": 1797472129498.7063,
+      "uuid": "dd02c249-dc86-4a12-aa16-db960076d16a"
+    },
+    "3.Sprites\\Ply55\\sprites": {
+      "time": 1797472129547.6877,
+      "uuid": "50c3c5cc-16a2-4e6c-9d3c-58da4341c135"
+    },
+    "3.Sprites\\Ply55\\Level1988_Scale.json.meta": {
+      "time": 1797472129607.1497
+    },
+    "3.Sprites\\Ply55\\sprites\\145_sannha.png.meta": {
+      "time": 1797472129646.5405
+    },
+    "3.Sprites\\Ply55\\sprites\\146_bacthang.png.meta": {
+      "time": 1797472129630.6145
+    },
+    "3.Sprites\\Ply55\\sprites\\146_bacthang_sd.png.meta": {
+      "time": 1797472129625.0305
+    },
+    "3.Sprites\\Ply55\\sprites\\147_caythong.png.meta": {
+      "time": 1797472129644.4197
+    },
+    "3.Sprites\\Ply55\\sprites\\147_caythong_sd.png.meta": {
+      "time": 1797472129661.882
+    },
+    "3.Sprites\\Ply55\\sprites\\148_traichau.png.meta": {
+      "time": 1797472129665.3982
+    },
+    "3.Sprites\\Ply55\\sprites\\148_traichau_sd.png.meta": {
+      "time": 1797472129670.4436
+    },
+    "3.Sprites\\Ply55\\sprites\\149_den.png.meta": {
+      "time": 1797472129718.187
+    },
+    "3.Sprites\\Ply55\\sprites\\150_no.png.meta": {
+      "time": 1797472129680.5322
+    },
+    "3.Sprites\\Ply55\\sprites\\150_no_sd.png.meta": {
+      "time": 1797472129721.7048
+    },
+    "3.Sprites\\Ply55\\sprites\\151_hopqua.png.meta": {
+      "time": 1797472129735.2742
+    },
+    "3.Sprites\\Ply55\\sprites\\151_hopqua_sd.png.meta": {
+      "time": 1797472129732.7556
+    },
+    "3.Sprites\\Ply55\\sprites\\152_hopqua.png.meta": {
+      "time": 1797472129742.3394
+    },
+    "3.Sprites\\Ply55\\sprites\\152_hopqua_sd.png.meta": {
+      "time": 1797472129749.3672
+    },
+    "3.Sprites\\Ply55\\sprites\\153_hopqua.png.meta": {
+      "time": 1797472129755.8997
+    },
+    "3.Sprites\\Ply55\\sprites\\153_hopqua_sd.png.meta": {
+      "time": 1797472129753.3887
+    },
+    "3.Sprites\\Ply55\\sprites\\154_hopqua.png.meta": {
+      "time": 1797472129785.232
+    },
+    "3.Sprites\\Ply55\\sprites\\154_hopqua_sd.png.meta": {
+      "time": 1797472129769.3777
+    },
+    "3.Sprites\\Ply55\\sprites\\155_hopqua.png.meta": {
+      "time": 1797472129789.2864
+    },
+    "3.Sprites\\Ply55\\sprites\\155_hopqua_sd.png.meta": {
+      "time": 1797472129792.347
+    },
+    "3.Sprites\\Ply55\\sprites\\156_ghe.png.meta": {
+      "time": 1797472129794.8677
+    },
+    "3.Sprites\\Ply55\\sprites\\156_ghe_sd.png.meta": {
+      "time": 1797472129817.509
+    },
+    "3.Sprites\\Ply55\\sprites\\156_hopqua.png.meta": {
+      "time": 1797472129869.959
+    },
+    "3.Sprites\\Ply55\\sprites\\156_hopqua_sd.png.meta": {
+      "time": 1797472129820.024
+    },
+    "3.Sprites\\Ply55\\sprites\\157_buicay.png.meta": {
+      "time": 1797472129823.5789
+    },
+    "3.Sprites\\Ply55\\sprites\\157_buicay_sd.png.meta": {
+      "time": 1797472129832.4355
+    },
+    "3.Sprites\\Ply55\\sprites\\157_ghe.png.meta": {
+      "time": 1797472129841.5679
+    },
+    "3.Sprites\\Ply55\\sprites\\157_ghe_sd.png.meta": {
+      "time": 1797472129860.6404
+    },
+    "3.Sprites\\Ply55\\sprites\\158_ban.png.meta": {
+      "time": 1797472129865.4316
+    },
+    "3.Sprites\\Ply55\\sprites\\158_ban_sd.png.meta": {
+      "time": 1797472129886.3684
+    },
+    "3.Sprites\\Ply55\\sprites\\159_khanban.png.meta": {
+      "time": 1797472129893.9153
+    },
+    "3.Sprites\\Ply55\\sprites\\160_coc.png.meta": {
+      "time": 1797472129899.1543
+    },
+    "3.Sprites\\Ply55\\sprites\\160_coc_sd.png.meta": {
+      "time": 1797472129920.243
+    },
+    "3.Sprites\\Ply55\\sprites\\161_khay.png.meta": {
+      "time": 1797472129918.2283
+    },
+    "3.Sprites\\Ply55\\sprites\\161_khay_sd.png.meta": {
+      "time": 1797472129912.7158
+    },
+    "3.Sprites\\Ply55\\sprites\\162_banh.png.meta": {
+      "time": 1797472129927.2935
+    },
+    "3.Sprites\\Ply55\\sprites\\162_banh_sd.png.meta": {
+      "time": 1797472129944.7434
+    },
+    "3.Sprites\\Ply55\\sprites\\163_banh.png.meta": {
+      "time": 1797472129957.4785
+    },
+    "3.Sprites\\Ply55\\sprites\\163_banh_sd.png.meta": {
+      "time": 1797472129949.3516
+    },
+    "3.Sprites\\Ply55\\sprites\\164_coc.png.meta": {
+      "time": 1797472129961.21
+    },
+    "3.Sprites\\Ply55\\sprites\\164_coc_sd.png.meta": {
+      "time": 1797472129981.308
+    },
+    "3.Sprites\\Ply55\\sprites\\165_banh.png.meta": {
+      "time": 1797472129975.2424
+    },
+    "3.Sprites\\Ply55\\sprites\\165_banh_sd.png.meta": {
+      "time": 1797472129971.2332
+    },
+    "3.Sprites\\Ply55\\sprites\\166_ghe.png.meta": {
+      "time": 1797472129990.366
+    },
+    "3.Sprites\\Ply55\\sprites\\166_ghe_sd.png.meta": {
+      "time": 1797472129995.1475
+    },
+    "3.Sprites\\Ply55\\sprites\\167_ghe.png.meta": {
+      "time": 1797472130002.3186
+    },
+    "3.Sprites\\Ply55\\sprites\\167_ghe_sd.png.meta": {
+      "time": 1797472130007.3171
+    },
+    "3.Sprites\\Ply55\\sprites\\168_buicay.png.meta": {
+      "time": 1797472130012.8894
+    },
+    "3.Sprites\\Ply55\\sprites\\168_buicay_sd.png.meta": {
+      "time": 1797472130015.8887
+    },
+    "3.Sprites\\Ply55\\sprites\\169_buicay.png.meta": {
+      "time": 1797472130027.5874
+    },
+    "3.Sprites\\Ply55\\sprites\\169_buicay_sd.png.meta": {
+      "time": 1797472130023.588
+    },
+    "3.Sprites\\Ply55\\sprites\\170_daythang.png.meta": {
+      "time": 1797472130038.141
+    },
+    "3.Sprites\\Ply55\\sprites\\170_daythang_sd.png.meta": {
+      "time": 1797472130046.807
+    },
+    "3.Sprites\\Ply55\\sprites\\171_tuyet.png.meta": {
+      "time": 1797472130041.807
+    },
+    "3.Sprites\\Ply55\\sprites\\171_tuyet_sd.png.meta": {
+      "time": 1797472130053.8567
+    },
+    "3.Sprites\\Ply55\\sprites\\18_tuyet.png.meta": {
+      "time": 1797472130060.895
+    },
+    "3.Sprites\\Ply55\\sprites\\18_tuyet_sd.png.meta": {
+      "time": 1797472130071.6108
+    },
+    "3.Sprites\\Ply55\\sprites\\19_tuyet.png.meta": {
+      "time": 1797472130068.9026
+    },
+    "3.Sprites\\Ply55\\sprites\\19_tuyet_sd.png.meta": {
+      "time": 1797472130090.6765
+    },
+    "3.Sprites\\Ply55\\sprites\\20_tuyet.png.meta": {
+      "time": 1797472130108.881
+    },
+    "3.Sprites\\Ply55\\sprites\\20_tuyet_sd.png.meta": {
+      "time": 1797472130155.9453
+    },
+    "3.Sprites\\Ply55\\sprites\\25_tuyet.png.meta": {
+      "time": 1797472130158.9978
+    },
+    "3.Sprites\\Ply55\\sprites\\25_tuyet_sd.png.meta": {
+      "time": 1797472130178.0225
+    },
+    "3.Sprites\\Ply55\\sprites\\26_tuyet.png.meta": {
+      "time": 1797472130183.0688
+    },
+    "3.Sprites\\Ply55\\sprites\\26_tuyet_sd.png.meta": {
+      "time": 1797472130189.0754
+    },
+    "3.Sprites\\Ply55\\sprites\\84_sannha.png.meta": {
+      "time": 1797472130205.3772
+    },
+    "3.Sprites\\Ply55\\sprites\\base.png.meta": {
+      "time": 1797472130281.1724
+    },
+    "3.Sprites\\Ply55\\sprites\\bg_new.png.meta": {
+      "time": 1797472130224.472
+    },
+    "3.Sprites\\Ply55\\sprites\\tueyt_fx.png.meta": {
+      "time": 1797472130239.8618
+    },
+    "3.Sprites\\Ply55\\Level1988_Scale.json": {
+      "time": 1797472079296.8962,
+      "uuid": "b524a004-1b5c-4fbb-a1a7-ef3ae2ca17e0"
+    },
+    "3.Sprites\\Ply55\\sprites\\146_bacthang_sd.png": {
+      "time": 1791341528198.7205,
+      "uuid": "014b3ac5-90b0-4d2d-84b7-6414b644db58"
+    },
+    "3.Sprites\\Ply55\\sprites\\146_bacthang.png": {
+      "time": 1791341528197.7202,
+      "uuid": "1eb1f0a4-49ca-4b43-ab08-c00dad76b925"
+    },
+    "3.Sprites\\Ply55\\sprites\\147_caythong.png": {
+      "time": 1791341528199.7205,
+      "uuid": "a5ed1775-5dec-442f-801b-b311b3ce1118"
+    },
+    "3.Sprites\\Ply55\\sprites\\145_sannha.png": {
+      "time": 1791341528196.7197,
+      "uuid": "1d43149a-6fad-40ca-906d-f833dd2f8f0d"
+    },
+    "3.Sprites\\Ply55\\sprites\\147_caythong_sd.png": {
+      "time": 1791341528201.2256,
+      "uuid": "089b199b-2418-4f68-ac2d-441682d4de59"
+    },
+    "3.Sprites\\Ply55\\sprites\\148_traichau.png": {
+      "time": 1791341528202.2314,
+      "uuid": "759e52c4-6ae9-4370-bfa9-7af15c8e9432"
+    },
+    "3.Sprites\\Ply55\\sprites\\148_traichau_sd.png": {
+      "time": 1791341528202.2314,
+      "uuid": "5c3ed24e-9eb1-4839-9b14-43a5a17e9478"
+    },
+    "3.Sprites\\Ply55\\sprites\\150_no.png": {
+      "time": 1791341528205.2358,
+      "uuid": "65f2b83f-b16b-4556-aaf8-f300470f06e7"
+    },
+    "3.Sprites\\Ply55\\sprites\\149_den.png": {
+      "time": 1791341528203.2393,
+      "uuid": "47c9ba4b-5261-4579-b50c-e8f67e110cc5"
+    },
+    "3.Sprites\\Ply55\\sprites\\150_no_sd.png": {
+      "time": 1791341528205.2358,
+      "uuid": "9dea44b0-c0d9-4ac5-a968-5dd284d66ada"
+    },
+    "3.Sprites\\Ply55\\sprites\\151_hopqua_sd.png": {
+      "time": 1791341528206.2358,
+      "uuid": "e3ad1337-a58f-43c4-bd88-e682ec7e948b"
+    },
+    "3.Sprites\\Ply55\\sprites\\151_hopqua.png": {
+      "time": 1791341528206.2358,
+      "uuid": "75a5f520-780a-469a-81ef-81ae9257edf3"
+    },
+    "3.Sprites\\Ply55\\sprites\\152_hopqua.png": {
+      "time": 1791341528206.2358,
+      "uuid": "1a1f5f1b-614a-41fa-859b-6b6102ceb249"
+    },
+    "3.Sprites\\Ply55\\sprites\\152_hopqua_sd.png": {
+      "time": 1791341528207.2358,
+      "uuid": "f2a5b3f3-cb97-432f-9652-668630827fc0"
+    },
+    "3.Sprites\\Ply55\\sprites\\153_hopqua_sd.png": {
+      "time": 1791341528208.2358,
+      "uuid": "a023198f-b0cc-43bf-aca7-42780c50eec9"
+    },
+    "3.Sprites\\Ply55\\sprites\\153_hopqua.png": {
+      "time": 1791341528207.2358,
+      "uuid": "09e7badb-e7e0-49a6-b7ad-d643a513cd4b"
+    },
+    "3.Sprites\\Ply55\\sprites\\154_hopqua_sd.png": {
+      "time": 1791341528208.2358,
+      "uuid": "c60b0e78-48f7-4541-ac27-1e1305dd1db4"
+    },
+    "3.Sprites\\Ply55\\sprites\\154_hopqua.png": {
+      "time": 1791341528208.2358,
+      "uuid": "f4870796-86bc-423d-a19c-e44ca2ae4b9d"
+    },
+    "3.Sprites\\Ply55\\sprites\\155_hopqua.png": {
+      "time": 1791341528209.236,
+      "uuid": "799f4df7-d4bd-4e57-9b8b-825ecded19d5"
+    },
+    "3.Sprites\\Ply55\\sprites\\155_hopqua_sd.png": {
+      "time": 1791341528209.236,
+      "uuid": "fe0754eb-b9bd-4bd1-9a87-3f35a587d731"
+    },
+    "3.Sprites\\Ply55\\sprites\\156_ghe.png": {
+      "time": 1791341528210.2395,
+      "uuid": "f7a1e5db-4f6d-46d7-b36b-7569b7a02a48"
+    },
+    "3.Sprites\\Ply55\\sprites\\156_ghe_sd.png": {
+      "time": 1791341528248.5757,
+      "uuid": "6ebaf7dd-d4bb-4209-86cd-71a068407c9c"
+    },
+    "3.Sprites\\Ply55\\sprites\\156_hopqua_sd.png": {
+      "time": 1791341528249.5742,
+      "uuid": "8c575c94-4dc0-4616-82c9-dcdb8b1b3a93"
+    },
+    "3.Sprites\\Ply55\\sprites\\157_buicay.png": {
+      "time": 1791341528250.5735,
+      "uuid": "53d74e6b-d498-4062-a2ff-47d61b4454fc"
+    },
+    "3.Sprites\\Ply55\\sprites\\157_buicay_sd.png": {
+      "time": 1791341528250.5735,
+      "uuid": "398a4306-87ee-4232-9492-02ed82a83ca1"
+    },
+    "3.Sprites\\Ply55\\sprites\\157_ghe.png": {
+      "time": 1791341528251.5732,
+      "uuid": "0932bf17-cfb5-4566-900e-b987377d8795"
+    },
+    "3.Sprites\\Ply55\\sprites\\157_ghe_sd.png": {
+      "time": 1791341528252.078,
+      "uuid": "606a076f-0b9b-45a1-b7d9-64c5a9d1c534"
+    },
+    "3.Sprites\\Ply55\\sprites\\158_ban.png": {
+      "time": 1791341528252.078,
+      "uuid": "f19d280b-cfb9-4955-8fbf-eebd00d872c2"
+    },
+    "3.Sprites\\Ply55\\sprites\\156_hopqua.png": {
+      "time": 1791341528249.5742,
+      "uuid": "5e1481cf-021f-4018-937c-766ca98d6648"
+    },
+    "3.Sprites\\Ply55\\sprites\\158_ban_sd.png": {
+      "time": 1791341528253.0837,
+      "uuid": "f1eb10ea-df53-42fe-895b-33c003098d56"
+    },
+    "3.Sprites\\Ply55\\sprites\\159_khanban.png": {
+      "time": 1791341528253.0837,
+      "uuid": "853630c5-19e7-434a-83fe-0839464c8dec"
+    },
+    "3.Sprites\\Ply55\\sprites\\160_coc.png": {
+      "time": 1791341528254.0886,
+      "uuid": "224a9258-9ee3-406a-99e6-a6dac5f1e09a"
+    },
+    "3.Sprites\\Ply55\\sprites\\161_khay_sd.png": {
+      "time": 1791341528255.0889,
+      "uuid": "7ce0a605-3ffa-411a-85f1-9fe1e787d866"
+    },
+    "3.Sprites\\Ply55\\sprites\\161_khay.png": {
+      "time": 1791341528255.0889,
+      "uuid": "382ea1b4-c21f-4e66-88e6-478eee933121"
+    },
+    "3.Sprites\\Ply55\\sprites\\160_coc_sd.png": {
+      "time": 1791341528254.0886,
+      "uuid": "aea7ea8b-b707-45d6-bf83-be4e449484cf"
+    },
+    "3.Sprites\\Ply55\\sprites\\162_banh.png": {
+      "time": 1791341528256.089,
+      "uuid": "15758d1d-3b28-4db6-957a-ba6ac5e50b8f"
+    },
+    "3.Sprites\\Ply55\\sprites\\162_banh_sd.png": {
+      "time": 1791341528256.089,
+      "uuid": "e1692d4c-510e-4ec8-aed4-0946a7671f4a"
+    },
+    "3.Sprites\\Ply55\\sprites\\163_banh_sd.png": {
+      "time": 1791341528257.089,
+      "uuid": "81ceab36-c19d-4586-91d7-0b36baf3bf7e"
+    },
+    "3.Sprites\\Ply55\\sprites\\163_banh.png": {
+      "time": 1791341528257.089,
+      "uuid": "b512cadf-3c93-409a-9221-005526aaf5b2"
+    },
+    "3.Sprites\\Ply55\\sprites\\164_coc.png": {
+      "time": 1791341528257.089,
+      "uuid": "4ed72c74-ce67-4d2d-9af3-7f355ee76f00"
+    },
+    "3.Sprites\\Ply55\\sprites\\165_banh_sd.png": {
+      "time": 1791341528259.089,
+      "uuid": "fe23cb87-dafb-436a-bdcf-c0596af0567c"
+    },
+    "3.Sprites\\Ply55\\sprites\\165_banh.png": {
+      "time": 1791341528258.0889,
+      "uuid": "7dcdf9f7-f6bf-4904-9ed8-119c491e2459"
+    },
+    "3.Sprites\\Ply55\\sprites\\164_coc_sd.png": {
+      "time": 1791341528258.0889,
+      "uuid": "b8238640-9a8c-4e32-a597-1f21f858271c"
+    },
+    "3.Sprites\\Ply55\\sprites\\166_ghe.png": {
+      "time": 1791341528259.089,
+      "uuid": "fa8ec3cc-8c73-4126-9427-d54ffede01c9"
+    },
+    "3.Sprites\\Ply55\\sprites\\166_ghe_sd.png": {
+      "time": 1791341528259.089,
+      "uuid": "55c30e79-07ed-440d-9d6f-b12d1eb24942"
+    },
+    "3.Sprites\\Ply55\\sprites\\167_ghe.png": {
+      "time": 1791341528260.0889,
+      "uuid": "d9c3d43c-894e-481b-8ef0-d84b69e3fa7b"
+    },
+    "3.Sprites\\Ply55\\sprites\\167_ghe_sd.png": {
+      "time": 1791341528260.0889,
+      "uuid": "e05d43a8-b62c-43c7-84c6-2cb6d6138956"
+    },
+    "3.Sprites\\Ply55\\sprites\\168_buicay.png": {
+      "time": 1791341528260.0889,
+      "uuid": "ad02e4fc-219a-4692-b1cd-a729fcad5a0a"
+    },
+    "3.Sprites\\Ply55\\sprites\\168_buicay_sd.png": {
+      "time": 1791341528261.5925,
+      "uuid": "c0e2d223-8397-4861-a54f-657240f17f98"
+    },
+    "3.Sprites\\Ply55\\sprites\\169_buicay_sd.png": {
+      "time": 1791341528261.5925,
+      "uuid": "325b6bfe-940c-4aa9-8a2d-6365d84242a0"
+    },
+    "3.Sprites\\Ply55\\sprites\\169_buicay.png": {
+      "time": 1791341528261.5925,
+      "uuid": "6997f92b-b1e3-4679-83ed-edaf8ae1c24b"
+    },
+    "3.Sprites\\Ply55\\sprites\\170_daythang.png": {
+      "time": 1791341528263.6023,
+      "uuid": "4ef3b2ec-ddaa-4bd6-ac58-af19f16ba9a0"
+    },
+    "3.Sprites\\Ply55\\sprites\\171_tuyet.png": {
+      "time": 1791341528264.6035,
+      "uuid": "99511379-9020-4214-bd92-6f150c5d0e0b"
+    },
+    "3.Sprites\\Ply55\\sprites\\170_daythang_sd.png": {
+      "time": 1791341528264.6035,
+      "uuid": "12a42e74-8550-4923-be2e-194f51426c82"
+    },
+    "3.Sprites\\Ply55\\sprites\\171_tuyet_sd.png": {
+      "time": 1791341528265.604,
+      "uuid": "2992193a-9cc8-4ad6-8889-b37266202799"
+    },
+    "3.Sprites\\Ply55\\sprites\\18_tuyet.png": {
+      "time": 1791341528266.602,
+      "uuid": "f5369561-6601-4956-bab2-303a76ae3099"
+    },
+    "3.Sprites\\Ply55\\sprites\\19_tuyet.png": {
+      "time": 1791341528267.6028,
+      "uuid": "0867ab6b-57c5-42e7-af79-26d6b03711cf"
+    },
+    "3.Sprites\\Ply55\\sprites\\18_tuyet_sd.png": {
+      "time": 1791341528267.6028,
+      "uuid": "174ed352-096e-4333-bd74-e9275e3577cc"
+    },
+    "3.Sprites\\Ply55\\sprites\\19_tuyet_sd.png": {
+      "time": 1791341528268.6025,
+      "uuid": "0dabfd67-26d3-44e0-b675-a2dfedd68310"
+    },
+    "3.Sprites\\Ply55\\sprites\\20_tuyet.png": {
+      "time": 1791341528269.6023,
+      "uuid": "28808b17-be7b-4081-816e-0faf6e1a0a19"
+    },
+    "3.Sprites\\Ply55\\sprites\\20_tuyet_sd.png": {
+      "time": 1791341528270.6055,
+      "uuid": "4ef6fe5c-b661-491f-9f7c-c2d30f0d17fb"
+    },
+    "3.Sprites\\Ply55\\sprites\\25_tuyet.png": {
+      "time": 1791341528295.441,
+      "uuid": "a99abc83-ae84-4698-b863-885504c1992a"
+    },
+    "3.Sprites\\Ply55\\sprites\\25_tuyet_sd.png": {
+      "time": 1791341528296.4402,
+      "uuid": "cbce8bd5-bf94-4879-9616-abc3eb0a38d4"
+    },
+    "3.Sprites\\Ply55\\sprites\\26_tuyet.png": {
+      "time": 1791341528297.4402,
+      "uuid": "a95baf4a-4da2-40aa-8f44-99e57ce8227f"
+    },
+    "3.Sprites\\Ply55\\sprites\\26_tuyet_sd.png": {
+      "time": 1791341528298.4421,
+      "uuid": "610a9077-9c2c-4de9-835f-f6c2b714446f"
+    },
+    "3.Sprites\\Ply55\\sprites\\84_sannha.png": {
+      "time": 1791341528401.345,
+      "uuid": "87447df6-99f1-42d4-a95a-963556ef84dd"
+    },
+    "3.Sprites\\Ply55\\sprites\\bg_new.png": {
+      "time": 1791341528092.6028,
+      "uuid": "94de076a-b89d-45e1-9901-b4c62b0de5b9"
+    },
+    "3.Sprites\\Ply55\\sprites\\tueyt_fx.png": {
+      "time": 1793935365775.104,
+      "uuid": "7b970ea9-5076-4452-9b19-9d442e0db760"
+    },
+    "3.Sprites\\Ply55\\sprites\\base.png": {
+      "time": 1791341528091.598,
+      "uuid": "bd36fe40-b1b9-44b6-8d66-4b4a46161ff4"
     }
   },
   "missing": {}
