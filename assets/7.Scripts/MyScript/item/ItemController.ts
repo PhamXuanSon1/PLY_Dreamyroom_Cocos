@@ -651,7 +651,8 @@ export class ItemController extends Component implements IPointerHandler {
             if (seat && !seat.canPlace()) {
                 console.log('[ItemController] Phải đặt item khác trước!');
                 this.reportWrongDrop();
-                this.snapFailed();
+                // Bị chặn ngay TRÊN đích: nằm lại đó trông như đã ghép -> bay về lại chỗ cũ (slot)
+                this.snapFailed(true);
                 return;
             }
             this.switchTarget(this.swapWithSharedTarget ? this.swapHomeTargetInto(snapTarget) : snapTarget);
@@ -667,8 +668,12 @@ export class ItemController extends Component implements IPointerHandler {
         MistakeHintMode.active?.onItemReleased(this);
     }
 
-    /** Thả trượt: Bay về vị trí ban đầu (Holder / vị trí nhấc lên). Thả hụt không phát âm thanh. */
-    private snapFailed(): void {
+    /**
+     * Thả trượt: Bay về vị trí ban đầu (Holder / vị trí nhấc lên). Thả hụt không phát âm thanh.
+     * returnToSlot: item đang nằm Holder / vùng spawn thì bay về lại đúng chỗ của slot thay vì nằm lại chỗ thả
+     * (dùng khi SeatHandler chặn — chỗ thả là chính đích nên nằm lại trông như đã ghép).
+     */
+    private snapFailed(returnToSlot = false): void {
         // Thả hụt KHÔNG tốn lượt bóng — lần cầm sau vẫn xin lại bình thường
         this.usedDragShadow = false;
 
@@ -685,7 +690,18 @@ export class ItemController extends Component implements IPointerHandler {
         // Thả hụt -> ẩn bóng đi, chỉ hiện lại khi cầm item lên lần sau
         this.hideTargetShadow();
 
-        if (this.currentHolderSlot) {
+        if (this.currentHolderSlot && returnToSlot) {
+            // Bay về chỗ của slot (vẫn ở lớp kéo cho tới khi tới nơi -> không bị item khác che lúc bay),
+            // tới nơi mới trả về slot và nhấp nhô tiếp. Không killAll: giữ tween thu scale chạy song song.
+            const slot = this.currentHolderSlot;
+            const home = (slot.originPosition ?? slot.node).worldPosition.clone();
+            TweenUtil.moveTo(this.node, home, this.moveDuration, 'quadOut', () => {
+                if (this.isPlaced || this.dragging || this.currentHolderSlot !== slot) return;   // đã bị cầm lại giữa chừng
+                this.itemGraphic.restoreOriginalLayers();
+                slot.startBobbingAnimation();
+                ItemManager.instance?.showStuckHintAgain();
+            });
+        } else if (this.currentHolderSlot) {
             // Thả hụt: GIỮ NGUYÊN vị trí vừa thả, KHÔNG bay về lại Holder.
             // Không killAll nữa: để tween thu scale (stopDragAnimation) chạy hết cho mượt.
             // (Trước đây killAll giết luôn cả tween xoay lệch lẫn thu scale -> item kẹt ở scale kéo.)

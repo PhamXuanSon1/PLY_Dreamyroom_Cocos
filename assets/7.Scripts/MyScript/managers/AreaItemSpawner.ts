@@ -187,9 +187,7 @@ export class AreaItemSpawner extends Component {
         if (items.length === 0) { onDone?.(); return; }
 
         // điểm của các item đang lơ lửng từ trước (chưa ghép) để item mới tránh ra
-        const taken: Vec3[] = this.slots
-            .filter((s) => !s.isEmpty && s.itemInSlot?.isValid)
-            .map((s) => s.node.worldPosition.clone());
+        const taken: Vec3[] = this.getTakenAreaPoints();
 
         items.forEach((item, i) => {
             const pos = this.pickPoint(taken);
@@ -281,47 +279,68 @@ export class AreaItemSpawner extends Component {
 
     /** Spawn Area: mỗi item 1 HolderSlot, con của node vùng spawn (nằm trong Canvas UI để item vẽ được). */
     private createSlot(worldPos: Vec3): HolderSlot {
-        const parent = this.area?.node ?? this.node;
+        return this.createAreaSlot(this.area?.node ?? this.node, worldPos, this.bobbingDistance, this.bobbingDuration);
+    }
+
+    /**
+     * Tạo 1 HolderSlot động tại worldPos (con của `parent`) — dùng chung cho Spawn Area và hộp quà nhả hết
+     * item ra vùng (BoxController.spawnAllOnClick). Slot được ghi vào danh sách slot động nên KHÔNG bị tính là
+     * Holder cố định (getFreeHolder bỏ qua).
+     */
+    createAreaSlot(parent: Node, worldPos: Vec3, bobbingDistance: number, bobbingDuration: number): HolderSlot {
         const node = new Node('SpawnSlot');
         node.layer = parent.layer;
         node.setParent(parent);
         node.setWorldPosition(worldPos);
         const slot = node.addComponent(HolderSlot);
         slot.originPosition = node;
-        slot.bobbingDistance = this.bobbingDistance;
-        slot.bobbingDuration = this.bobbingDuration * randomRange(0.85, 1.15);
+        slot.bobbingDistance = bobbingDistance;
+        slot.bobbingDuration = bobbingDuration * randomRange(0.85, 1.15);
         slot.isEmpty = false;
         this.slots.push(slot);
         return slot;
     }
 
+    /** Vị trí các slot động đang có item chờ (để item mới tránh ra). */
+    getTakenAreaPoints(): Vec3[] {
+        return this.slots
+            .filter((s) => s.isValid && !s.isEmpty && s.itemInSlot?.isValid)
+            .map((s) => s.node.worldPosition.clone());
+    }
+
     // ======================================================== chọn điểm trong vùng
     /** Thử `candidates` điểm ngẫu nhiên, lấy điểm xa các điểm đã có nhất. */
     private pickPoint(taken: Vec3[]): Vec3 {
+        return AreaItemSpawner.pickPointIn(this.area, this.edgePadding, this.candidates, taken)
+            ?? (this.area?.node ?? this.node).worldPosition.clone();
+    }
+
+    /** Thử `candidates` điểm ngẫu nhiên trong collider, lấy điểm xa các điểm `taken` nhất. null = collider không hợp lệ. */
+    static pickPointIn(col: Collider2D | null, edgePadding: number, candidates: number, taken: Vec3[]): Vec3 | null {
         let best: Vec3 | null = null;
         let bestDist = -1;
-        for (let k = 0; k < this.candidates; k++) {
-            const p = this.randomPointInArea();
+        for (let k = 0; k < Math.max(1, candidates); k++) {
+            const p = AreaItemSpawner.randomPointIn(col, edgePadding);
             if (!p) continue;
             let d = Infinity;
             for (const t of taken) d = Math.min(d, Vec3.distance(p, t));
             if (d > bestDist) { bestDist = d; best = p; }
         }
-        return best ?? (this.area?.node ?? this.node).worldPosition.clone();
+        return best;
     }
 
-    private randomPointInArea(): Vec3 | null {
-        const col = this.area;
+    /** Điểm ngẫu nhiên (world) trong Box/Circle/Polygon Collider2D, thu vào `edgePadding` px (Box/Circle). */
+    static randomPointIn(col: Collider2D | null, edgePadding: number): Vec3 | null {
         if (!col) return null;
         const off = col.offset;
         const local = new Vec3();
 
         if (col instanceof BoxCollider2D) {
-            const hw = Math.max(0, col.size.width / 2 - this.edgePadding);
-            const hh = Math.max(0, col.size.height / 2 - this.edgePadding);
+            const hw = Math.max(0, col.size.width / 2 - edgePadding);
+            const hh = Math.max(0, col.size.height / 2 - edgePadding);
             local.set(off.x + randomRange(-hw, hw), off.y + randomRange(-hh, hh), 0);
         } else if (col instanceof CircleCollider2D) {
-            const r = Math.max(0, col.radius - this.edgePadding) * Math.sqrt(Math.random());
+            const r = Math.max(0, col.radius - edgePadding) * Math.sqrt(Math.random());
             const a = Math.random() * Math.PI * 2;
             local.set(off.x + r * Math.cos(a), off.y + r * Math.sin(a), 0);
         } else if (col instanceof PolygonCollider2D) {
