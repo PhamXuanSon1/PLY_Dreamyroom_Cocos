@@ -88,11 +88,28 @@ export class BaseRoom extends Component implements IPointerHandler, IPinchHandle
     private originalScaleInitialized = false;
     private interactionEnabled = false;
 
-    /** Khung kéo theo số (MapPhaseManager đặt theo từng lượt) — có thì dùng thay cho panLeft/Right/Up/Down. */
+    /**
+     * Khung kéo theo số (MapPhaseManager đặt theo từng lượt) — có thì dùng thay cho panLeft/Right/Up/Down.
+     * Lưu theo toạ độ LOCAL của node cha phòng (không phải world): xoay màn làm canvas dịch / scale thì
+     * khung vẫn đi theo phòng, không kẹp phòng về chỗ cũ.
+     */
     private panBounds: { minX: number; maxX: number; minY: number; maxY: number } | null = null;
 
-    /** Mốc (world) cho panLeft/Right/Up/Down. Chưa đặt thì lấy vị trí phòng lúc kẹp lần đầu. */
+    /** Mốc (local của node cha) cho panLeft/Right/Up/Down. Chưa đặt thì lấy vị trí phòng lúc kẹp lần đầu. */
     private panAnchor: Vec3 | null = null;
+
+    /** World -> local của node cha phòng (không có cha thì giữ nguyên). */
+    private toParentLocal(world: Readonly<Vec3>): Vec3 {
+        const out = new Vec3(world);
+        this.node.parent?.inverseTransformPoint(out, world);
+        return out;
+    }
+
+    /** Hệ số scale world của node cha (đổi khoảng px world -> local). */
+    private parentScale(): Vec2 {
+        const s = this.node.parent?.worldScale;
+        return new Vec2(Math.abs(s?.x || 1), Math.abs(s?.y || 1));
+    }
 
     private dragStartWorld = new Vec3();
     private roomStartPosition = new Vec3();
@@ -152,14 +169,16 @@ export class BaseRoom extends Component implements IPointerHandler, IPinchHandle
 
     /** Mốc cho panLeft/Right/Up/Down (thường là vị trí phòng sau intro). Bỏ khung setPanBounds nếu có. */
     setPanAnchor(pos: Readonly<Vec3>): void {
-        this.panAnchor = new Vec3(pos);
+        this.panAnchor = this.toParentLocal(pos);
         this.panBounds = null;
     }
 
     /** Cho kéo phòng trong khoảng center ± range (world). Thay cho panLeft/Right/Up/Down tới khi clearPanBounds(). */
     setPanBounds(center: Readonly<Vec3>, range: Readonly<Vec2>): void {
-        const rx = Math.abs(range.x), ry = Math.abs(range.y);
-        this.panBounds = { minX: center.x - rx, maxX: center.x + rx, minY: center.y - ry, maxY: center.y + ry };
+        const c = this.toParentLocal(center);
+        const ps = this.parentScale();
+        const rx = Math.abs(range.x) / ps.x, ry = Math.abs(range.y) / ps.y;
+        this.panBounds = { minX: c.x - rx, maxX: c.x + rx, minY: c.y - ry, maxY: c.y + ry };
     }
 
     clearPanBounds(): void {
@@ -247,18 +266,24 @@ export class BaseRoom extends Component implements IPointerHandler, IPinchHandle
     // ======================================================== clamp
     /** Unity: ClampPosition — kẹp trục X (panLeft/panRight), và trục Y (panUp/panDown) nếu bật enableVerticalPan. Đơn vị px world. */
     private clampPosition(position: Vec3): Vec3 {
+        // Kẹp trong hệ local của node cha (khung lưu ở hệ đó), rồi đổi lại world cho nơi gọi
+        const local = this.toParentLocal(position);
         const b = this.panBounds;
         if (b) {
-            position.x = math.clamp(position.x, b.minX, b.maxX);
-            if (this.enableVerticalPan) position.y = math.clamp(position.y, b.minY, b.maxY);
-            return position;
+            local.x = math.clamp(local.x, b.minX, b.maxX);
+            if (this.enableVerticalPan) local.y = math.clamp(local.y, b.minY, b.maxY);
+        } else {
+            if (!this.panAnchor) this.panAnchor = this.node.position.clone();
+            const a = this.panAnchor;
+            const ps = this.parentScale();
+            local.x = math.clamp(local.x, a.x - Math.abs(this.panLeft) / ps.x, a.x + Math.abs(this.panRight) / ps.x);
+            if (this.enableVerticalPan) {
+                local.y = math.clamp(local.y, a.y - Math.abs(this.panDown) / ps.y, a.y + Math.abs(this.panUp) / ps.y);
+            }
         }
-        if (!this.panAnchor) this.panAnchor = this.node.worldPosition.clone();
-        const a = this.panAnchor;
-        position.x = math.clamp(position.x, a.x - Math.abs(this.panLeft), a.x + Math.abs(this.panRight));
-        if (this.enableVerticalPan) {
-            position.y = math.clamp(position.y, a.y - Math.abs(this.panDown), a.y + Math.abs(this.panUp));
-        }
+        const parent = this.node.parent;
+        if (parent) Vec3.transformMat4(position, local, parent.worldMatrix);
+        else position.set(local);
         return position;
     }
 }

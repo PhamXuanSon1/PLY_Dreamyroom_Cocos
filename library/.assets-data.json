@@ -1312,6 +1312,7 @@
         "545bdd38-875f-416b-abc9-b06befd3fa89",
         "6f1908e9-a325-464e-9298-8eb053700de3",
         "2806f393-6824-43fa-90a8-04490eca4ae5",
+        "89adc9a2-14fc-434a-8ef4-cd7ddd32f230",
         "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
         "ffc0c2df-0287-40ef-8beb-7f4381ae1550",
         "d558005a-8f0f-441f-95a3-dfdeb2a6e567",
@@ -1327,6 +1328,7 @@
         "b268b080-2426-4a8b-9762-5002fd69e858",
         "e37f36fd-c4ca-48c0-9c4e-e6ea23836cdf",
         "1cde5b79-aa84-4c0e-bea7-573d1201407d",
+        "5d327fdb-bbef-46f5-a9a5-4d0a0bbb2d27",
         "17a738fe-8388-410c-be30-44ff21f69b67",
         "f639f692-0a25-4a1a-8020-59856aaff465",
         "f0198f78-4f09-4308-bbae-851c9369a489",
@@ -124833,6 +124835,48 @@
         "5fbbb950-8911-4e9c-a3ae-0ecbfcc1b229@6c48a"
       ]
     },
+    "versionCode": 1
+  },
+  "b038e38b-b946-4f8b-84d1-895248d6b67c": {
+    "url": "db://assets/7.Scripts/MyScript/core/ImageHitTest.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "32804842-066e-465f-bc4c-9d67bddc4958": {
+    "url": "db://assets/7.Scripts/Intro",
+    "value": {},
+    "versionCode": 1
+  },
+  "5d327fdb-bbef-46f5-a9a5-4d0a0bbb2d27": {
+    "url": "db://assets/7.Scripts/Intro/IntroLogo.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c0070eb0-018f-4d7c-8f38-496f420aee4f": {
+    "url": "db://assets/LogoLightSweeper",
+    "value": {},
+    "versionCode": 1
+  },
+  "47e7b2a8-2125-4744-aef6-e7353d1fb27a": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "0ec8563c-6a29-491c-b242-63ba962d0635": {
+    "url": "db://assets/resources/LogoLightSweeper",
+    "value": {},
+    "versionCode": 1
+  },
+  "8e169109-7180-4b03-8169-059e625941c5": {
+    "url": "db://assets/resources/LogoLightSweeper/LogoLightSweeper.effect",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "89adc9a2-14fc-434a-8ef4-cd7ddd32f230": {
+    "url": "db://assets/LogoLightSweeper/LogoLightSweeper.ts",
+    "value": {},
     "versionCode": 1
   }
 }

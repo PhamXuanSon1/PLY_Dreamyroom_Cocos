@@ -460,7 +460,7 @@ export class BoxController extends Component implements IPointerHandler {
         // Unity: DOJump(holder.position, 1.5f, 1, 1f).SetEase(Ease.OutBack)
         TweenUtil.jumpTo(
             currentItem,
-            holderSlot.node.worldPosition,
+            holderSlot.node,   // node (không phải toạ độ): xoay màn giữa lúc bay thì vẫn đáp đúng slot
             this.jumpHeight,
             this.jumpCount,
             this.jumpDuration,

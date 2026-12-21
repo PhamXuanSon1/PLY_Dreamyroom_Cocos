@@ -308,6 +308,31 @@ export class AreaItemSpawner extends Component {
             .map((s) => s.node.worldPosition.clone());
     }
 
+    /** Slot động của vùng spawn -> collider của vùng (node cha của slot). Holder cố định / ô khay -> null. */
+    areaColliderOf(slot: HolderSlot | null): Collider2D | null {
+        if (!slot || !this.slots.includes(slot)) return null;
+        return slot.node.parent?.getComponent(Collider2D) ?? null;
+    }
+
+    /** Điểm world có nằm trong hình Box / Circle / Polygon Collider2D không (theo hình thật, xét cả xoay / scale node). */
+    static containsPoint(col: Collider2D | null, worldPos: Vec3): boolean {
+        if (!col || !col.node?.isValid) return false;
+        const local = new Vec3();
+        col.node.inverseTransformPoint(local, worldPos);
+        const x = local.x - col.offset.x;
+        const y = local.y - col.offset.y;
+        if (col instanceof BoxCollider2D) {
+            return Math.abs(x) <= col.size.width / 2 && Math.abs(y) <= col.size.height / 2;
+        }
+        if (col instanceof CircleCollider2D) {
+            return x * x + y * y <= col.radius * col.radius;
+        }
+        if (col instanceof PolygonCollider2D) {
+            return col.points.length >= 3 && Intersection2D.pointInPolygon(new Vec2(x, y), col.points as Vec2[]);
+        }
+        return false;
+    }
+
     // ======================================================== chọn điểm trong vùng
     /** Thử `candidates` điểm ngẫu nhiên, lấy điểm xa các điểm đã có nhất. */
     private pickPoint(taken: Vec3[]): Vec3 {

@@ -103,7 +103,8 @@ export class BaseRoomManager extends Component {
             onComplete?.();
         };
         TweenUtil.scaleTo(roomNode, view.scale, duration, easing, done);
-        if (view.pos) TweenUtil.moveTo(roomNode, view.pos, duration, easing, done);
+        // Local (không phải world): xoay màn giữa lúc phòng đang bay thì vẫn tới đúng khung
+        if (view.pos) TweenUtil.moveToLocal(roomNode, view.pos, duration, easing, done);
     }
 
     /** Phòng đã tới khung `view`: chốt scale làm mốc zoom + đặt khung kéo (nếu có). */
@@ -153,7 +154,7 @@ export class BaseRoomManager extends Component {
         }
 
         TweenUtil.scaleTo(this.baseRoom, view.scale, this.introDuration, 'linear');
-        if (view.pos) TweenUtil.moveTo(this.baseRoom, view.pos, this.introDuration, 'linear', finish);
+        if (view.pos) TweenUtil.moveToLocal(this.baseRoom, view.pos, this.introDuration, 'linear', finish);
         else this.scheduleOnce(finish, this.introDuration);
     }
 }

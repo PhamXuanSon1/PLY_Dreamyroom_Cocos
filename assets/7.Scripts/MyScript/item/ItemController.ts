@@ -25,6 +25,7 @@ import { FollowNode } from '../pipeline/FollowNode';
 import { ItemTray } from '../managers/ItemTray';
 import { AreaItemSpawner } from '../managers/AreaItemSpawner';
 import { MistakeHintMode } from '../managers/MistakeHintMode';
+import { ImageHitTest, ItemHitMode } from '../core/ImageHitTest';
 
 const { ccclass, property } = _decorator;
 
@@ -397,15 +398,37 @@ export class ItemController extends Component implements IPointerHandler {
     }
 
     /** Đồng bộ collider để Item luôn dùng Collider 2D (Box/Polygon/Circle) cho thao tác kéo-thả. */
+    /** Collider của item chỉ dùng ở itemHitMode = Collider (thêm BoxCollider2D lúc cần, xem hitTest). */
     private setupCollider(): void {
-        this.itemCollider = this.getComponent(Collider2D) ?? this.addComponent(BoxCollider2D);
+        this.itemCollider = this.getComponent(Collider2D);
     }
 
     // ======================================================== Input & HitTest
     hitTest(worldPos: Vec3): boolean {
         if (UIManager.instance?.isGameEnded) return false;
         if (this.isPlaced || this.moving || !this.node.activeInHierarchy) return false;
-        return DreamyInputManager.hitTestCollider(this.node, worldPos);
+
+        const im = ItemManager.instance;
+        const mode = im?.itemHitMode ?? ItemHitMode.Pixel;
+        if (mode === ItemHitMode.Collider) {
+            if (!this.itemCollider) this.itemCollider = this.addComponent(BoxCollider2D);
+            return DreamyInputManager.hitTestCollider(this.node, worldPos);
+        }
+        if (!DreamyInputManager.isNodeInteractable(this.node)) return false;
+
+        // Nằm trong khay (ItemTray): bấm chỗ nào trong ô cũng cầm được (như collider phủ ô trước đây)
+        const slot = this.currentHolderSlot;
+        const tray = ItemTray.instance;
+        if (slot && tray && slot.node.isChildOf(tray.node)) {
+            const slotUT = slot.getComponent(UITransform);
+            if (slotUT) return slotUT.getBoundingBoxToWorld().contains(new Vec2(worldPos.x, worldPos.y));
+        }
+
+        // Không có ảnh để bắt chạm -> lùi về collider (nếu item có)
+        if (!ImageHitTest.hasImage(this.node)) return DreamyInputManager.hitTestCollider(this.node, worldPos);
+
+        return ImageHitTest.hit(this.node, worldPos, mode === ItemHitMode.Pixel,
+            im?.itemHitAlphaThreshold ?? 10, im?.itemHitPadding ?? 0);
     }
 
     /** Bắt đầu nhấc item lên (Pick) */
@@ -689,6 +712,13 @@ export class ItemController extends Component implements IPointerHandler {
 
         // Thả hụt -> ẩn bóng đi, chỉ hiện lại khi cầm item lên lần sau
         this.hideTargetShadow();
+
+        // Item của vùng spawn (slot động) thả hụt RA NGOÀI vùng -> bay về chỗ cũ, không nằm lại ngoài phòng
+        // (màn ngang có khoảng trống lớn hai bên phòng). Thả hụt trong vùng vẫn nằm lại chỗ thả như cũ.
+        if (!returnToSlot && this.currentHolderSlot) {
+            const area = AreaItemSpawner.instance?.areaColliderOf(this.currentHolderSlot) ?? null;
+            if (area && !AreaItemSpawner.containsPoint(area, this.node.worldPosition)) returnToSlot = true;
+        }
 
         if (this.currentHolderSlot && returnToSlot) {
             // Bay về chỗ của slot (vẫn ở lớp kéo cho tới khi tới nơi -> không bị item khác che lúc bay),

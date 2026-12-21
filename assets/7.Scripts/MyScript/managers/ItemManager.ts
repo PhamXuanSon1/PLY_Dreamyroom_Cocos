@@ -22,7 +22,7 @@
  *     SetTarget(handHint) + DOKill()).
  */
 
-import { _decorator, Component, Node, Color, Vec3, Tween } from 'cc';
+import { _decorator, Component, Enum, Node, Color, Vec3, Tween } from 'cc';
 import { ItemController } from '../item/ItemController';
 import { ItemGraphic } from '../item/ItemGraphic';
 import { ItemMovement } from '../item/ItemMovement';
@@ -33,6 +33,7 @@ import { UIManager } from './UIManager';
 import { BoxManager } from './BoxManager';
 import { BoxController } from '../box/BoxController';
 import { MistakeHintMode } from './MistakeHintMode';
+import { ItemHitMode } from '../core/ImageHitTest';
 
 const { ccclass, property } = _decorator;
 
@@ -91,6 +92,26 @@ export class ItemManager extends Component {
 
     @property({ tooltip: 'Ngón tay phải di chuyển quá N px (toạ độ UI) mới tính là KÉO. Dưới ngưỡng rồi nhả = CLICK: item không bị nhấc / đổi layer / xoay.', min: 0 })
     dragStartThreshold = 10;
+
+    // ---------------- Item Hit (bấm vào item) ----------------
+    @property({
+        type: Enum(ItemHitMode),
+        tooltip: 'Cách bấm trúng item. Pixel: bấm vào phần ảnh có màu (chỗ trong suốt xuyên xuống item bên dưới). '
+            + 'Image Rect: khung chữ nhật của ảnh. Collider: khung Collider2D như cũ.',
+    })
+    itemHitMode: ItemHitMode = ItemHitMode.Pixel;
+
+    @property({
+        tooltip: 'Pixel: alpha (0-255) lớn hơn ngưỡng này mới tính là bấm trúng.', range: [0, 254, 1], slide: true,
+        visible(this: ItemManager) { return this.itemHitMode === ItemHitMode.Pixel; },
+    })
+    itemHitAlphaThreshold = 10;
+
+    @property({
+        tooltip: 'Nới vùng bấm ra quanh viền ảnh N px (dễ bấm món nhỏ / mảnh trên điện thoại). 0 = đúng viền.', min: 0,
+        visible(this: ItemManager) { return this.itemHitMode !== ItemHitMode.Collider; },
+    })
+    itemHitPadding = 12;
 
     @property({ tooltip: 'Bắt đầu kéo: tâm item trượt (lerp) từ chỗ đang cầm về đúng vị trí ngón tay trong N giây. 0 = nhảy tâm về ngón tay ngay.', min: 0 })
     dragCenterDuration = 0.2;

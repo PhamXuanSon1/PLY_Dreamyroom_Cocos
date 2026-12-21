@@ -48,13 +48,40 @@ export class TweenUtil {
     }
 
     /**
+     * Như moveTo nhưng đích tính theo hệ LOCAL của node cha (đổi world -> local một lần lúc bắt đầu) rồi
+     * tween `position`. Xoay màn / canvas dịch giữa chừng thì node vẫn tới đúng chỗ so với cha của nó
+     * (moveTo tween worldPosition cố định -> lệch nếu cha bị dịch trong lúc tween).
+     */
+    static moveToLocal(node: Node, worldPos: Vec3, duration: number,
+                       easing: string = 'quadOut', onComplete?: () => void): void {
+        const local = worldPos.clone();
+        node.parent?.inverseTransformPoint(local, worldPos);
+        TweenUtil.mark(node);
+        tween(node)
+            .to(duration, { position: local }, { easing: easing as never })
+            .call(() => { TweenUtil.unmark(node); onComplete?.(); })
+            .start();
+    }
+
+    /**
      * Thay DOJump(pos, power, numJumps, duration).
      * Cocos không có sẵn nên tự dựng: X/Y nội suy tuyến tính, cộng thêm parabol theo Y.
      */
-    static jumpTo(node: Node, worldPos: Vec3, height: number, jumps: number,
+    static jumpTo(node: Node, target: Vec3 | Node, height: number, jumps: number,
                   duration: number, easing: string = 'backOut', onComplete?: () => void): void {
-        const from = node.worldPosition.clone();
-        const to = worldPos.clone();
+        // Đích là NODE: bám theo vị trí hiện tại của node đó mỗi frame, điểm xuất phát cũng neo theo hệ của nó
+        // -> xoay màn / canvas dịch giữa lúc bay thì cả quỹ đạo dịch theo, item vẫn đáp đúng (vd slot vùng spawn).
+        const targetNode = target instanceof Node ? target : null;
+        const startWorld = node.worldPosition.clone();
+        const fromInTarget = new Vec3();
+        if (targetNode) targetNode.inverseTransformPoint(fromInTarget, startWorld);
+        const from = startWorld.clone();
+        const to = targetNode ? targetNode.worldPosition.clone() : (target as Vec3).clone();
+        const refresh = (): void => {
+            if (!targetNode || !targetNode.isValid) return;
+            to.set(targetNode.worldPosition);
+            Vec3.transformMat4(from, fromInTarget, targetNode.worldMatrix);
+        };
         const state = { t: 0 };
 
         TweenUtil.mark(node);
@@ -63,6 +90,7 @@ export class TweenUtil {
                 easing: easing as never,
                 onUpdate: () => {
                     if (!node.isValid) return;
+                    refresh();
                     const t = state.t;
                     const x = from.x + (to.x - from.x) * t;
                     const y = from.y + (to.y - from.y) * t;
@@ -76,6 +104,7 @@ export class TweenUtil {
             })
             .call(() => {
                 TweenUtil.unmark(node);
+                refresh();
                 if (node.isValid) node.setWorldPosition(to);
                 onComplete?.();
             })

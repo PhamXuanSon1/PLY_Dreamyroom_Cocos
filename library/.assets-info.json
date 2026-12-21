@@ -110,11 +110,11 @@
       "uuid": "591229da-5767-4c7b-b70a-2e87becdc6bc"
     },
     "7.Scripts\\MyScript\\box": {
-      "time": 1797841744844.2825,
+      "time": 1797846458614.0012,
       "uuid": "fca59126-8703-4d6d-a4fc-0b49463ffdf6"
     },
     "7.Scripts\\MyScript\\core": {
-      "time": 1796272462522.972,
+      "time": 1797846571388.3877,
       "uuid": "e924d60d-ed6c-42e1-888e-d7fd3fbf4fbf"
     },
     "7.Scripts\\MyScript\\effects": {
@@ -122,11 +122,11 @@
       "uuid": "59acbb9a-95c1-4780-9edc-f7a5cce7a121"
     },
     "7.Scripts\\MyScript\\item": {
-      "time": 1796956340599.4167,
+      "time": 1797845465277.3955,
       "uuid": "bfadb7c9-2f8a-4ecc-830b-35afa8393bc8"
     },
     "7.Scripts\\MyScript\\managers": {
-      "time": 1797841648751.9292,
+      "time": 1797845457440.6191,
       "uuid": "fa5ca025-9285-44c1-84f0-88241c087ac6"
     },
     "7.Scripts\\MyScript\\pipeline": {
@@ -322,7 +322,7 @@
       "uuid": "a67b6921-a62c-42ff-972e-fbff2f501453"
     },
     "7.Scripts\\MyScript\\box\\BoxController.ts": {
-      "time": 1797843079009.138,
+      "time": 1797846458211.16,
       "uuid": "7ced8a7d-fd09-44e8-b1af-b41522ee13b2"
     },
     "7.Scripts\\MyScript\\box\\BoxGraphic.ts": {
@@ -338,7 +338,7 @@
       "uuid": "e19a4663-17b2-408c-8776-5decc5ce0ada"
     },
     "7.Scripts\\MyScript\\core\\TweenUtil.ts": {
-      "time": 1787298857005.6384,
+      "time": 1797846571358.659,
       "uuid": "8ba73e11-7d12-47a7-b3bb-9d9117358e1a"
     },
     "7.Scripts\\MyScript\\effects\\BlinkEffect.ts": {
@@ -346,7 +346,7 @@
       "uuid": "9dd37341-4308-4704-88cb-e8bc39a3cbfb"
     },
     "7.Scripts\\MyScript\\item\\ItemController.ts": {
-      "time": 1797843468997.428,
+      "time": 1797845465241.6877,
       "uuid": "ffc0c2df-0287-40ef-8beb-7f4381ae1550"
     },
     "7.Scripts\\MyScript\\item\\ItemGraphic.ts": {
@@ -362,7 +362,7 @@
       "uuid": "d19dc367-6f7d-42be-b55b-721063ea1aef"
     },
     "7.Scripts\\MyScript\\managers\\BaseRoomManager.ts": {
-      "time": 1797475145334.1575,
+      "time": 1797846571543.4849,
       "uuid": "d9861e9b-d60a-4605-8e0f-c42436b51e4c"
     },
     "7.Scripts\\MyScript\\managers\\BoxManager.ts": {
@@ -370,7 +370,7 @@
       "uuid": "a6ea4dda-3a5c-40cf-a6c5-7e2bba4057f1"
     },
     "7.Scripts\\MyScript\\managers\\ItemManager.ts": {
-      "time": 1797474939803.4878,
+      "time": 1797843825831.2878,
       "uuid": "7443b598-ce0a-4555-8222-8eb8d76d1a1c"
     },
     "7.Scripts\\MyScript\\managers\\ItemTray.ts": {
@@ -462,7 +462,7 @@
       "uuid": "2806f393-6824-43fa-90a8-04490eca4ae5"
     },
     "7.Scripts\\MyScript\\utils\\BaseRoom.ts": {
-      "time": 1794993593268.763,
+      "time": 1797846561857.2822,
       "uuid": "74320d90-14e8-4824-bbef-19d9fc3367d1"
     },
     "7.Scripts\\MyScript\\utils\\ChangeLight.ts": {
@@ -884,7 +884,7 @@
       "uuid": "af8a22d7-c3ba-450f-a0e3-fa6e50ffd89d"
     },
     "7.Scripts": {
-      "time": 1794977999593.928,
+      "time": 1797844297455.4788,
       "uuid": "45b30301-342b-44bf-87d3-0965d3e28fda"
     },
     "8.Assets": {
@@ -1144,7 +1144,7 @@
       "uuid": "c6a61899-b2f1-4055-953b-fd22da9f8337"
     },
     "6.Scenes\\PlayScene.scene": {
-      "time": 1797843219745.891,
+      "time": 1797848096694.9216,
       "uuid": "37150f18-4c52-4f26-bdc5-00b4308270f1"
     },
     "8.Assets\\127. Spooky Pizza": {
@@ -2101,7 +2101,7 @@
       "time": 1793757432378.5994
     },
     "7.Scripts\\MyScript\\managers\\AreaItemSpawner.ts": {
-      "time": 1797841648724.4006,
+      "time": 1797845457371.6885,
       "uuid": "055ecbd8-c918-44b7-9e9c-c26ba2bf2701"
     },
     "8.Models\\Shaders\\SnowScroll.effect.meta": {
@@ -3377,6 +3377,62 @@
     "3.Sprites\\Ply61\\sprites\\Tu_sach.png": {
       "time": 1788754615027.725,
       "uuid": "5fbbb950-8911-4e9c-a3ae-0ecbfcc1b229"
+    },
+    "7.Scripts\\MyScript\\core\\ImageHitTest.ts.meta": {
+      "time": 1797843850225.539
+    },
+    "7.Scripts\\MyScript\\core\\ImageHitTest.ts": {
+      "time": 1797844697599.8179,
+      "uuid": "b038e38b-b946-4f8b-84d1-895248d6b67c"
+    },
+    "7.Scripts\\Intro": {
+      "time": 1797844297471.597,
+      "uuid": "32804842-066e-465f-bc4c-9d67bddc4958"
+    },
+    "7.Scripts\\Intro\\IntroLogo.ts": {
+      "time": 1797846216753.3428,
+      "uuid": "5d327fdb-bbef-46f5-a9a5-4d0a0bbb2d27"
+    },
+    "7.Scripts\\Intro.meta": {
+      "time": 1797844297456.4792
+    },
+    "7.Scripts\\Intro\\IntroLogo.ts.meta": {
+      "time": 1797844297471.597
+    },
+    "LogoLightSweeper": {
+      "time": 1797845995939.8103,
+      "uuid": "c0070eb0-018f-4d7c-8f38-496f420aee4f"
+    },
+    "resources": {
+      "time": 1797845995948.1187,
+      "uuid": "47e7b2a8-2125-4744-aef6-e7353d1fb27a"
+    },
+    "resources\\LogoLightSweeper": {
+      "time": 1797845995949.1238,
+      "uuid": "0ec8563c-6a29-491c-b242-63ba962d0635"
+    },
+    "resources\\LogoLightSweeper\\LogoLightSweeper.effect": {
+      "time": 1797845995949.1238,
+      "uuid": "8e169109-7180-4b03-8169-059e625941c5"
+    },
+    "LogoLightSweeper\\LogoLightSweeper.ts": {
+      "time": 1797846287453.4026,
+      "uuid": "89adc9a2-14fc-434a-8ef4-cd7ddd32f230"
+    },
+    "LogoLightSweeper.meta": {
+      "time": 1797845995938.802
+    },
+    "resources.meta": {
+      "time": 1797845995946.954
+    },
+    "resources\\LogoLightSweeper.meta": {
+      "time": 1797845995948.1187
+    },
+    "resources\\LogoLightSweeper\\LogoLightSweeper.effect.meta": {
+      "time": 1797845995951.1897
+    },
+    "LogoLightSweeper\\LogoLightSweeper.ts.meta": {
+      "time": 1797845995940.8154
     }
   },
   "missing": {}
