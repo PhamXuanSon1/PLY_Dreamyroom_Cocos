@@ -1,0 +1,3467 @@
+{
+  "meta": { "K": 100, "scene": "Level1278", "exportRoot": "Scale", "distancesInPx": true, "onlyNodeLinks": true, "zeroZ": true, "exportInactive": true, "ignoreInactiveInConflicts": true, "exportedAt": "2026-12-21T17:20:32" },
+  "assetMap": {
+    "9e76d674fdd66964e8158a47d75807e9": "sprites/tuyet",
+    "ab9d51c3d84948c41bd8988e877bd789": "sprites/cay_thong",
+    "f6b28b38f5dd05c4f802e2da1678d1e5": "sprites/cay_thong_3",
+    "aa5b57516405b0f4cad96fea555096c8": "sprites/cay_thong_2",
+    "0ae2f8a51f81f6d4694ac78eecf6ec9f": "sprites/san",
+    "5bbe72deb22e5054c83d04fb97e6a7cd": "sprites/tuong",
+    "01530e08928ef4349a2e3f33e67c6e26": "sprites/nui_tuyet",
+    "fe1a0977455bdc947bd84f284db1950e": "sprites/00_BG",
+    "83acccc9164930948aae65603ff24b23": "sprites/vai",
+    "04ff84a5a6204734b8e794c703f49a8f": "sprites/van",
+    "4a4121c93bf824d4bb4be0043b217939": "sprites/dong_ho",
+    "c43bb0c09712cb044a01143527672e34": "sprites/lan_can_kinh_tang_2",
+    "79137c86bbbf4354eac0178561a302b6": "sprites/tham_long",
+    "77c871e351af52b418b4bd86e8419d50": "sprites/giuong",
+    "2987c8ca15b8459498557e15834427b4": "sprites/nem",
+    "047668b877ca5c245b8b1424228c3fe5": "sprites/goi_1",
+    "996162176dc7d5f40b941c5b5d072670": "sprites/goi_2",
+    "bf6cce672cb78e64b817461b1081bb3a": "sprites/chan",
+    "1743fda90dc0f4942866b4fe4765a981": "sprites/ke_tu_nho",
+    "e17447d3bb860d544b69541ce3d38b8e": "sprites/binh_hoa_tim",
+    "1391d8759c4250a4ab5a9db604686b39": "sprites/tranh",
+    "310ddeebec8d96d40ba7752064d7977d": "sprites/ocua",
+    "56e4140940fcd83498a4a3efdaf34c68": "sprites/cua_so_lon",
+    "da77ff0ae4a24fb409bc3de72e464f31": "sprites/chau_cay_xanh",
+    "27c4ee513463cfd4bb7f7960a5fa2638": "sprites/sach",
+    "5e8a339f8fac2c442983ef6e56c04049": "sprites/rem_2",
+    "e45ac90ee0c4c5d44941148787a7cf1d": "sprites/thanh_cua_so",
+    "33a3c962660c5a54a92f3c6438655c45": "sprites/den",
+    "f484a959282b28249bad60afc6b36811": "sprites/ghe_gác_chan",
+    "768bdde26f11b614cb06f87ad9db4d88": "sprites/ca_canh",
+    "16634e41d74eed349b191e0621fcd37a": "sprites/ghe",
+    "a9f9d33efba063642a0b608cf7ff268e": "sprites/chong_sach_2",
+    "868b3a713fd88cc4f96b01808eac148b": "sprites/sach_tren_ban_hoc",
+    "52e41f1825b353244b8a68a4df195814": "sprites/kinh_tren_sach",
+    "bf7f3b1b34f586d4c976a09c5ddea96b": "sprites/ghe_ke_chau_hpoa",
+    "7e50b46d101488e46bcc4a19ddf0763d": "sprites/chau_hoa",
+    "391cc2814be1e5040862a3cbac23464f": "sprites/kinh_1",
+    "2b7ba5f29829fb94cb369a2dadfa8ae3": "sprites/mai_nha",
+    "4cbee942a27294f44b0045490fb9394b": "sprites/tu_ngan",
+    "e71a7def7fcecef4295a60ef81ec75ea": "sprites/tu_ngan_shadow",
+    "9913577a0d566ab4eb1c1e064d240b33": "sprites/khung_cua_so_nho",
+    "d9b46c527a39b6d4abb3ee389c8d7c7a": "sprites/canh_cua_so",
+    "aa63119e7846af44ba0049f480d58977": "sprites/rem",
+    "3c13f9097a704db4080ac4420de74b0f": "sprites/rem_tren",
+    "1e4332c0e2779964995351770341f580": "sprites/ban_rua_chen",
+    "a01da9b34aa74174e911c5a0048274c4": "sprites/ban_rua_chen_in",
+    "40c1c178b8948b745bd322b7782e4acc": "sprites/ban_rua_chen_cut",
+    "1cf7f78b87fff474a9005f8b628a5bd0": "sprites/ban_rua_chen_shadow",
+    "d92ffe6b2f9f7294eaa0199d2614abba": "sprites/canh_cua__mo_1",
+    "987cdb2c81ef7d44384e797599f1e789": "sprites/canh_cua__mo_2",
+    "d700bc837878d02478bf040c6fbce8cc": "sprites/canh_cua__1",
+    "ba69109cab4529b43b45313aa7ae4ee9": "sprites/canh_cua__2",
+    "f47fbc360f9666a49a048c7c9b1aa0f4": "sprites/noi_nuoc",
+    "821cd3e401227914abd57feabe7cc28e": "sprites/noi_nuoc_shadow",
+    "7aefdd7b49dce494799276ff356180b4": "sprites/to",
+    "7f64ac8436ee4ce4eab88dea0ad719f1": "sprites/to_shadow",
+    "b32b3190e5ad6e344b3518a8273753d9": "sprites/bat",
+    "3f313a261ae730c4ab50642b833b433e": "sprites/bat_shadow",
+    "b7d0335659aba5f42a594bc0864a19ad": "sprites/nuoc_rua_tay",
+    "e371182e2a19a5043ad469134efcdab2": "sprites/nuoc_rua_tay_shadow",
+    "8d517507950d34841b0a08cf7a32a5ef": "sprites/voi_rua_tay",
+    "e9b3e98a37dae8946ab5497aef7ba209": "sprites/voi_rua_tay_shadow",
+    "450a41d90a9a5bb4cbc392f3b28dca55": "sprites/ghe_1",
+    "9f3f6936665698e459ec5491ac2b1142": "sprites/ghe_1_shadow",
+    "ec222a65cd884d24185664b08e4ea5b4": "sprites/ban_an",
+    "b67c08d97b077e648a29e06c69f5af7e": "sprites/ban_an_shadow",
+    "0b1a7c2bf81b3e341aa083c98a246757": "sprites/banh_mi",
+    "9280a1576a6338543a4083cb2ff5bde3": "sprites/banh_mi_shadow",
+    "feca40a16aa1939458977890e9d19d44": "sprites/banh_tao",
+    "2e0f0afb61a93444cb80b5dd4784a523": "sprites/banh_tao_shadow",
+    "6404ab2555770bc4582d0e30768540f1": "sprites/cafe_2",
+    "eb3552623b1c1ac41babf62d2ff9141f": "sprites/cafe_2_shadow",
+    "04c508351fa070347a8f31ae5cf86efa": "sprites/banh_dau",
+    "010030ae39b28c741adf557e26c244be": "sprites/banh_dau_shadow",
+    "3a7a35d732b05b74698e89a7365bcc81": "sprites/cafe_1",
+    "050166df878371f448a1d7d98b131b83": "sprites/cafe_1_shadow",
+    "20736acbe929a0440bd7aba33016eb25": "sprites/lot_noi",
+    "4bd4a82be231aa5418de39a3bd803435": "sprites/lot_noi_shadow",
+    "6654c9de30fa0f74db7cd59a66ac6384": "sprites/noi_nau",
+    "5bb960430dcce3440b7a6d30fd713b35": "sprites/noi_nau_shadow",
+    "8ab0c319aa963274eb344ecc3b06cb48": "sprites/tu_bep",
+    "da905131d27496640b4cd1ee1eef85d4": "sprites/tu_bep_in",
+    "6357071f91a07564aba786154bd24c5f": "sprites/tu_bep_cut_1",
+    "dd4d12be051576f4c98d2802e971110c": "sprites/tu_bep_cut_2",
+    "e7a15bc207339654083cac338ba1f14e": "sprites/tu_bep_cut_3",
+    "d8b2af19f3370ba4da711e2b90732af3": "sprites/tu_bep_cut_4",
+    "bcb8cad61f812a1458c96438e7aae0b7": "sprites/tu_bep_shadow",
+    "75c0bb4145ba80e4d8762fee2d950c77": "sprites/canh_cua_mo_1",
+    "61849dddeb9a02440b872c7d66ababe9": "sprites/canh_cua_dong_1",
+    "d33cfe80c713b1f43ac9e7f54baa520c": "sprites/canh_cua_mo_2",
+    "0ebdc48507c120246b4bee74411c6772": "sprites/canh_cua_dong_2",
+    "7b6d4de45395a6943a08402cfdaa8071": "sprites/ly_nuoc",
+    "49627592477afa24bbf64aad36bbb545": "sprites/ly_nuoc_shadow",
+    "9b9eb3d729da26c4eb4dd0dfbda5d5b1": "sprites/chong_dia",
+    "213032f23f74db84abb689647f763755": "sprites/chong_dia_shadow",
+    "3d43d2801b3f62d4fb8b80b1e97fc36f": "sprites/chong_bat",
+    "916ef4dfd302c8d4fad1608d56e50f52": "sprites/chong_bat_shadow",
+    "e2a4645267d4c3e498fb9cb491a15f14": "sprites/gia_vi",
+    "a39abb300b7282e42baa87186ef6a2d0": "sprites/gia_vi_shadow",
+    "22db36028715da549abe657816d85c23": "sprites/gia_vi_hong",
+    "9621770abeba9cf42ba18952e0f459f1": "sprites/gia_vi_hong_shadow",
+    "0f61ee707e8451347ab0949e69ccb49f": "sprites/binh_xanh",
+    "642fe4c75aa8bcb449105235b39a8a32": "sprites/binh_xanh_shadow",
+    "2c23747815d1d0d46bb447624e86aa16": "sprites/gia_vi_do",
+    "315661aa6e5b3304f8d3607784262c14": "sprites/gia_vi_do_shadow",
+    "edd7bc0961175cb419f820082ec2a965": "sprites/am_tra",
+    "c3f23007543a12f40b92aeb1568c1cc2": "sprites/am_tra_shadow",
+    "35c263318985f8a4da78d2b404f41152": "sprites/tach_tra",
+    "32bf0caf92d2097499d16f28f0e2f0a0": "sprites/tach_tra_shadow",
+    "471b539e377600a49842c3325374400b": "sprites/tur_ddoof",
+    "dff0ce1d015aa794f98f4f3e1bf99577": "sprites/tur_ddoof_cut_1",
+    "17d94e09f334bcf4a979e6fbc49b7489": "sprites/tur_ddoof_cut_2",
+    "5bbb2d0078d05584f9c02e6399ebbcdb": "sprites/tur_ddoof_cut_3",
+    "00c47e49f80976648af5291981ff8389": "sprites/tur_ddoof_shadow",
+    "c704e1c5f81ac9140ae36d361af7ae81": "sprites/hom_do",
+    "6d49d813ca3e857439275dc4759d102a": "sprites/hom_do_shadow",
+    "26e884d50a209a94b82e18cf01894306": "sprites/radio",
+    "acb6f0bba46a53e499adf90fd863d7f4": "sprites/radio_shadow",
+    "fcbf53eefb3630448b08f9ef5a2408ce": "sprites/tranh_3",
+    "6066cfe09050de044837cdc1fc0e1b46": "sprites/tranh_3_shadow",
+    "96aea462be7de4846bb0dde146da7497": "sprites/tranh_4",
+    "e540996a9a392f44db0eb54105e40500": "sprites/tranh_4_shadow",
+    "1e64ad18eec9f6a4bb7426e396a59363": "sprites/chau_cay",
+    "76333ec001c3bd7438b3773c51b7a373": "sprites/chau_cay_shadow",
+    "e84419c75dde37c43aab1e1d737eff0e": "sprites/guong",
+    "19d89ec2195361749960f31f69de8b2b": "sprites/gia_treo",
+    "3bce399957a6f2b49bf0c5527c6d5e6c": "sprites/gia_treo_cut_1",
+    "e99d8a01faf40674dafe0cde4cf29171": "sprites/gia_treo_cut_2",
+    "8b06411ef0d54f149882a3b70aeb33a0": "sprites/bag",
+    "f3d385d7de9d51c4cb005861038c85ec": "sprites/odu",
+    "0d2181562b10c8a49a89db499f12a311": "sprites/tu_giay",
+    "1b391764d19da0a4e9577392e2deb33a": "sprites/tu_giay_cut_1",
+    "525560032b8fa714c94bd18fa5ff03e6": "sprites/tu_giay_cut_2",
+    "9a32aafa9ecfeac4986d8e8da0ff623f": "sprites/tu_giay_shadow",
+    "cb7487e8dfe9fdd4aa9e6efc72ce771a": "sprites/giaynam",
+    "d654f9769ec075c4b923fdd6e5a1dba1": "sprites/giaynam_shadow",
+    "fba0bef76d0f70246812360ca52c505f": "sprites/giaynu",
+    "ab6806d0a185e50479fbd9dcffbe8f09": "sprites/giaynu_shadow",
+    "ca594c278e56a1045a95a961442c7d04": "sprites/dep_ngu_2",
+    "a506d7df064d62e46ae9bf8768eb4d54": "sprites/dep_ngu_2_shadow",
+    "d45578f302e400f4ba3eddfb59c0a0a8": "sprites/dep_ngu",
+    "921e5573655802d4cac2553ce46dbdd2": "sprites/dep_ngu_shadow",
+    "a73706f5db59a2f45ab4b9c0c2fa1ac5": "sprites/balo",
+    "0a267b25d80e8084c936d744a4888ef6": "sprites/balo_shadow",
+    "53787dcfef3a29d47b080abbee5ecd88": "sprites/tui_xach",
+    "86fc6ec7a4daf92409f363fee1f70554": "sprites/tui_xach_shadow",
+    "45e181e20c34c5a4f8b9aa201bab862e": "sprites/tuyong_o",
+    "df37655ae21eb4940b87020718f803e2": "sprites/tuong_3",
+    "e206f196691d3204c894788a55529b6d": "sprites/cua",
+    "8ea92d8fb4316a641910cef7b802e12b": "sprites/den_1",
+    "b4801df5774c4da43885f2aad5db6647": "sprites/so_nha",
+    "4ca11e24c64923546aefbdcbfcbc44fc": "sprites/da_trc_cua",
+    "c93ac6e471e668e4bb44de23dbdf1ce5": "sprites/da_trc_cua_shadow",
+    "e33b75456948ea74fb321ff2e0f7800f": "sprites/cay",
+    "61566d1c54e200a41b77be2cb65a9c39": "sprites/cay_shadow",
+    "4579c410c4e82b34098be8171887be5d": "sprites/tuong_2",
+    "74f00626eb5a59d45bbed613d2d1ae5d": "sprites/tranh_tron",
+    "7c5459d0508cfc74383de2ec6d272f6a": "sprites/tranh_vuong_nho",
+    "3524ba8b71f496f4c8fa007c4a5355c6": "sprites/tranh_vuong",
+    "fe73aac3c46f46e41809d265c454d395": "sprites/thang",
+    "ea223b9778c194b42a541eeb353f796b": "sprites/thang_shadow",
+    "675cc27477def054cb9afd8e3675c3a5": "sprites/kinh_cau_thang",
+    "669b063e97853064abda3058d82e1b4b": "sprites/lan_can_kinh",
+    "322663188cba14f45b31cf9cb730195c": "sprites/lan_can_kinh_shadow",
+    "63410a5af560019448efcbaf7ba05569": "sprites/ghe_ke_chau_hpoa_shadow",
+    "b3d2bb7e0834ff447a043d602d525fcb": "sprites/chau_hoa_shadow",
+    "3b86bf83644a8a540bcf5e52659d43e8": "sprites/ghe_soffa_don_1",
+    "7b13c7af350af0d419edd3c2c05f249e": "sprites/ghe_soffa_don_1_shadow",
+    "e8fc96231c180b241b42d7691ea590c6": "sprites/goi_sofa_don_1",
+    "1dd954dab36d70d4f8278ba09bff592c": "sprites/goi_sofa_don_1_shadow",
+    "3695b019762e2cc488c9b1b524549905": "sprites/ghe_soffa_don_2",
+    "68e88ce1e334f074492cb1e3a08166f5": "sprites/ghe_soffa_don_2_shadow",
+    "5101b7c3be97ba84896eb09c35b7b12f": "sprites/goi_sofa_don_2",
+    "29afb45c5929ca546ae664aca751d692": "sprites/goi_sofa_don_2_shadow",
+    "8d9582af566854b41b64da5c5baba83b": "sprites/abn_tron",
+    "a9fef9dde89f4d24a95e86b52524c154": "sprites/abn_tron_shadow",
+    "725c7b3d181bc694d87cbab777c42a1b": "sprites/ly",
+    "4a458bed82658e74a87b7240395402b0": "sprites/ly_shadow",
+    "38c84cb5b57c202438ae177c7c0096da": "sprites/chai_ruoi",
+    "e2c24a6b5f12d934f94572d5c30193fc": "sprites/chai_ruoi_shadow",
+    "759b8d32ecd29c740a5878cccb76c29e": "sprites/tham",
+    "74cdbe645b68e554da9d15f81462f9b0": "sprites/tham_shadow",
+    "b10c625d99f1f97478e6bdd23804bc8c": "sprites/tu_canh",
+    "e9b9f03444182504a8c57da7ed6a9685": "sprites/tu_canh_shadow",
+    "df248993b40accc4da29f677315d6c53": "sprites/chong_sach",
+    "66cd87d1748277d4c84cb6f3b6018a8d": "sprites/chong_sach_shadow",
+    "aadcfb1b842392c4fa4f3ced82ee8e77": "sprites/coc_2",
+    "0ef628ac7c4a9904194d617e1babeafd": "sprites/coc_2_shadow",
+    "66dd525b12e297b47b24c20c485e621b": "sprites/coc_1",
+    "abd620a81a300cd4c8ce31c11e060d8d": "sprites/coc_1_shadow",
+    "6c5aa084a6be287408cff7fe55fb2597": "sprites/lo_hoa",
+    "af59eedc4bf96cc43acc7333e82e9dde": "sprites/lo_hoa_shadow",
+    "aebe288e4237a2e4ebd3fb8d258f52d0": "sprites/kinh_2",
+    "ca37d20ac0fb5c74e8dd85934371ca5c": "sprites/kinh_2_shadow",
+    "8220f3a4502a0494781ce01b96dc52ac": "sprites/rem_cua_vafo_bep",
+    "c2be486038e9541439fc1474c43f31ba": "sprites/sàn_2",
+    "4bdb3bac7c8346b468f517c6aa087e66": "sprites/tuong_tang_2",
+    "91de2ed32d797774da8433fb2b7152b1": "sprites/tuong_tang_2_cut",
+    "d0924b2b577dcfe44b602a177ec5fa8a": "sprites/van_shadow",
+    "b89031fb663ddac4f981ed204bd8e4b9": "sprites/lan_can_kinh_tang_2_shadow",
+    "6cee8ec2507ba3142a18126e5ae890f5": "sprites/kinh_sau_cau_thang",
+    "0618eb4e38371034195ea7777818fd9c": "sprites/tham_long_shadow",
+    "51a1981c1bd83044786b9cb33165c4a5": "sprites/giuong_shadow",
+    "33a94152f839b764cb375a56dcd9ea55": "sprites/nem__shadow",
+    "37b5c8bde3afd6f4aab0e5bbbc6b0af3": "sprites/goi_1_shadow",
+    "d7424b734bf313b4c8d6de7d4154acbd": "sprites/goi_2_shadow",
+    "4abeaa51c78c5a248a9741a12b657d20": "sprites/chan_shadow",
+    "6ec72b3e1a4ea874ab6e1bebb364b1d9": "sprites/ke_tu_nho_shadow",
+    "d28cff32e33b6c04dbca8ef25fc14fd4": "sprites/binh_hoa_tim_shadow",
+    "3190eb27b951f8c4bb8881c4ba6ccaf7": "sprites/tranh_shadow",
+    "01d5ec8847c894e4b88f0cacd062437d": "sprites/chau_cay_xanh_shadow",
+    "87a22ba957184714daec9d14d2abf531": "sprites/sach_shadow",
+    "47e0ab88058954347bdd368f2ac35a20": "sprites/den_shadow",
+    "a5a5aa9a9a3bffe4a92a6bf620521b23": "sprites/ghe_gác_chan_shadow",
+    "ce8dca2029dfa084da6e152a556c4ea4": "sprites/ca_canh_shadow",
+    "3018e347ff88ce54ca448262665f471a": "sprites/ghe_shadow",
+    "630bb975ed0d7a542977a28aa0dd1745": "sprites/chong_sach_2_shadow",
+    "83dd8089115f2c7428b62ba30f78c3ff": "sprites/sach_tren_ban_hoc_shadow",
+    "8efc6f339f18028469d01474539f5f7d": "sprites/kinh_tren_sach_shadow",
+    "d358e221124aac14783d57d6e3d7c947": "sprites/kinh_1_shadow"
+  },
+  "nodes": [
+    {
+      "siblingIndex": 1,
+      "path": "Scale",
+      "parentPath": null,
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [0.5,0.5,0.5]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/BG",
+      "parentPath": "Scale",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/BG/Decor",
+      "parentPath": "Scale/BG",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/BG/Decor/tuyet",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [21.99993,-1036.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuyet", "guid": "9e76d674fdd66964e8158a47d75807e9", "ppu": 77.51703, "nativeSize": [2048,1280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4990, "layerValue": 0, "bounds": [-649.5001,-931.0625,671.5,-105.4375], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/BG/Decor/cay thong",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [-1060.5,-442.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cay_thong", "guid": "ab9d51c3d84948c41bd8988e877bd789", "ppu": 100, "nativeSize": [635,901], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4980, "layerValue": 0, "bounds": [-689.0001,-446.5,-371.5,4], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/BG/Decor/cay thong 3",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [1154,-325.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cay_thong_3", "guid": "f6b28b38f5dd05c4f802e2da1678d1e5", "ppu": 100, "nativeSize": [592,841], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4970, "layerValue": 0, "bounds": [429,-373.0001,725,47.49994], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/BG/Decor/cay thong 2",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [-577.5001,457.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cay_thong_2", "guid": "aa5b57516405b0f4cad96fea555096c8", "ppu": 100, "nativeSize": [635,901], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4960, "layerValue": 0, "bounds": [-447.5,3.49994,-130,453.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/BG/Decor/san",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [78.9999,-784.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "san", "guid": "0ae2f8a51f81f6d4694ac78eecf6ec9f", "ppu": 90.37952, "nativeSize": [2048,1194], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4950, "layerValue": 0, "bounds": [-527.0001,-722.5239,605.9999,-61.9761], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/BG/Decor/tuong",
+      "parentPath": "Scale/BG/Decor",
+      "active": true,
+      "pos": [97.99995,-118,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuong", "guid": "5bbe72deb22e5054c83d04fb97e6a7cd", "ppu": 91.90476, "nativeSize": [2048,1158], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4940, "layerValue": 0, "bounds": [-508.0984,-374,606.0984,256], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/BG/Save",
+      "parentPath": "Scale/BG",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/BG/background",
+      "parentPath": "Scale/BG",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/BG/background/nui tuyet",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [0,-14.00014,0],
+      "rot": [0,0,0],
+      "scale": [0.62,0.62,0.62],
+      "sprite": { "key": "nui_tuyet", "guid": "01530e08928ef4349a2e3f33e67c6e26", "ppu": 37.46888, "nativeSize": [1806,2048], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4999, "layerValue": 0, "bounds": [-747.1,-854.2098,747.1,840.2097], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/BG/background/nui tuyet (1)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [2954,-14.00014,0],
+      "rot": [0,0,0],
+      "scale": [0.62,0.62,0.62],
+      "sprite": { "key": "nui_tuyet", "guid": "01530e08928ef4349a2e3f33e67c6e26", "ppu": 37.46888, "nativeSize": [1806,2048], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4999, "layerValue": 0, "bounds": [729.9,-854.2098,2224.1,840.2097], "flipX": true, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/BG/background/nui tuyet (3)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [5908,-14.00014,0],
+      "rot": [0,0,0],
+      "scale": [0.62,0.62,0.62],
+      "sprite": { "key": "nui_tuyet", "guid": "01530e08928ef4349a2e3f33e67c6e26", "ppu": 37.46888, "nativeSize": [1806,2048], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4999, "layerValue": 0, "bounds": [2206.9,-854.2098,3701.1,840.2097], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/BG/background/nui tuyet (2)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [-2954,-14.00014,0],
+      "rot": [0,0,0],
+      "scale": [0.62,0.62,0.62],
+      "sprite": { "key": "nui_tuyet", "guid": "01530e08928ef4349a2e3f33e67c6e26", "ppu": 37.46888, "nativeSize": [1806,2048], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4999, "layerValue": 0, "bounds": [-2224.1,-854.2098,-729.9,840.2097], "flipX": true, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/BG/background/nui tuyet (4)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [-5908,-14.00014,0],
+      "rot": [0,0,0],
+      "scale": [0.62,0.62,0.62],
+      "sprite": { "key": "nui_tuyet", "guid": "01530e08928ef4349a2e3f33e67c6e26", "ppu": 37.46888, "nativeSize": [1806,2048], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4999, "layerValue": 0, "bounds": [-3701.1,-854.2098,-2206.9,840.2097], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/BG/background/bg",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [0,400,0],
+      "rot": [0,0,0],
+      "scale": [1,15.02344,1],
+      "sprite": { "key": "00_BG", "guid": "fe1a0977455bdc947bd84f284db1950e", "ppu": 100, "nativeSize": [256,256], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -5000, "layerValue": 0, "bounds": [-3795,-761.5,3795,1161.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/BG/background/bg (1)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [0,4190,0],
+      "rot": [0,0,0],
+      "scale": [1,15.02344,1],
+      "sprite": { "key": "00_BG", "guid": "fe1a0977455bdc947bd84f284db1950e", "ppu": 100, "nativeSize": [256,256], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -5000, "layerValue": 0, "bounds": [-3795,1133.5,3795,3056.5], "flipX": false, "flipY": true }
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/BG/background/bg (2)",
+      "parentPath": "Scale/BG/background",
+      "active": true,
+      "pos": [0,7920,0],
+      "rot": [0,0,0],
+      "scale": [1,15.02344,1],
+      "sprite": { "key": "00_BG", "guid": "fe1a0977455bdc947bd84f284db1950e", "ppu": 100, "nativeSize": [256,256], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -5000, "layerValue": 0, "bounds": [-3795,2998.5,3795,4921.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/ITEMS",
+      "parentPath": "Scale",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/ITEMS/vai",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [463.4999,953.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "vai", "guid": "83acccc9164930948aae65603ff24b23", "ppu": 100, "nativeSize": [315,347], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 137, "layerValue": 0, "bounds": [153,390,310.4999,563.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/vai",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/ITEMS/van",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [804.9998,684.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "van", "guid": "04ff84a5a6204734b8e794c703f49a8f", "ppu": 100, "nativeSize": [322,885], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 138, "layerValue": 0, "bounds": [321.9999,121,482.9999,563.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/van",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/ITEMS/dong ho",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [808.5,866.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dong_ho", "guid": "4a4121c93bf824d4bb4be0043b217939", "ppu": 100, "nativeSize": [161,206], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 139, "layerValue": 0, "bounds": [364,381.9999,444.5,484.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/dong ho",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/ITEMS/lan can kinh tang 2",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-631.5001,277.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lan_can_kinh_tang_2", "guid": "c43bb0c09712cb044a01143527672e34", "ppu": 100, "nativeSize": [425,406], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 140, "layerValue": 0, "bounds": [-422,37.49994,-209.5,240.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/lan can kinh tang 2",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/ITEMS/tham long",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [286,253.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tham_long", "guid": "79137c86bbbf4354eac0178561a302b6", "ppu": 100, "nativeSize": [844,419], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 144, "layerValue": 0, "bounds": [-68.00001,21.99999,354,231.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/tham long",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/ITEMS/giuong",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [192.9999,495.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giuong", "guid": "77c871e351af52b418b4bd86e8419d50", "ppu": 100, "nativeSize": [878,664], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 145, "layerValue": 0, "bounds": [-123,81.99995,316,413.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/giuong",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/ITEMS/nem",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [179,492.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "nem", "guid": "2987c8ca15b8459498557e15834427b4", "ppu": 100, "nativeSize": [762,408], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 146, "layerValue": 0, "bounds": [-101,144.4999,280,348.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/nem",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/ITEMS/goi 1",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [277.4999,675.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_1", "guid": "047668b877ca5c245b8b1424228c3fe5", "ppu": 100, "nativeSize": [259,212], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 147, "layerValue": 0, "bounds": [73.99994,284.9999,203.4999,390.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/goi 1",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 8,
+      "path": "Scale/ITEMS/goi 2",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [449.5,593.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_2", "guid": "996162176dc7d5f40b941c5b5d072670", "ppu": 100, "nativeSize": [259,217], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 148, "layerValue": 0, "bounds": [160,242.5,289.5,351], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/goi 2",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 9,
+      "path": "Scale/ITEMS/chan",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [145,455.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chan", "guid": "bf6cce672cb78e64b817461b1081bb3a", "ppu": 100, "nativeSize": [690,432], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 149, "layerValue": 0, "bounds": [-100,120,245,336], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/chan",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 10,
+      "path": "Scale/ITEMS/ke tu nho",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [672.9999,398.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ke_tu_nho", "guid": "1743fda90dc0f4942866b4fe4765a981", "ppu": 100, "nativeSize": [306,297], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 150, "layerValue": 0, "bounds": [259.9999,124.9999,412.9999,273.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ke tu nho",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 11,
+      "path": "Scale/ITEMS/binh hoa tim",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [710.4999,599,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "binh_hoa_tim", "guid": "e17447d3bb860d544b69541ce3d38b8e", "ppu": 100, "nativeSize": [227,304], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 151, "layerValue": 0, "bounds": [298.4999,223.5,411.9999,375.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/binh hoa tim",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 12,
+      "path": "Scale/ITEMS/tranh",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [638.9998,496.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh", "guid": "1391d8759c4250a4ab5a9db604686b39", "ppu": 100, "nativeSize": [148,178], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 152, "layerValue": 0, "bounds": [282.4999,204,356.4999,293], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/tranh",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 13,
+      "path": "Scale/ITEMS/ocua",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-66.50009,873.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ocua", "guid": "310ddeebec8d96d40ba7752064d7977d", "ppu": 100, "nativeSize": [409,553], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 153, "layerValue": 0, "bounds": [-135.5,298.4999,68.99995,574.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ocua",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 14,
+      "path": "Scale/ITEMS/cua so lon",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-161.0001,912.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cua_so_lon", "guid": "56e4140940fcd83498a4a3efdaf34c68", "ppu": 100, "nativeSize": [430,564], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 154, "layerValue": 0, "bounds": [-188,315.5,26.99997,597.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/cua so lon",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 15,
+      "path": "Scale/ITEMS/chau cay xanh",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [11.49998,833,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_cay_xanh", "guid": "da77ff0ae4a24fb409bc3de72e464f31", "ppu": 100, "nativeSize": [169,206], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 155, "layerValue": 0, "bounds": [-36.50001,365,47.99999,468], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/chau cay xanh",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 16,
+      "path": "Scale/ITEMS/sach",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-90.00006,762.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach", "guid": "27c4ee513463cfd4bb7f7960a5fa2638", "ppu": 100, "nativeSize": [158,153], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 156, "layerValue": 0, "bounds": [-84.50003,343,-5.50003,419.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/sach",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 17,
+      "path": "Scale/ITEMS/rem 2",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-59.50003,852.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "rem_2", "guid": "5e8a339f8fac2c442983ef6e56c04049", "ppu": 100, "nativeSize": [491,620], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 157, "layerValue": 0, "bounds": [-152.5,271.4999,92.99998,581.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/rem 2",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 18,
+      "path": "Scale/ITEMS/thanh cua so",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-55.50003,1075.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "thanh_cua_so", "guid": "e45ac90ee0c4c5d44941148787a7cf1d", "ppu": 100, "nativeSize": [451,241], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 158, "layerValue": 0, "bounds": [-140.5,477.5,84.99999,597.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/thanh cua so",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 19,
+      "path": "Scale/ITEMS/den",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-283.5001,557.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "den", "guid": "33a3c962660c5a54a92f3c6438655c45", "ppu": 100, "nativeSize": [651,731], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 159, "layerValue": 0, "bounds": [-304.5001,95.99995,20.99996,461.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/den",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 20,
+      "path": "Scale/ITEMS/ghe gác chan",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-169.5001,216,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_gác_chan", "guid": "f484a959282b28249bad60afc6b36811", "ppu": 100, "nativeSize": [205,184], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 160, "layerValue": 0, "bounds": [-136,61.99999,-33.50003,154], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ghe gác chan",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 21,
+      "path": "Scale/ITEMS/ca canh",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-171.0001,320.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ca_canh", "guid": "768bdde26f11b614cb06f87ad9db4d88", "ppu": 100, "nativeSize": [238,199], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 161, "layerValue": 0, "bounds": [-145,110.5,-26.00005,210], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ca canh",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 22,
+      "path": "Scale/ITEMS/ghe",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-438,276.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe", "guid": "16634e41d74eed349b191e0621fcd37a", "ppu": 100, "nativeSize": [422,487], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 162, "layerValue": 0, "bounds": [-324.5,16.49997,-113.5,260], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ghe",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 23,
+      "path": "Scale/ITEMS/chong sach 2",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-412.5001,67.99984,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_sach_2", "guid": "a9f9d33efba063642a0b608cf7ff268e", "ppu": 100, "nativeSize": [265,224], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 163, "layerValue": 0, "bounds": [-272.5,-22.00008,-140,89.99992], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/chong sach 2",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 24,
+      "path": "Scale/ITEMS/sach tren ban hoc",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-404.5001,150.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach_tren_ban_hoc", "guid": "868b3a713fd88cc4f96b01808eac148b", "ppu": 100, "nativeSize": [283,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 164, "layerValue": 0, "bounds": [-273.0001,34.49996,-131.5001,116], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/sach tren ban hoc",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 25,
+      "path": "Scale/ITEMS/kinh tren sach",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-425.0001,184.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_tren_sach", "guid": "52e41f1825b353244b8a68a4df195814", "ppu": 100, "nativeSize": [208,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 165, "layerValue": 0, "bounds": [-264.5001,61.49992,-160.5,123.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/kinh tren sach",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 26,
+      "path": "Scale/ITEMS/ghe ke chau hpoa 3",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-666.0001,146.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa", "guid": "bf7f3b1b34f586d4c976a09c5ddea96b", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 166, "layerValue": 0, "bounds": [-374.5,26.00001,-291.5,120.5], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/ghe ke chau hpoa 3",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 27,
+      "path": "Scale/ITEMS/chau hoa 3",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-654.5,318.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa", "guid": "7e50b46d101488e46bcc4a19ddf0763d", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 167, "layerValue": 0, "bounds": [-379.5,89.49993,-275,229.4999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/chau hoa 3",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 28,
+      "path": "Scale/ITEMS/kinh 1",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [-91.00008,115,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_1", "guid": "391cc2814be1e5040862a3cbac23464f", "ppu": 100, "nativeSize": [1422,422], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 168, "layerValue": 0, "bounds": [-401,-48.00002,310,163], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/kinh 1",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 29,
+      "path": "Scale/ITEMS/mai nha",
+      "parentPath": "Scale/ITEMS",
+      "active": true,
+      "pos": [297.4999,1284.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "mai_nha", "guid": "2b7ba5f29829fb94cb369a2dadfa8ae3", "ppu": 100, "nativeSize": [1203,655], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": 169, "layerValue": 0, "bounds": [-152,478.4999,449.5,805.9999], "flipX": false, "flipY": false },
+      "components": [
+        {
+          "type": "ItemController",
+          "fields": {
+          "targetPoint": "@node:Scale/SLOTS/mai nha",
+          "col": null,
+          "currentHolderSlot": null,
+          "itemGraphic": null,
+          "itemMovement": null
+          }
+        }
+      ]
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS",
+      "parentPath": "Scale",
+      "active": false,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu ngan",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [262,-149.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_ngan", "guid": "4cbee942a27294f44b0045490fb9394b", "ppu": 100, "nativeSize": [324,293], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4920, "layerValue": 0, "bounds": [49.99999,-148,212,-1.50004], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu ngan/tu ngan_shadow",
+      "parentPath": "Scale/SLOTS/tu ngan",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_ngan_shadow", "guid": "e71a7def7fcecef4295a60ef81ec75ea", "ppu": 100, "nativeSize": [324,293], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4930, "layerValue": 0, "bounds": [49.99999,-150,212,-3.49999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/khung cua so nho",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [679.9998,19.49997,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "khung_cua_so_nho", "guid": "9913577a0d566ab4eb1c1e064d240b33", "ppu": 100, "nativeSize": [374,457], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4910, "layerValue": 0, "bounds": [246.4999,-104.5,433.4999,124], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/canh cua so 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [752.4999,-1.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_so", "guid": "d9b46c527a39b6d4abb3ee389c8d7c7a", "ppu": 100, "nativeSize": [165,306], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4900, "layerValue": 0, "bounds": [334.9999,-77.00001,417.4999,75.99998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/canh cua so 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [599.5,53.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_so", "guid": "d9b46c527a39b6d4abb3ee389c8d7c7a", "ppu": 100, "nativeSize": [165,306], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4890, "layerValue": 0, "bounds": [258.5,-49.50005,341,103.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/SLOTS/rem",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [662,2.99988,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "rem", "guid": "aa63119e7846af44ba0049f480d58977", "ppu": 100, "nativeSize": [430,550], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4880, "layerValue": 0, "bounds": [223.5,-136.0001,438.5,138.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/SLOTS/rem tren",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [679,215,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "rem_tren", "guid": "3c13f9097a704db4080ac4420de74b0f", "ppu": 100, "nativeSize": [474,276], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4870, "layerValue": 0, "bounds": [221,38.49998,458,176.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/SLOTS/ban rua chen",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [28.9999,-253.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_rua_chen", "guid": "1e4332c0e2779964995351770341f580", "ppu": 100, "nativeSize": [424,342], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4850, "layerValue": 0, "bounds": [-91.50005,-212,120.4999,-41.00003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ban rua chen/ban rua chen in",
+      "parentPath": "Scale/SLOTS/ban rua chen",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_rua_chen_in", "guid": "a01da9b34aa74174e911c5a0048274c4", "ppu": 100, "nativeSize": [426,344], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4850, "layerValue": 0, "bounds": [-92.00005,-212.5,121,-40.50003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/ban rua chen/ban rua chen cut",
+      "parentPath": "Scale/SLOTS/ban rua chen",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_rua_chen_cut", "guid": "40c1c178b8948b745bd322b7782e4acc", "ppu": 100, "nativeSize": [426,344], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4780, "layerValue": 0, "bounds": [-92.00005,-212.5,121,-40.50003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/ban rua chen/ban rua chen_shadow",
+      "parentPath": "Scale/SLOTS/ban rua chen",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_rua_chen_shadow", "guid": "1cf7f78b87fff474a9005f8b628a5bd0", "ppu": 100, "nativeSize": [426,344], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4860, "layerValue": 0, "bounds": [-92.00005,-214.5001,121,-42.50008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo",
+      "parentPath": "Scale/SLOTS/ban rua chen",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/ON",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo",
+      "active": false,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/ON/canh cua  mo 1",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo/ON",
+      "active": true,
+      "pos": [2.00005,-122,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua__mo_1", "guid": "d92ffe6b2f9f7294eaa0199d2614abba", "ppu": 100, "nativeSize": [132,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4740, "layerValue": 0, "bounds": [-17.50003,-226,48.49997,-149], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/ON/canh cua  mo 2",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo/ON",
+      "active": true,
+      "pos": [227,-14.99996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua__mo_2", "guid": "987cdb2c81ef7d44384e797599f1e789", "ppu": 100, "nativeSize": [132,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4760, "layerValue": 0, "bounds": [94.99992,-172.5,160.9999,-95.50002], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/OFF",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/OFF/canh cua  1",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo/OFF",
+      "active": true,
+      "pos": [2.00005,-72.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua__1", "guid": "d700bc837878d02478bf040c6fbce8cc", "ppu": 100, "nativeSize": [132,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4750, "layerValue": 0, "bounds": [-17.50003,-201.5,48.49997,-124.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/ban rua chen/rc-oo/OFF/canh cua  2",
+      "parentPath": "Scale/SLOTS/ban rua chen/rc-oo/OFF",
+      "active": true,
+      "pos": [125.0001,-15.99998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua__2", "guid": "ba69109cab4529b43b45313aa7ae4ee9", "ppu": 100, "nativeSize": [132,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4770, "layerValue": 0, "bounds": [44,-173,110,-96.00003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/SLOTS/noi nuoc",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [115.5,-258.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "noi_nuoc", "guid": "f47fbc360f9666a49a048c7c9b1aa0f4", "ppu": 100, "nativeSize": [143,123], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4830, "layerValue": 0, "bounds": [21.99999,-160,93.49998,-98.50005], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/noi nuoc/noi nuoc_shadow",
+      "parentPath": "Scale/SLOTS/noi nuoc",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "noi_nuoc_shadow", "guid": "821cd3e401227914abd57feabe7cc28e", "ppu": 100, "nativeSize": [143,123], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4840, "layerValue": 0, "bounds": [21.99999,-162,93.49998,-100.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 8,
+      "path": "Scale/SLOTS/to",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [64.99996,-303.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "to", "guid": "7aefdd7b49dce494799276ff356180b4", "ppu": 100, "nativeSize": [98,76], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4810, "layerValue": 0, "bounds": [7.99998,-170.5,56.99998,-132.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/to/to_shadow",
+      "parentPath": "Scale/SLOTS/to",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "to_shadow", "guid": "7f64ac8436ee4ce4eab88dea0ad719f1", "ppu": 100, "nativeSize": [98,76], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4820, "layerValue": 0, "bounds": [7.99998,-172.5001,56.99998,-134.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 9,
+      "path": "Scale/SLOTS/bat",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [11.99989,-305.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "bat", "guid": "b32b3190e5ad6e344b3518a8273753d9", "ppu": 100, "nativeSize": [84,135], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4790, "layerValue": 0, "bounds": [-15.00005,-186.5,26.99994,-119], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/bat/bat_shadow",
+      "parentPath": "Scale/SLOTS/bat",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "bat_shadow", "guid": "3f313a261ae730c4ab50642b833b433e", "ppu": 100, "nativeSize": [84,135], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4800, "layerValue": 0, "bounds": [-15.00005,-188.5001,26.99994,-121.0001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 10,
+      "path": "Scale/SLOTS/nuoc rua tay",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-59.50003,-136.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "nuoc_rua_tay", "guid": "b7d0335659aba5f42a594bc0864a19ad", "ppu": 100, "nativeSize": [73,138], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4720, "layerValue": 0, "bounds": [-48.00002,-102.5,-11.50001,-33.50003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/nuoc rua tay/nuoc rua tay_shadow",
+      "parentPath": "Scale/SLOTS/nuoc rua tay",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "nuoc_rua_tay_shadow", "guid": "e371182e2a19a5043ad469134efcdab2", "ppu": 100, "nativeSize": [73,138], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4730, "layerValue": 0, "bounds": [-48.00002,-104.5001,-11.50001,-35.50008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 11,
+      "path": "Scale/SLOTS/voi rua tay",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [45.99991,-90.99998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "voi_rua_tay", "guid": "8d517507950d34841b0a08cf7a32a5ef", "ppu": 100, "nativeSize": [100,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4700, "layerValue": 0, "bounds": [-2.00005,-69.49999,47.99995,-21.49999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/voi rua tay/voi rua tay_shadow",
+      "parentPath": "Scale/SLOTS/voi rua tay",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "voi_rua_tay_shadow", "guid": "e9b3e98a37dae8946ab5497aef7ba209", "ppu": 100, "nativeSize": [100,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4710, "layerValue": 0, "bounds": [-2.00005,-71.50004,47.99995,-23.50004], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 12,
+      "path": "Scale/SLOTS/ghe 1 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [487.4999,-300,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1", "guid": "450a41d90a9a5bb4cbc392f3b28dca55", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4680, "layerValue": 0, "bounds": [206.9999,-198,280.5,-102], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe 1 1/ghe 1_shadow 1",
+      "parentPath": "Scale/SLOTS/ghe 1 1",
+      "active": true,
+      "pos": [0,-4.50001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1_shadow", "guid": "9f3f6936665698e459ec5491ac2b1142", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4690, "layerValue": 0, "bounds": [206.9999,-200.25,280.5,-104.25], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 13,
+      "path": "Scale/SLOTS/ghe 1 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [644.4999,-370.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1", "guid": "450a41d90a9a5bb4cbc392f3b28dca55", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4660, "layerValue": 0, "bounds": [285.4999,-233,358.9999,-137], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe 1 2/ghe 1_shadow 2",
+      "parentPath": "Scale/SLOTS/ghe 1 2",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1_shadow", "guid": "9f3f6936665698e459ec5491ac2b1142", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4670, "layerValue": 0, "bounds": [285.4999,-235,358.9999,-139], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 14,
+      "path": "Scale/SLOTS/ban an",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [401.4998,-387.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_an", "guid": "ec222a65cd884d24185664b08e4ea5b4", "ppu": 100, "nativeSize": [455,366], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4640, "layerValue": 0, "bounds": [86.99992,-285,314.4999,-102], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ban an/ban an_shadow",
+      "parentPath": "Scale/SLOTS/ban an",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ban_an_shadow", "guid": "b67c08d97b077e648a29e06c69f5af7e", "ppu": 100, "nativeSize": [455,366], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4650, "layerValue": 0, "bounds": [86.99992,-287,314.4999,-104], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 15,
+      "path": "Scale/SLOTS/banh mi",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [398.9999,-237.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_mi", "guid": "0b1a7c2bf81b3e341aa083c98a246757", "ppu": 100, "nativeSize": [160,135], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4620, "layerValue": 0, "bounds": [159.4999,-152.5,239.5,-85], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/banh mi/banh mi_shadow",
+      "parentPath": "Scale/SLOTS/banh mi",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_mi_shadow", "guid": "9280a1576a6338543a4083cb2ff5bde3", "ppu": 100, "nativeSize": [160,135], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4630, "layerValue": 0, "bounds": [159.4999,-154.5,239.5,-87.00005], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 16,
+      "path": "Scale/SLOTS/banh tao",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [517.4998,-290.0002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_tao", "guid": "feca40a16aa1939458977890e9d19d44", "ppu": 100, "nativeSize": [177,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4600, "layerValue": 0, "bounds": [214.4999,-183.5001,302.9999,-106.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/banh tao/banh tao_shadow",
+      "parentPath": "Scale/SLOTS/banh tao",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_tao_shadow", "guid": "2e0f0afb61a93444cb80b5dd4784a523", "ppu": 100, "nativeSize": [177,154], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4610, "layerValue": 0, "bounds": [214.4999,-185.5,302.9999,-108.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 17,
+      "path": "Scale/SLOTS/cafe 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [286,-262.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cafe_2", "guid": "6404ab2555770bc4582d0e30768540f1", "ppu": 100, "nativeSize": [102,86], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4580, "layerValue": 0, "bounds": [117.5,-152.5,168.5,-109.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/cafe 2/cafe 2_shadow",
+      "parentPath": "Scale/SLOTS/cafe 2",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cafe_2_shadow", "guid": "eb3552623b1c1ac41babf62d2ff9141f", "ppu": 100, "nativeSize": [102,86], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4590, "layerValue": 0, "bounds": [117.5,-154.5,168.5,-111.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 18,
+      "path": "Scale/SLOTS/banh dau",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [386.4999,-302.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_dau", "guid": "04c508351fa070347a8f31ae5cf86efa", "ppu": 100, "nativeSize": [147,138], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4560, "layerValue": 0, "bounds": [156.4999,-185.5,230,-116.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/banh dau/banh dau_shadow",
+      "parentPath": "Scale/SLOTS/banh dau",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "banh_dau_shadow", "guid": "010030ae39b28c741adf557e26c244be", "ppu": 100, "nativeSize": [147,138], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4570, "layerValue": 0, "bounds": [156.4999,-187.5001,230,-118.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 19,
+      "path": "Scale/SLOTS/cafe 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [476.9999,-352.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cafe_1", "guid": "3a7a35d732b05b74698e89a7365bcc81", "ppu": 100, "nativeSize": [102,86], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4540, "layerValue": 0, "bounds": [213,-197.5,264,-154.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/cafe 1/cafe 1_shadow",
+      "parentPath": "Scale/SLOTS/cafe 1",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cafe_1_shadow", "guid": "050166df878371f448a1d7d98b131b83", "ppu": 100, "nativeSize": [102,86], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4550, "layerValue": 0, "bounds": [213,-199.5,264,-156.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 20,
+      "path": "Scale/SLOTS/ghe 1 3",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [197.4999,-456,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1", "guid": "450a41d90a9a5bb4cbc392f3b28dca55", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4520, "layerValue": 0, "bounds": [61.99997,-276,135.5,-180], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe 1 3/ghe 1_shadow 3",
+      "parentPath": "Scale/SLOTS/ghe 1 3",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1_shadow", "guid": "9f3f6936665698e459ec5491ac2b1142", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4530, "layerValue": 0, "bounds": [61.99997,-278,135.5,-182], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 21,
+      "path": "Scale/SLOTS/ghe 1 4",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [354.4999,-526,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1", "guid": "450a41d90a9a5bb4cbc392f3b28dca55", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4500, "layerValue": 0, "bounds": [140.5,-311,214,-215], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe 1 4/ghe 1_shadow 4",
+      "parentPath": "Scale/SLOTS/ghe 1 4",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_1_shadow", "guid": "9f3f6936665698e459ec5491ac2b1142", "ppu": 100, "nativeSize": [147,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4510, "layerValue": 0, "bounds": [140.5,-313,214,-217], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 22,
+      "path": "Scale/SLOTS/lot noi",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [271,-70.49999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lot_noi", "guid": "20736acbe929a0440bd7aba33016eb25", "ppu": 100, "nativeSize": [164,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4480, "layerValue": 0, "bounds": [94.50001,-55.99999,176.5,-14.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/lot noi/lot noi_shadow",
+      "parentPath": "Scale/SLOTS/lot noi",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lot_noi_shadow", "guid": "4bd4a82be231aa5418de39a3bd803435", "ppu": 100, "nativeSize": [164,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4490, "layerValue": 0, "bounds": [94.50001,-58.00004,176.5,-16.50004], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 23,
+      "path": "Scale/SLOTS/noi nau",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [268.4998,-25.50011,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "noi_nau", "guid": "6654c9de30fa0f74db7cd59a66ac6384", "ppu": 100, "nativeSize": [161,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4460, "layerValue": 0, "bounds": [93.99992,-49.00005,174.4999,23.49995], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/noi nau/noi nau_shadow",
+      "parentPath": "Scale/SLOTS/noi nau",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "noi_nau_shadow", "guid": "5bb960430dcce3440b7a6d30fd713b35", "ppu": 100, "nativeSize": [161,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4470, "layerValue": 0, "bounds": [93.99992,-51,174.4999,21.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 24,
+      "path": "Scale/SLOTS/tu bep",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [107,145.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep", "guid": "8ab0c319aa963274eb344ecc3b06cb48", "ppu": 100, "nativeSize": [550,469], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4440, "layerValue": 0, "bounds": [-84.00002,-44.5,191,190], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu bep/tu bep in",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_in", "guid": "da905131d27496640b4cd1ee1eef85d4", "ppu": 100, "nativeSize": [552,471], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4440, "layerValue": 0, "bounds": [-84.50002,-45,191.5,190.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/tu bep/tu bep cut 1",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_cut_1", "guid": "6357071f91a07564aba786154bd24c5f", "ppu": 100, "nativeSize": [552,471], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4180, "layerValue": 0, "bounds": [-84.50002,-45,191.5,190.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/tu bep/tu bep cut 2",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_cut_2", "guid": "dd4d12be051576f4c98d2802e971110c", "ppu": 100, "nativeSize": [552,471], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4230, "layerValue": 0, "bounds": [-84.50002,-45,191.5,190.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/tu bep/tu bep cut 3",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [35.99997,-9.50012,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_cut_3", "guid": "e7a15bc207339654083cac338ba1f14e", "ppu": 100, "nativeSize": [172,138], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4300, "layerValue": 0, "bounds": [28.49997,33.49994,114.5,102.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 4,
+      "path": "Scale/SLOTS/tu bep/tu bep cut 4",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_cut_4", "guid": "d8b2af19f3370ba4da711e2b90732af3", "ppu": 100, "nativeSize": [552,471], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4350, "layerValue": 0, "bounds": [-84.50002,-45,191.5,190.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 5,
+      "path": "Scale/SLOTS/tu bep/tu bep_shadow",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_bep_shadow", "guid": "bcb8cad61f812a1458c96438e7aae0b7", "ppu": 100, "nativeSize": [552,471], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4450, "layerValue": 0, "bounds": [-84.50002,-47.00005,191.5,188.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 6,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-L-OO",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-L-OO/canh cua mo 1",
+      "parentPath": "Scale/SLOTS/tu bep/Tu-Bep-L-OO",
+      "active": false,
+      "pos": [4.50001,-92.50011,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_mo_1", "guid": "75c0bb4145ba80e4d8762fee2d950c77", "ppu": 100, "nativeSize": [133,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4140, "layerValue": 0, "bounds": [22.49999,-36.50006,88.99998,89.49994], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-L-OO/canh cua dong 1",
+      "parentPath": "Scale/SLOTS/tu bep/Tu-Bep-L-OO",
+      "active": true,
+      "pos": [-108.5,-96.50002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_dong_1", "guid": "61849dddeb9a02440b872c7d66ababe9", "ppu": 100, "nativeSize": [133,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4150, "layerValue": 0, "bounds": [-34.00002,-38.50001,32.49998,87.49998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 7,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-R-OO",
+      "parentPath": "Scale/SLOTS/tu bep",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1]
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-R-OO/canh cua mo 2",
+      "parentPath": "Scale/SLOTS/tu bep/Tu-Bep-R-OO",
+      "active": false,
+      "pos": [316.5,55.49984,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_mo_2", "guid": "d33cfe80c713b1f43ac9e7f54baa520c", "ppu": 100, "nativeSize": [133,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4160, "layerValue": 0, "bounds": [178.5,37.49992,245,163.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/tu bep/Tu-Bep-R-OO/canh cua dong 2",
+      "parentPath": "Scale/SLOTS/tu bep/Tu-Bep-R-OO",
+      "active": true,
+      "pos": [205.4999,51.49994,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "canh_cua_dong_2", "guid": "0ebdc48507c120246b4bee74411c6772", "ppu": 100, "nativeSize": [133,252], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4170, "layerValue": 0, "bounds": [123,35.49997,189.5,161.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 25,
+      "path": "Scale/SLOTS/ly nuoc 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [291.9999,186.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_nuoc", "guid": "7b6d4de45395a6943a08402cfdaa8071", "ppu": 100, "nativeSize": [70,68], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4420, "layerValue": 0, "bounds": [128.5,76.49995,163.5,110.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ly nuoc 1/ly nuoc_shadow 1",
+      "parentPath": "Scale/SLOTS/ly nuoc 1",
+      "active": true,
+      "pos": [6.99997,-5.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_nuoc_shadow", "guid": "49627592477afa24bbf64aad36bbb545", "ppu": 100, "nativeSize": [70,68], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4430, "layerValue": 0, "bounds": [131.9999,73.49997,166.9999,107.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 26,
+      "path": "Scale/SLOTS/ly nuoc 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [253,170.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_nuoc", "guid": "7b6d4de45395a6943a08402cfdaa8071", "ppu": 100, "nativeSize": [70,68], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4400, "layerValue": 0, "bounds": [109,68.49995,144,102.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ly nuoc 2/ly nuoc_shadow 2",
+      "parentPath": "Scale/SLOTS/ly nuoc 2",
+      "active": true,
+      "pos": [6.99997,-5.99995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_nuoc_shadow", "guid": "49627592477afa24bbf64aad36bbb545", "ppu": 100, "nativeSize": [70,68], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4410, "layerValue": 0, "bounds": [112.5,65.49998,147.5,99.49998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 27,
+      "path": "Scale/SLOTS/chong dia",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [309.9999,171.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_dia", "guid": "9b9eb3d729da26c4eb4dd0dfbda5d5b1", "ppu": 100, "nativeSize": [90,92], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4380, "layerValue": 0, "bounds": [132.5,62.99996,177.5,109], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chong dia/chong dia_shadow",
+      "parentPath": "Scale/SLOTS/chong dia",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_dia_shadow", "guid": "213032f23f74db84abb689647f763755", "ppu": 100, "nativeSize": [90,92], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4390, "layerValue": 0, "bounds": [132.5,60.99992,177.5,106.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 28,
+      "path": "Scale/SLOTS/chong bat",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [267.9999,143.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_bat", "guid": "3d43d2801b3f62d4fb8b80b1e97fc36f", "ppu": 100, "nativeSize": [78,77], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4360, "layerValue": 0, "bounds": [114.5,52.49997,153.5,90.99997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chong bat/chong bat_shadow",
+      "parentPath": "Scale/SLOTS/chong bat",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_bat_shadow", "guid": "916ef4dfd302c8d4fad1608d56e50f52", "ppu": 100, "nativeSize": [78,77], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4370, "layerValue": 0, "bounds": [114.5,50.49993,153.5,88.99992], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 29,
+      "path": "Scale/SLOTS/gia vi",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [183.9999,98.49987,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi", "guid": "e2a4645267d4c3e498fb9cb491a15f14", "ppu": 100, "nativeSize": [62,73], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4330, "layerValue": 0, "bounds": [76.49996,30.99994,107.5,67.49994], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/gia vi/gia vi_shadow",
+      "parentPath": "Scale/SLOTS/gia vi",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_shadow", "guid": "a39abb300b7282e42baa87186ef6a2d0", "ppu": 100, "nativeSize": [62,73], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4340, "layerValue": 0, "bounds": [76.49996,28.99998,107.5,65.49998], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 30,
+      "path": "Scale/SLOTS/gia vi hong 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [133.4999,79.50001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_hong", "guid": "22db36028715da549abe657816d85c23", "ppu": 100, "nativeSize": [57,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4310, "layerValue": 0, "bounds": [52.49995,19,80.99995,60.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/gia vi hong 1/gia vi hong_shadow 1",
+      "parentPath": "Scale/SLOTS/gia vi hong 1",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_hong_shadow", "guid": "9621770abeba9cf42ba18952e0f459f1", "ppu": 100, "nativeSize": [57,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4320, "layerValue": 0, "bounds": [52.49995,16.99996,80.99995,58.49995], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 31,
+      "path": "Scale/SLOTS/binh xanh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [177,195.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "binh_xanh", "guid": "0f61ee707e8451347ab0949e69ccb49f", "ppu": 100, "nativeSize": [80,75], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4280, "layerValue": 0, "bounds": [68.49998,79,108.5,116.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/binh xanh/binh xanh_shadow",
+      "parentPath": "Scale/SLOTS/binh xanh",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "binh_xanh_shadow", "guid": "642fe4c75aa8bcb449105235b39a8a32", "ppu": 100, "nativeSize": [80,75], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4290, "layerValue": 0, "bounds": [68.49998,76.99995,108.5,114.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 32,
+      "path": "Scale/SLOTS/gia vi hong 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [135.5,181.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_hong", "guid": "22db36028715da549abe657816d85c23", "ppu": 100, "nativeSize": [57,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4260, "layerValue": 0, "bounds": [53.49998,69.99993,81.99998,111.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/gia vi hong 2/gia vi hong_shadow 2",
+      "parentPath": "Scale/SLOTS/gia vi hong 2",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_hong_shadow", "guid": "9621770abeba9cf42ba18952e0f459f1", "ppu": 100, "nativeSize": [57,83], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4270, "layerValue": 0, "bounds": [53.49998,67.99998,81.99998,109.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 33,
+      "path": "Scale/SLOTS/gia vi do",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [93.49995,167.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_do", "guid": "2c23747815d1d0d46bb447624e86aa16", "ppu": 100, "nativeSize": [65,77], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4240, "layerValue": 0, "bounds": [30.49997,64.49996,62.99998,103], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/gia vi do/gia vi do_shadow",
+      "parentPath": "Scale/SLOTS/gia vi do",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_vi_do_shadow", "guid": "315661aa6e5b3304f8d3607784262c14", "ppu": 100, "nativeSize": [65,77], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4250, "layerValue": 0, "bounds": [30.49997,62.49992,62.99998,100.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 34,
+      "path": "Scale/SLOTS/am tra",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-25.0001,47.49985,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "am_tra", "guid": "edd7bc0961175cb419f820082ec2a965", "ppu": 100, "nativeSize": [140,113], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4210, "layerValue": 0, "bounds": [-47.50005,-4.50008,22.49995,51.99993], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/am tra/am tra_shadow",
+      "parentPath": "Scale/SLOTS/am tra",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "am_tra_shadow", "guid": "c3f23007543a12f40b92aeb1568c1cc2", "ppu": 100, "nativeSize": [140,113], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4220, "layerValue": 0, "bounds": [-47.50005,-6.50003,22.49995,49.99997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 35,
+      "path": "Scale/SLOTS/tach tra",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-43.50004,-6.50005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tach_tra", "guid": "35c263318985f8a4da78d2b404f41152", "ppu": 100, "nativeSize": [77,75], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4190, "layerValue": 0, "bounds": [-41.00002,-22.00003,-2.50002,15.49997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tach tra/tach tra_shadow",
+      "parentPath": "Scale/SLOTS/tach tra",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tach_tra_shadow", "guid": "32bf0caf92d2097499d16f28f0e2f0a0", "ppu": 100, "nativeSize": [77,75], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4200, "layerValue": 0, "bounds": [-41.00002,-24.00007,-2.50002,13.49993], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 36,
+      "path": "Scale/SLOTS/tur ddoof",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-215.0001,-196.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tur_ddoof", "guid": "471b539e377600a49842c3325374400b", "ppu": 100, "nativeSize": [284,634], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4120, "layerValue": 0, "bounds": [-178.5,-256.5001,-36.50003,60.49995], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tur ddoof/tur ddoof cut 1",
+      "parentPath": "Scale/SLOTS/tur ddoof",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tur_ddoof_cut_1", "guid": "dff0ce1d015aa794f98f4f3e1bf99577", "ppu": 100, "nativeSize": [284,634], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4010, "layerValue": 0, "bounds": [-178.5,-256.5001,-36.50003,60.49995], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/tur ddoof/tur ddoof cut 2",
+      "parentPath": "Scale/SLOTS/tur ddoof",
+      "active": true,
+      "pos": [59.00002,59.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tur_ddoof_cut_2", "guid": "17d94e09f334bcf4a979e6fbc49b7489", "ppu": 100, "nativeSize": [94,108], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4060, "layerValue": 0, "bounds": [-101.5,-95.50004,-54.50002,-41.50004], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/tur ddoof/tur ddoof cut 3",
+      "parentPath": "Scale/SLOTS/tur ddoof",
+      "active": true,
+      "pos": [60.49995,-75,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tur_ddoof_cut_3", "guid": "5bbb2d0078d05584f9c02e6399ebbcdb", "ppu": 100, "nativeSize": [103,128], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4090, "layerValue": 0, "bounds": [-103,-167.5,-51.50005,-103.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 3,
+      "path": "Scale/SLOTS/tur ddoof/tur ddoof_shadow",
+      "parentPath": "Scale/SLOTS/tur ddoof",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tur_ddoof_shadow", "guid": "00c47e49f80976648af5291981ff8389", "ppu": 100, "nativeSize": [284,634], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4130, "layerValue": 0, "bounds": [-178.5,-258.5,-36.50003,58.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 37,
+      "path": "Scale/SLOTS/hom do",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-216.5001,-354.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "hom_do", "guid": "c704e1c5f81ac9140ae36d361af7ae81", "ppu": 100, "nativeSize": [231,210], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4100, "layerValue": 0, "bounds": [-166,-229.5001,-50.50005,-124.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/hom do/hom do_shadow",
+      "parentPath": "Scale/SLOTS/hom do",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "hom_do_shadow", "guid": "6d49d813ca3e857439275dc4759d102a", "ppu": 100, "nativeSize": [231,210], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4110, "layerValue": 0, "bounds": [-166,-231.5001,-50.50005,-126.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 38,
+      "path": "Scale/SLOTS/radio",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-179.5001,-205.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "radio", "guid": "26e884d50a209a94b82e18cf01894306", "ppu": 100, "nativeSize": [141,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4070, "layerValue": 0, "bounds": [-125,-143.5,-54.50005,-62.00001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/radio/radio_shadow",
+      "parentPath": "Scale/SLOTS/radio",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "radio_shadow", "guid": "acb6f0bba46a53e499adf90fd863d7f4", "ppu": 100, "nativeSize": [141,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4080, "layerValue": 0, "bounds": [-125,-145.5001,-54.50005,-64.00006], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 39,
+      "path": "Scale/SLOTS/tranh 3",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-183.5001,-77.50015,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_3", "guid": "fcbf53eefb3630448b08f9ef5a2408ce", "ppu": 100, "nativeSize": [95,123], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4040, "layerValue": 0, "bounds": [-115.5,-69.50008,-68.00005,-8.00008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tranh 3/tranh 3_shadow",
+      "parentPath": "Scale/SLOTS/tranh 3",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_3_shadow", "guid": "6066cfe09050de044837cdc1fc0e1b46", "ppu": 100, "nativeSize": [95,123], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4050, "layerValue": 0, "bounds": [-115.5,-71.50003,-68.00005,-10.00003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 40,
+      "path": "Scale/SLOTS/tranh 4",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-204.0001,-122.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_4", "guid": "96aea462be7de4846bb0dde146da7497", "ppu": 100, "nativeSize": [80,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4020, "layerValue": 0, "bounds": [-122.0001,-85.00006,-82.00005,-37.00006], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tranh 4/tranh 4_shadow",
+      "parentPath": "Scale/SLOTS/tranh 4",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_4_shadow", "guid": "e540996a9a392f44db0eb54105e40500", "ppu": 100, "nativeSize": [80,96], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4030, "layerValue": 0, "bounds": [-122.0001,-87.00002,-82.00005,-39.00001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 41,
+      "path": "Scale/SLOTS/chau cay",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-214.5,111.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_cay", "guid": "1e64ad18eec9f6a4bb7426e396a59363", "ppu": 100, "nativeSize": [233,222], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3990, "layerValue": 0, "bounds": [-165.5,0.49995,-49.00002,111.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chau cay/chau cay_shadow",
+      "parentPath": "Scale/SLOTS/chau cay",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_cay_shadow", "guid": "76333ec001c3bd7438b3773c51b7a373", "ppu": 100, "nativeSize": [233,222], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -4000, "layerValue": 0, "bounds": [-165.5,-1.50001,-49.00002,109.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 42,
+      "path": "Scale/SLOTS/guong",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-537.5001,-95.00008,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "guong", "guid": "e84419c75dde37c43aab1e1d737eff0e", "ppu": 100, "nativeSize": [287,364], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3980, "layerValue": 0, "bounds": [-340.5,-138.5,-197,43.49997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 43,
+      "path": "Scale/SLOTS/gia treo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-448.5001,-70.00008,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_treo", "guid": "19d89ec2195361749960f31f69de8b2b", "ppu": 100, "nativeSize": [169,300], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3970, "layerValue": 0, "bounds": [-266.5,-110,-182,39.99996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/gia treo/gia treo cut 1",
+      "parentPath": "Scale/SLOTS/gia treo",
+      "active": true,
+      "pos": [-24.49999,43.49995,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_treo_cut_1", "guid": "3bce399957a6f2b49bf0c5527c6d5e6c", "ppu": 100, "nativeSize": [52,37], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3930, "layerValue": 0, "bounds": [-249.5,-22.50006,-223.5,-4.00007], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/gia treo/gia treo cut 2",
+      "parentPath": "Scale/SLOTS/gia treo",
+      "active": true,
+      "pos": [17.50002,63.50002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "gia_treo_cut_2", "guid": "e99d8a01faf40674dafe0cde4cf29171", "ppu": 100, "nativeSize": [52,37], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3950, "layerValue": 0, "bounds": [-228.5,-12.50003,-202.5,5.99997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 44,
+      "path": "Scale/SLOTS/bag",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-409.5,-56.50005,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "bag", "guid": "8b06411ef0d54f149882a3b70aeb33a0", "ppu": 100, "nativeSize": [103,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3960, "layerValue": 0, "bounds": [-230.5,-64.50003,-179,7.99997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 45,
+      "path": "Scale/SLOTS/odu",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-471.0001,-80.00011,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "odu", "guid": "f3d385d7de9d51c4cb005861038c85ec", "ppu": 100, "nativeSize": [56,158], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3940, "layerValue": 0, "bounds": [-249.5001,-79.50005,-221.5,-0.50006], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 46,
+      "path": "Scale/SLOTS/tu giay",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-464.5001,-457.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_giay", "guid": "0d2181562b10c8a49a89db499f12a311", "ppu": 100, "nativeSize": [421,397], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3910, "layerValue": 0, "bounds": [-337.5,-328,-127,-129.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu giay/tu giay cut 1",
+      "parentPath": "Scale/SLOTS/tu giay",
+      "active": true,
+      "pos": [0,0,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_giay_cut_1", "guid": "1b391764d19da0a4e9577392e2deb33a", "ppu": 100, "nativeSize": [421,397], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3810, "layerValue": 0, "bounds": [-337.5,-328,-127,-129.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 1,
+      "path": "Scale/SLOTS/tu giay/tu giay cut 2",
+      "parentPath": "Scale/SLOTS/tu giay",
+      "active": true,
+      "pos": [51.99995,-18.00003,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_giay_cut_2", "guid": "525560032b8fa714c94bd18fa5ff03e6", "ppu": 100, "nativeSize": [241,161], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3850, "layerValue": 0, "bounds": [-266.5,-278,-146,-197.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 2,
+      "path": "Scale/SLOTS/tu giay/tu giay_shadow",
+      "parentPath": "Scale/SLOTS/tu giay",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_giay_shadow", "guid": "9a32aafa9ecfeac4986d8e8da0ff623f", "ppu": 100, "nativeSize": [421,397], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3920, "layerValue": 0, "bounds": [-337.5,-330,-127,-131.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 47,
+      "path": "Scale/SLOTS/giaynam",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-372.5,-487.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giaynam", "guid": "cb7487e8dfe9fdd4aa9e6efc72ce771a", "ppu": 100, "nativeSize": [179,114], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3890, "layerValue": 0, "bounds": [-231,-272.0001,-141.5,-215], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/giaynam/giaynam_shadow",
+      "parentPath": "Scale/SLOTS/giaynam",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giaynam_shadow", "guid": "d654f9769ec075c4b923fdd6e5a1dba1", "ppu": 100, "nativeSize": [179,114], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3900, "layerValue": 0, "bounds": [-231,-274.0001,-141.5,-217], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 48,
+      "path": "Scale/SLOTS/giaynu",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-489,-527.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giaynu", "guid": "fba0bef76d0f70246812360ca52c505f", "ppu": 100, "nativeSize": [162,144], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3870, "layerValue": 0, "bounds": [-285,-299.5,-204,-227.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/giaynu/giaynu_shadow",
+      "parentPath": "Scale/SLOTS/giaynu",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giaynu_shadow", "guid": "ab6806d0a185e50479fbd9dcffbe8f09", "ppu": 100, "nativeSize": [162,144], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3880, "layerValue": 0, "bounds": [-285,-301.5,-204,-229.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 49,
+      "path": "Scale/SLOTS/dep ngu 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-370.5001,-415.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dep_ngu_2", "guid": "ca594c278e56a1045a95a961442c7d04", "ppu": 100, "nativeSize": [171,102], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3840, "layerValue": 0, "bounds": [-228,-233,-142.5,-182], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/dep ngu 2/dep ngu 2_shadow",
+      "parentPath": "Scale/SLOTS/dep ngu 2",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dep_ngu_2_shadow", "guid": "a506d7df064d62e46ae9bf8768eb4d54", "ppu": 100, "nativeSize": [171,102], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3860, "layerValue": 0, "bounds": [-228,-235,-142.5,-184], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 50,
+      "path": "Scale/SLOTS/dep ngu",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-492.5,-461.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dep_ngu", "guid": "d45578f302e400f4ba3eddfb59c0a0a8", "ppu": 100, "nativeSize": [177,117], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3820, "layerValue": 0, "bounds": [-290.5,-260,-202,-201.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/dep ngu/dep ngu_shadow",
+      "parentPath": "Scale/SLOTS/dep ngu",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dep_ngu_shadow", "guid": "921e5573655802d4cac2553ce46dbdd2", "ppu": 100, "nativeSize": [177,117], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3830, "layerValue": 0, "bounds": [-290.5,-262,-202,-203.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 51,
+      "path": "Scale/SLOTS/balo",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-381,-259,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "balo", "guid": "a73706f5db59a2f45ab4b9c0c2fa1ac5", "ppu": 100, "nativeSize": [222,234], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3790, "layerValue": 0, "bounds": [-246,-188,-135,-71.00001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/balo/balo_shadow",
+      "parentPath": "Scale/SLOTS/balo",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "balo_shadow", "guid": "0a267b25d80e8084c936d744a4888ef6", "ppu": 100, "nativeSize": [222,234], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3800, "layerValue": 0, "bounds": [-246,-190.0001,-135,-73.00005], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 52,
+      "path": "Scale/SLOTS/tui xach",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-560.5001,-355.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tui_xach", "guid": "53787dcfef3a29d47b080abbee5ecd88", "ppu": 100, "nativeSize": [215,167], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3770, "layerValue": 0, "bounds": [-334,-219.5,-226.5,-136], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tui xach/tui xach_shadow",
+      "parentPath": "Scale/SLOTS/tui xach",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tui_xach_shadow", "guid": "86fc6ec7a4daf92409f363fee1f70554", "ppu": 100, "nativeSize": [215,167], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3780, "layerValue": 0, "bounds": [-334,-221.5,-226.5,-138], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 53,
+      "path": "Scale/SLOTS/tuyong o",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-280,-398.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuyong_o", "guid": "45e181e20c34c5a4f8b9aa201bab862e", "ppu": 100, "nativeSize": [372,760], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3760, "layerValue": 0, "bounds": [-233,-389,-47.00001,-9.00003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 54,
+      "path": "Scale/SLOTS/tuong 3",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-614.5001,-410.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuong_3", "guid": "df37655ae21eb4940b87020718f803e2", "ppu": 100, "nativeSize": [377,807], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3740, "layerValue": 0, "bounds": [-401.5,-407,-213,-3.50003], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 55,
+      "path": "Scale/SLOTS/cua",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-634.5,-458.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cua", "guid": "e206f196691d3204c894788a55529b6d", "ppu": 100, "nativeSize": [271,695], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3730, "layerValue": 0, "bounds": [-385,-403.0001,-249.5,-55.50005], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 56,
+      "path": "Scale/SLOTS/den 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-843.5001,-177.5002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "den_1", "guid": "8ea92d8fb4316a641910cef7b802e12b", "ppu": 100, "nativeSize": [325,325], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3720, "layerValue": 0, "bounds": [-503,-170.0001,-340.5,-7.50008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 57,
+      "path": "Scale/SLOTS/so nha",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-883,-351.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "so_nha", "guid": "b4801df5774c4da43885f2aad5db6647", "ppu": 100, "nativeSize": [138,159], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3710, "layerValue": 0, "bounds": [-476,-215.5,-407,-136], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 58,
+      "path": "Scale/SLOTS/da trc cua",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-741.0001,-793,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "da_trc_cua", "guid": "4ca11e24c64923546aefbdcbfcbc44fc", "ppu": 100, "nativeSize": [382,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3690, "layerValue": 0, "bounds": [-466,-444.5,-275,-348.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/da trc cua/da trc cua_shadow",
+      "parentPath": "Scale/SLOTS/da trc cua",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "da_trc_cua_shadow", "guid": "c93ac6e471e668e4bb44de23dbdf1ce5", "ppu": 100, "nativeSize": [382,192], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3700, "layerValue": 0, "bounds": [-466,-446.5,-275,-350.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 59,
+      "path": "Scale/SLOTS/cay",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-864.5001,-580.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cay", "guid": "e33b75456948ea74fb321ff2e0f7800f", "ppu": 100, "nativeSize": [239,309], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3670, "layerValue": 0, "bounds": [-492,-367.5,-372.5,-213], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/cay/cay_shadow",
+      "parentPath": "Scale/SLOTS/cay",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cay_shadow", "guid": "61566d1c54e200a41b77be2cb65a9c39", "ppu": 100, "nativeSize": [239,309], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3680, "layerValue": 0, "bounds": [-492,-369.5,-372.5,-215], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 60,
+      "path": "Scale/SLOTS/tuong 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [591.5,-314.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuong_2", "guid": "4579c410c4e82b34098be8171887be5d", "ppu": 100, "nativeSize": [755,999], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3580, "layerValue": 0, "bounds": [107,-407,484.5,92.49997], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 61,
+      "path": "Scale/SLOTS/tranh tron",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [570,-169.5002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_tron", "guid": "74f00626eb5a59d45bbed613d2d1ae5d", "ppu": 100, "nativeSize": [134,181], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3570, "layerValue": 0, "bounds": [251.5,-130.0001,318.5,-39.50008], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 62,
+      "path": "Scale/SLOTS/tranh vuong nho",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [331.9999,-528.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_vuong_nho", "guid": "7c5459d0508cfc74383de2ec6d272f6a", "ppu": 100, "nativeSize": [112,193], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3560, "layerValue": 0, "bounds": [137.9999,-312.5001,193.9999,-216], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 63,
+      "path": "Scale/SLOTS/tranh vuong",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [388.9998,-272.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_vuong", "guid": "3524ba8b71f496f4c8fa007c4a5355c6", "ppu": 100, "nativeSize": [160,300], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3550, "layerValue": 0, "bounds": [154.4999,-211.0001,234.4999,-61.00006], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 64,
+      "path": "Scale/SLOTS/thang",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [717.4998,-373.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "thang", "guid": "fe73aac3c46f46e41809d265c454d395", "ppu": 100, "nativeSize": [921,1069], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3530, "layerValue": 0, "bounds": [128.4999,-454,588.9999,80.49996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/thang/thang_shadow",
+      "parentPath": "Scale/SLOTS/thang",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "thang_shadow", "guid": "ea223b9778c194b42a541eeb353f796b", "ppu": 100, "nativeSize": [921,1069], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3540, "layerValue": 0, "bounds": [128.4999,-456,588.9999,78.49996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 65,
+      "path": "Scale/SLOTS/kinh cau thang",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [810.4999,-243.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_cau_thang", "guid": "675cc27477def054cb9afd8e3675c3a5", "ppu": 100, "nativeSize": [753,1189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3470, "layerValue": 0, "bounds": [216.9999,-419.0001,593.4999,175.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 66,
+      "path": "Scale/SLOTS/lan can kinh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-550.5,-761.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lan_can_kinh", "guid": "669b063e97853064abda3058d82e1b4b", "ppu": 100, "nativeSize": [313,360], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2980, "layerValue": 0, "bounds": [-353.5,-470.5,-197,-290.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/lan can kinh/lan can kinh_shadow",
+      "parentPath": "Scale/SLOTS/lan can kinh",
+      "active": true,
+      "pos": [0,-103.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lan_can_kinh_shadow", "guid": "322663188cba14f45b31cf9cb730195c", "ppu": 100, "nativeSize": [311,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2990, "layerValue": 0, "bounds": [-353,-473,-197.5,-391.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 67,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-509,-866.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa", "guid": "bf7f3b1b34f586d4c976a09c5ddea96b", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2960, "layerValue": 0, "bounds": [-296,-480.5,-213,-386], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 1/ghe ke chau hpoa_shadow 1",
+      "parentPath": "Scale/SLOTS/ghe ke chau hpoa 1",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa_shadow", "guid": "63410a5af560019448efcbaf7ba05569", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2970, "layerValue": 0, "bounds": [-296,-483,-213,-388.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 68,
+      "path": "Scale/SLOTS/chau hoa 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-497.5,-694.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa", "guid": "7e50b46d101488e46bcc4a19ddf0763d", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2940, "layerValue": 0, "bounds": [-301,-417,-196.5,-277], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chau hoa 1/chau hoa_shadow 1",
+      "parentPath": "Scale/SLOTS/chau hoa 1",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa_shadow", "guid": "b3d2bb7e0834ff447a043d602d525fcb", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2950, "layerValue": 0, "bounds": [-301,-419.5,-196.5,-279.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 69,
+      "path": "Scale/SLOTS/ghe soffa don 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-219.5001,-809,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_soffa_don_1", "guid": "3b86bf83644a8a540bcf5e52659d43e8", "ppu": 100, "nativeSize": [429,414], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2920, "layerValue": 0, "bounds": [-217,-508,-2.50003,-301], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe soffa don 1/ghe soffa don 1_shadow",
+      "parentPath": "Scale/SLOTS/ghe soffa don 1",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_soffa_don_1_shadow", "guid": "7b13c7af350af0d419edd3c2c05f249e", "ppu": 100, "nativeSize": [429,414], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2930, "layerValue": 0, "bounds": [-217,-510.5,-2.50003,-303.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 70,
+      "path": "Scale/SLOTS/goi sofa don 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-237.0001,-753.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_sofa_don_1", "guid": "e8fc96231c180b241b42d7691ea590c6", "ppu": 100, "nativeSize": [210,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2900, "layerValue": 0, "bounds": [-171,-414.5001,-66.00005,-339], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/goi sofa don 1/goi sofa don 1_shadow",
+      "parentPath": "Scale/SLOTS/goi sofa don 1",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_sofa_don_1_shadow", "guid": "1dd954dab36d70d4f8278ba09bff592c", "ppu": 100, "nativeSize": [210,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2910, "layerValue": 0, "bounds": [-171,-417.0001,-66.00005,-341.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 71,
+      "path": "Scale/SLOTS/ghe soffa don 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [277.4999,-828.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_soffa_don_2", "guid": "3695b019762e2cc488c9b1b524549905", "ppu": 100, "nativeSize": [429,414], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2880, "layerValue": 0, "bounds": [31.49994,-517.5,245.9999,-310.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe soffa don 2/ghe soffa don 2_shadow",
+      "parentPath": "Scale/SLOTS/ghe soffa don 2",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_soffa_don_2_shadow", "guid": "68e88ce1e334f074492cb1e3a08166f5", "ppu": 100, "nativeSize": [429,414], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2890, "layerValue": 0, "bounds": [31.49994,-519.5,245.9999,-312.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 72,
+      "path": "Scale/SLOTS/goi sofa don 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [292.9999,-774.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_sofa_don_2", "guid": "5101b7c3be97ba84896eb09c35b7b12f", "ppu": 100, "nativeSize": [210,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2860, "layerValue": 0, "bounds": [93.99997,-425.0001,199,-349.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/goi sofa don 2/goi sofa don 2_shadow",
+      "parentPath": "Scale/SLOTS/goi sofa don 2",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_sofa_don_2_shadow", "guid": "29afb45c5929ca546ae664aca751d692", "ppu": 100, "nativeSize": [210,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2870, "layerValue": 0, "bounds": [93.99997,-427.0001,199,-351.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 73,
+      "path": "Scale/SLOTS/abn tron",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [20.4999,-983.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "abn_tron", "guid": "8d9582af566854b41b64da5c5baba83b", "ppu": 100, "nativeSize": [377,339], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2840, "layerValue": 0, "bounds": [-84.00005,-576.5,104.4999,-407], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/abn tron/abn tron_shadow",
+      "parentPath": "Scale/SLOTS/abn tron",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "abn_tron_shadow", "guid": "a9fef9dde89f4d24a95e86b52524c154", "ppu": 100, "nativeSize": [377,339], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2850, "layerValue": 0, "bounds": [-84.00005,-578.5001,104.4999,-409.0001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 74,
+      "path": "Scale/SLOTS/ly 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [55.49994,-820.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly", "guid": "725c7b3d181bc694d87cbab777c42a1b", "ppu": 100, "nativeSize": [95,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2820, "layerValue": 0, "bounds": [3.99997,-446.5001,51.49997,-374.0001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ly 1/ly_shadow 1",
+      "parentPath": "Scale/SLOTS/ly 1",
+      "active": true,
+      "pos": [1.99995,-56.49996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_shadow", "guid": "4a458bed82658e74a87b7240395402b0", "ppu": 100, "nativeSize": [76,39], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2830, "layerValue": 0, "bounds": [9.74994,-448.25,47.74994,-428.75], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 75,
+      "path": "Scale/SLOTS/ly 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [96.49992,-876.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly", "guid": "725c7b3d181bc694d87cbab777c42a1b", "ppu": 100, "nativeSize": [95,145], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2800, "layerValue": 0, "bounds": [24.49996,-474.5,71.99996,-402], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ly 2/ly_shadow 2",
+      "parentPath": "Scale/SLOTS/ly 2",
+      "active": true,
+      "pos": [2.00005,-57.00006,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ly_shadow", "guid": "4a458bed82658e74a87b7240395402b0", "ppu": 100, "nativeSize": [76,39], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2810, "layerValue": 0, "bounds": [30.24998,-476.5,68.24998,-457.0001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 76,
+      "path": "Scale/SLOTS/chai ruoi",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-47.50004,-811.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chai_ruoi", "guid": "38c84cb5b57c202438ae177c7c0096da", "ppu": 100, "nativeSize": [101,281], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2780, "layerValue": 0, "bounds": [-49.00002,-476,1.49998,-335.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chai ruoi/chai ruoi_shadow",
+      "parentPath": "Scale/SLOTS/chai ruoi",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chai_ruoi_shadow", "guid": "e2c24a6b5f12d934f94572d5c30193fc", "ppu": 100, "nativeSize": [101,281], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2790, "layerValue": 0, "bounds": [-49.00002,-478,1.49998,-337.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 77,
+      "path": "Scale/SLOTS/tham",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [770,-888.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tham", "guid": "759b8d32ecd29c740a5878cccb76c29e", "ppu": 100, "nativeSize": [302,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2760, "layerValue": 0, "bounds": [309.5,-482,460.5,-406.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tham/tham_shadow",
+      "parentPath": "Scale/SLOTS/tham",
+      "active": true,
+      "pos": [0,-4,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tham_shadow", "guid": "74cdbe645b68e554da9d15f81462f9b0", "ppu": 100, "nativeSize": [302,151], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2770, "layerValue": 0, "bounds": [309.5,-484,460.5,-408.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 78,
+      "path": "Scale/SLOTS/tu canh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [416.5,-1035.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_canh", "guid": "b10c625d99f1f97478e6bdd23804bc8c", "ppu": 100, "nativeSize": [421,355], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2740, "layerValue": 0, "bounds": [103,-606.5,313.5,-429], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tu canh/tu canh_shadow",
+      "parentPath": "Scale/SLOTS/tu canh",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tu_canh_shadow", "guid": "e9b9f03444182504a8c57da7ed6a9685", "ppu": 100, "nativeSize": [421,355], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2750, "layerValue": 0, "bounds": [103,-609,313.5,-431.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 79,
+      "path": "Scale/SLOTS/chong sach",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [545.4999,-882.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_sach", "guid": "df248993b40accc4da29f677315d6c53", "ppu": 100, "nativeSize": [249,211], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2720, "layerValue": 0, "bounds": [210.5,-494.0001,334.9999,-388.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chong sach/chong sach_shadow",
+      "parentPath": "Scale/SLOTS/chong sach",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_sach_shadow", "guid": "66cd87d1748277d4c84cb6f3b6018a8d", "ppu": 100, "nativeSize": [249,211], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2730, "layerValue": 0, "bounds": [210.5,-496.5001,334.9999,-391.0001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 80,
+      "path": "Scale/SLOTS/coc 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [427.4999,-933.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "coc_2", "guid": "aadcfb1b842392c4fa4f3ced82ee8e77", "ppu": 100, "nativeSize": [105,117], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2700, "layerValue": 0, "bounds": [187.4999,-496.0001,239.9999,-437.5001], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/coc 2/coc 2_shadow",
+      "parentPath": "Scale/SLOTS/coc 2",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "coc_2_shadow", "guid": "0ef628ac7c4a9904194d617e1babeafd", "ppu": 100, "nativeSize": [105,117], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2710, "layerValue": 0, "bounds": [187.4999,-498.5,239.9999,-440], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 81,
+      "path": "Scale/SLOTS/coc 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [372.4999,-972,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "coc_1", "guid": "66dd525b12e297b47b24c20c485e621b", "ppu": 100, "nativeSize": [107,118], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2680, "layerValue": 0, "bounds": [159.5,-515.5,213,-456.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/coc 1/coc 1_shadow",
+      "parentPath": "Scale/SLOTS/coc 1",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "coc_1_shadow", "guid": "abd620a81a300cd4c8ce31c11e060d8d", "ppu": 100, "nativeSize": [107,118], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2690, "layerValue": 0, "bounds": [159.5,-518,213,-459], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 82,
+      "path": "Scale/SLOTS/lo hoa",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [294.4999,-920.0001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lo_hoa", "guid": "6c5aa084a6be287408cff7fe55fb2597", "ppu": 100, "nativeSize": [141,246], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2660, "layerValue": 0, "bounds": [111.9999,-521.5,182.4999,-398.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/lo hoa/lo hoa_shadow",
+      "parentPath": "Scale/SLOTS/lo hoa",
+      "active": true,
+      "pos": [0,-5.00002,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lo_hoa_shadow", "guid": "af59eedc4bf96cc43acc7333e82e9dde", "ppu": 100, "nativeSize": [141,246], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2670, "layerValue": 0, "bounds": [111.9999,-524.0001,182.4999,-401], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 83,
+      "path": "Scale/SLOTS/kinh 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [171,-988.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_2", "guid": "aebe288e4237a2e4ebd3fb8d258f52d0", "ppu": 100, "nativeSize": [1672,561], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2640, "layerValue": 0, "bounds": [-332.5,-634.5,503.5,-354], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/kinh 2/kinh 2_shadow",
+      "parentPath": "Scale/SLOTS/kinh 2",
+      "active": true,
+      "pos": [-4.50001,-106.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_2_shadow", "guid": "ca37d20ac0fb5c74e8dd85934371ca5c", "ppu": 100, "nativeSize": [1659,360], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2650, "layerValue": 0, "bounds": [-331.5,-637.5001,498,-457.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 84,
+      "path": "Scale/SLOTS/rem cua vafo bep",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [71.49992,-416.5001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "rem_cua_vafo_bep", "guid": "8220f3a4502a0494781ce01b96dc52ac", "ppu": 100, "nativeSize": [381,801], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3750, "layerValue": 0, "bounds": [-59.50004,-408.5001,131,-8.00004], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 85,
+      "path": "Scale/SLOTS/sàn 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [81.49995,218.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sàn_2", "guid": "c2be486038e9541439fc1474c43f31ba", "ppu": 100, "nativeSize": [1853,813], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3660, "layerValue": 0, "bounds": [-422.5,-94.00003,504,312.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 86,
+      "path": "Scale/SLOTS/tuong tang 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [271,797.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuong_tang_2", "guid": "4bdb3bac7c8346b468f517c6aa087e66", "ppu": 100, "nativeSize": [1472,1090], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3650, "layerValue": 0, "bounds": [-232.5,126.5,503.5,671.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tuong tang 2/tuong tang 2 cut",
+      "parentPath": "Scale/SLOTS/tuong tang 2",
+      "active": true,
+      "pos": [-298.5001,2.49996,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tuong_tang_2_cut", "guid": "91de2ed32d797774da8433fb2b7152b1", "ppu": 100, "nativeSize": [875,1085], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3260, "layerValue": 0, "bounds": [-232.5,129,205,671.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 87,
+      "path": "Scale/SLOTS/vai",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [463.4999,953.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "vai", "guid": "83acccc9164930948aae65603ff24b23", "ppu": 100, "nativeSize": [315,347], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3640, "layerValue": 0, "bounds": [153,390,310.4999,563.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 88,
+      "path": "Scale/SLOTS/van",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [804.9998,684.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "van", "guid": "04ff84a5a6204734b8e794c703f49a8f", "ppu": 100, "nativeSize": [322,885], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3620, "layerValue": 0, "bounds": [321.9999,121,482.9999,563.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/van/van_shadow",
+      "parentPath": "Scale/SLOTS/van",
+      "active": true,
+      "pos": [0,-5.00011,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "van_shadow", "guid": "d0924b2b577dcfe44b602a177ec5fa8a", "ppu": 100, "nativeSize": [322,885], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3630, "layerValue": 0, "bounds": [321.9999,118.4999,482.9999,560.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 89,
+      "path": "Scale/SLOTS/dong ho",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [808.5,866.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "dong_ho", "guid": "4a4121c93bf824d4bb4be0043b217939", "ppu": 100, "nativeSize": [161,206], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3610, "layerValue": 0, "bounds": [364,381.9999,444.5,484.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 90,
+      "path": "Scale/SLOTS/lan can kinh tang 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-631.5001,277.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lan_can_kinh_tang_2", "guid": "c43bb0c09712cb044a01143527672e34", "ppu": 100, "nativeSize": [425,406], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3590, "layerValue": 0, "bounds": [-422,37.49994,-209.5,240.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/lan can kinh tang 2/lan can kinh tang 2_shadow",
+      "parentPath": "Scale/SLOTS/lan can kinh tang 2",
+      "active": true,
+      "pos": [0,-100,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "lan_can_kinh_tang_2_shadow", "guid": "b89031fb663ddac4f981ed204bd8e4b9", "ppu": 100, "nativeSize": [423,214], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3600, "layerValue": 0, "bounds": [-421.5,35.49994,-210,142.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 91,
+      "path": "Scale/SLOTS/kinh sau cau thang",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [1086.5,263.4998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_sau_cau_thang", "guid": "6cee8ec2507ba3142a18126e5ae890f5", "ppu": 100, "nativeSize": [207,333], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3520, "layerValue": 0, "bounds": [491.4999,48.49992,594.9999,214.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 92,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [1059,120.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa", "guid": "bf7f3b1b34f586d4c976a09c5ddea96b", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3500, "layerValue": 0, "bounds": [488,13,570.9999,107.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 2/ghe ke chau hpoa_shadow 2",
+      "parentPath": "Scale/SLOTS/ghe ke chau hpoa 2",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa_shadow", "guid": "63410a5af560019448efcbaf7ba05569", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3510, "layerValue": 0, "bounds": [488,10.99995,570.9999,105.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 93,
+      "path": "Scale/SLOTS/chau hoa 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [1047.5,292.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa", "guid": "7e50b46d101488e46bcc4a19ddf0763d", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3480, "layerValue": 0, "bounds": [471.5,76.49992,576,216.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chau hoa 2/chau hoa_shadow 2",
+      "parentPath": "Scale/SLOTS/chau hoa 2",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa_shadow", "guid": "b3d2bb7e0834ff447a043d602d525fcb", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3490, "layerValue": 0, "bounds": [471.5,74.49997,576,214.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 94,
+      "path": "Scale/SLOTS/tham long",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [286,253.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tham_long", "guid": "79137c86bbbf4354eac0178561a302b6", "ppu": 100, "nativeSize": [844,419], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3450, "layerValue": 0, "bounds": [-68.00001,21.99999,354,231.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tham long/tham long_shadow",
+      "parentPath": "Scale/SLOTS/tham long",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tham_long_shadow", "guid": "0618eb4e38371034195ea7777818fd9c", "ppu": 100, "nativeSize": [844,419], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3460, "layerValue": 0, "bounds": [-68.00001,19.99994,354,229.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 95,
+      "path": "Scale/SLOTS/giuong",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [192.9999,495.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giuong", "guid": "77c871e351af52b418b4bd86e8419d50", "ppu": 100, "nativeSize": [878,664], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3430, "layerValue": 0, "bounds": [-123,81.99995,316,413.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/giuong/giuong_shadow",
+      "parentPath": "Scale/SLOTS/giuong",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "giuong_shadow", "guid": "51a1981c1bd83044786b9cb33165c4a5", "ppu": 100, "nativeSize": [878,664], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3440, "layerValue": 0, "bounds": [-123,80.00001,316,412], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 96,
+      "path": "Scale/SLOTS/nem",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [179,492.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "nem", "guid": "2987c8ca15b8459498557e15834427b4", "ppu": 100, "nativeSize": [762,408], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3410, "layerValue": 0, "bounds": [-101,144.4999,280,348.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/nem/nem _shadow",
+      "parentPath": "Scale/SLOTS/nem",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "nem__shadow", "guid": "33a94152f839b764cb375a56dcd9ea55", "ppu": 100, "nativeSize": [762,408], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3420, "layerValue": 0, "bounds": [-101,142.5,280,346.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 97,
+      "path": "Scale/SLOTS/goi 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [277.4999,675.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_1", "guid": "047668b877ca5c245b8b1424228c3fe5", "ppu": 100, "nativeSize": [259,212], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3390, "layerValue": 0, "bounds": [73.99994,284.9999,203.4999,390.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/goi 1/goi 1_shadow",
+      "parentPath": "Scale/SLOTS/goi 1",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_1_shadow", "guid": "37b5c8bde3afd6f4aab0e5bbbc6b0af3", "ppu": 100, "nativeSize": [259,212], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3400, "layerValue": 0, "bounds": [73.99994,283,203.4999,389], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 98,
+      "path": "Scale/SLOTS/goi 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [449.5,593.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_2", "guid": "996162176dc7d5f40b941c5b5d072670", "ppu": 100, "nativeSize": [259,217], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3370, "layerValue": 0, "bounds": [160,242.5,289.5,351], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/goi 2/goi 2_shadow",
+      "parentPath": "Scale/SLOTS/goi 2",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "goi_2_shadow", "guid": "d7424b734bf313b4c8d6de7d4154acbd", "ppu": 100, "nativeSize": [259,217], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3380, "layerValue": 0, "bounds": [160,240.4999,289.5,348.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 99,
+      "path": "Scale/SLOTS/chan",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [145,455.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chan", "guid": "bf6cce672cb78e64b817461b1081bb3a", "ppu": 100, "nativeSize": [690,432], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3350, "layerValue": 0, "bounds": [-100,120,245,336], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chan/chan_shadow",
+      "parentPath": "Scale/SLOTS/chan",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chan_shadow", "guid": "4abeaa51c78c5a248a9741a12b657d20", "ppu": 100, "nativeSize": [690,432], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3360, "layerValue": 0, "bounds": [-100,117.9999,245,333.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 100,
+      "path": "Scale/SLOTS/ke tu nho",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [672.9999,398.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ke_tu_nho", "guid": "1743fda90dc0f4942866b4fe4765a981", "ppu": 100, "nativeSize": [306,297], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3330, "layerValue": 0, "bounds": [259.9999,124.9999,412.9999,273.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ke tu nho/ke tu nho_shadow",
+      "parentPath": "Scale/SLOTS/ke tu nho",
+      "active": true,
+      "pos": [0,-4.50001,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ke_tu_nho_shadow", "guid": "6ec72b3e1a4ea874ab6e1bebb364b1d9", "ppu": 100, "nativeSize": [306,298], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3340, "layerValue": 0, "bounds": [259.9999,122.4999,412.9999,271.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 101,
+      "path": "Scale/SLOTS/binh hoa tim",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [710.4999,599,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "binh_hoa_tim", "guid": "e17447d3bb860d544b69541ce3d38b8e", "ppu": 100, "nativeSize": [227,304], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3310, "layerValue": 0, "bounds": [298.4999,223.5,411.9999,375.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/binh hoa tim/binh hoa tim_shadow",
+      "parentPath": "Scale/SLOTS/binh hoa tim",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "binh_hoa_tim_shadow", "guid": "d28cff32e33b6c04dbca8ef25fc14fd4", "ppu": 100, "nativeSize": [227,304], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3320, "layerValue": 0, "bounds": [298.4999,221.4999,411.9999,373.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 102,
+      "path": "Scale/SLOTS/tranh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [638.9998,496.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh", "guid": "1391d8759c4250a4ab5a9db604686b39", "ppu": 100, "nativeSize": [148,178], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3290, "layerValue": 0, "bounds": [282.4999,204,356.4999,293], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/tranh/tranh_shadow",
+      "parentPath": "Scale/SLOTS/tranh",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "tranh_shadow", "guid": "3190eb27b951f8c4bb8881c4ba6ccaf7", "ppu": 100, "nativeSize": [148,178], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3300, "layerValue": 0, "bounds": [282.4999,201.9999,356.4999,290.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 103,
+      "path": "Scale/SLOTS/ocua",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-66.50009,873.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ocua", "guid": "310ddeebec8d96d40ba7752064d7977d", "ppu": 100, "nativeSize": [409,553], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3280, "layerValue": 0, "bounds": [-135.5,298.4999,68.99995,574.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 104,
+      "path": "Scale/SLOTS/cua so lon",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-161.0001,912.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "cua_so_lon", "guid": "56e4140940fcd83498a4a3efdaf34c68", "ppu": 100, "nativeSize": [430,564], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3270, "layerValue": 0, "bounds": [-188,315.5,26.99997,597.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 105,
+      "path": "Scale/SLOTS/chau cay xanh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [11.49998,833,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_cay_xanh", "guid": "da77ff0ae4a24fb409bc3de72e464f31", "ppu": 100, "nativeSize": [169,206], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3240, "layerValue": 0, "bounds": [-36.50001,365,47.99999,468], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chau cay xanh/chau cay xanh_shadow",
+      "parentPath": "Scale/SLOTS/chau cay xanh",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_cay_xanh_shadow", "guid": "01d5ec8847c894e4b88f0cacd062437d", "ppu": 100, "nativeSize": [169,206], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3250, "layerValue": 0, "bounds": [-36.50001,363,47.99999,465.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 106,
+      "path": "Scale/SLOTS/sach",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-90.00006,762.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach", "guid": "27c4ee513463cfd4bb7f7960a5fa2638", "ppu": 100, "nativeSize": [158,153], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3220, "layerValue": 0, "bounds": [-84.50003,343,-5.50003,419.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/sach/sach_shadow",
+      "parentPath": "Scale/SLOTS/sach",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach_shadow", "guid": "87a22ba957184714daec9d14d2abf531", "ppu": 100, "nativeSize": [158,153], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3230, "layerValue": 0, "bounds": [-84.50003,341,-5.50003,417.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 107,
+      "path": "Scale/SLOTS/rem 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-59.50003,852.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "rem_2", "guid": "5e8a339f8fac2c442983ef6e56c04049", "ppu": 100, "nativeSize": [491,620], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3210, "layerValue": 0, "bounds": [-152.5,271.4999,92.99998,581.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 108,
+      "path": "Scale/SLOTS/thanh cua so",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-55.50003,1075.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "thanh_cua_so", "guid": "e45ac90ee0c4c5d44941148787a7cf1d", "ppu": 100, "nativeSize": [451,241], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3200, "layerValue": 0, "bounds": [-140.5,477.5,84.99999,597.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 109,
+      "path": "Scale/SLOTS/den",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-283.5001,557.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "den", "guid": "33a3c962660c5a54a92f3c6438655c45", "ppu": 100, "nativeSize": [651,731], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3180, "layerValue": 0, "bounds": [-304.5001,95.99995,20.99996,461.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/den/den_shadow",
+      "parentPath": "Scale/SLOTS/den",
+      "active": true,
+      "pos": [0,-3.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "den_shadow", "guid": "47e0ab88058954347bdd368f2ac35a20", "ppu": 100, "nativeSize": [651,731], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3190, "layerValue": 0, "bounds": [-304.5001,93.99999,20.99996,459.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 110,
+      "path": "Scale/SLOTS/ghe gác chan",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-169.5001,216,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_gác_chan", "guid": "f484a959282b28249bad60afc6b36811", "ppu": 100, "nativeSize": [205,184], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3160, "layerValue": 0, "bounds": [-136,61.99999,-33.50003,154], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe gác chan/ghe gác chan_shadow",
+      "parentPath": "Scale/SLOTS/ghe gác chan",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_gác_chan_shadow", "guid": "a5a5aa9a9a3bffe4a92a6bf620521b23", "ppu": 100, "nativeSize": [205,184], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3170, "layerValue": 0, "bounds": [-136,59.99994,-33.50003,152], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 111,
+      "path": "Scale/SLOTS/ca canh",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-171.0001,320.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ca_canh", "guid": "768bdde26f11b614cb06f87ad9db4d88", "ppu": 100, "nativeSize": [238,199], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3140, "layerValue": 0, "bounds": [-145,110.5,-26.00005,210], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ca canh/ca canh_shadow",
+      "parentPath": "Scale/SLOTS/ca canh",
+      "active": true,
+      "pos": [0,-4.00009,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ca_canh_shadow", "guid": "ce8dca2029dfa084da6e152a556c4ea4", "ppu": 100, "nativeSize": [238,199], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3150, "layerValue": 0, "bounds": [-145,108.5,-26.00005,207.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 112,
+      "path": "Scale/SLOTS/ghe",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-438,276.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe", "guid": "16634e41d74eed349b191e0621fcd37a", "ppu": 100, "nativeSize": [422,487], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3120, "layerValue": 0, "bounds": [-324.5,16.49997,-113.5,260], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe/ghe_shadow",
+      "parentPath": "Scale/SLOTS/ghe",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_shadow", "guid": "3018e347ff88ce54ca448262665f471a", "ppu": 100, "nativeSize": [422,489], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3130, "layerValue": 0, "bounds": [-324.5,13.50001,-113.5,258], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 113,
+      "path": "Scale/SLOTS/chong sach 2",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-412.5001,67.99984,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_sach_2", "guid": "a9f9d33efba063642a0b608cf7ff268e", "ppu": 100, "nativeSize": [265,224], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3100, "layerValue": 0, "bounds": [-272.5,-22.00008,-140,89.99992], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chong sach 2/chong sach 2_shadow",
+      "parentPath": "Scale/SLOTS/chong sach 2",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chong_sach_2_shadow", "guid": "630bb975ed0d7a542977a28aa0dd1745", "ppu": 100, "nativeSize": [265,224], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3110, "layerValue": 0, "bounds": [-272.5,-24.50004,-140,87.49996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 114,
+      "path": "Scale/SLOTS/sach tren ban hoc",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-404.5001,150.4999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach_tren_ban_hoc", "guid": "868b3a713fd88cc4f96b01808eac148b", "ppu": 100, "nativeSize": [283,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3080, "layerValue": 0, "bounds": [-273.0001,34.49996,-131.5001,116], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/sach tren ban hoc/sach tren ban hoc_shadow",
+      "parentPath": "Scale/SLOTS/sach tren ban hoc",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "sach_tren_ban_hoc_shadow", "guid": "83dd8089115f2c7428b62ba30f78c3ff", "ppu": 100, "nativeSize": [283,163], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3090, "layerValue": 0, "bounds": [-273.0001,32,-131.5001,113.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 115,
+      "path": "Scale/SLOTS/kinh tren sach",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-425.0001,184.9998,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_tren_sach", "guid": "52e41f1825b353244b8a68a4df195814", "ppu": 100, "nativeSize": [208,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3060, "layerValue": 0, "bounds": [-264.5001,61.49992,-160.5,123.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/kinh tren sach/kinh tren sach_shadow",
+      "parentPath": "Scale/SLOTS/kinh tren sach",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_tren_sach_shadow", "guid": "8efc6f339f18028469d01474539f5f7d", "ppu": 100, "nativeSize": [208,124], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3070, "layerValue": 0, "bounds": [-264.5001,58.99996,-160.5,121], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 116,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 3",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-666.0001,146.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa", "guid": "bf7f3b1b34f586d4c976a09c5ddea96b", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3040, "layerValue": 0, "bounds": [-374.5,26.00001,-291.5,120.5], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/ghe ke chau hpoa 3/ghe ke chau hpoa_shadow 3",
+      "parentPath": "Scale/SLOTS/ghe ke chau hpoa 3",
+      "active": true,
+      "pos": [0,-5.00011,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "ghe_ke_chau_hpoa_shadow", "guid": "63410a5af560019448efcbaf7ba05569", "ppu": 100, "nativeSize": [166,189], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3050, "layerValue": 0, "bounds": [-374.5,23.49995,-291.5,117.9999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 117,
+      "path": "Scale/SLOTS/chau hoa 3",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-654.5,318.9999,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa", "guid": "7e50b46d101488e46bcc4a19ddf0763d", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3020, "layerValue": 0, "bounds": [-379.5,89.49993,-275,229.4999], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/chau hoa 3/chau hoa_shadow 3",
+      "parentPath": "Scale/SLOTS/chau hoa 3",
+      "active": true,
+      "pos": [0,-4.99992,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "chau_hoa_shadow", "guid": "b3d2bb7e0834ff447a043d602d525fcb", "ppu": 100, "nativeSize": [209,280], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3030, "layerValue": 0, "bounds": [-379.5,86.99997,-275,227], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 118,
+      "path": "Scale/SLOTS/kinh 1",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [-91.00008,115,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_1", "guid": "391cc2814be1e5040862a3cbac23464f", "ppu": 100, "nativeSize": [1422,422], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3000, "layerValue": 0, "bounds": [-401,-48.00002,310,163], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 0,
+      "path": "Scale/SLOTS/kinh 1/kinh 1_shadow",
+      "parentPath": "Scale/SLOTS/kinh 1",
+      "active": true,
+      "pos": [-13.50002,-110,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "kinh_1_shadow", "guid": "d358e221124aac14783d57d6e3d7c947", "ppu": 100, "nativeSize": [1379,200], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -3010, "layerValue": 0, "bounds": [-397.0001,-47.50004,292.4999,52.49996], "flipX": false, "flipY": false }
+    },
+    {
+      "siblingIndex": 119,
+      "path": "Scale/SLOTS/mai nha",
+      "parentPath": "Scale/SLOTS",
+      "active": true,
+      "pos": [297.4999,1284.5,0],
+      "rot": [0,0,0],
+      "scale": [1,1,1],
+      "sprite": { "key": "mai_nha", "guid": "2b7ba5f29829fb94cb369a2dadfa8ae3", "ppu": 100, "nativeSize": [1203,655], "pivot": [0.5,0.5], "color": [1,1,1,1], "sortingOrder": -2630, "layerValue": 0, "bounds": [-152,478.4999,449.5,805.9999], "flipX": false, "flipY": false }
+    }
+  ],
+  "conflicts": [
+  ]
+}
