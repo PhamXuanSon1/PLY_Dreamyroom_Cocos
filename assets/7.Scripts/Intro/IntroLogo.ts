@@ -109,6 +109,16 @@ export class IntroLogo extends Component {
         // Cover the game on the very first rendered frame, like the splash did.
         this.SetLogosVisible(false);
         this.ShowBackground();
+        // ...và hiện LUÔN logo bay đúng chỗ/cỡ logo splash ngay frame đầu. Trước đây flyer chỉ được tạo
+        // trong Play() (start + chờ 1 frame) -> 1-2 frame chỉ có nền, logo splash tắt rồi mới hiện lại = nháy.
+        // Logo dọc / ngang dùng chung ảnh nên chưa cần biết logo nào đang bật (Play() sẽ chốt lại).
+        const logo = this.portraitLogo ?? this.landscapeLogo;
+        const sprite = logo?.getComponent(Sprite);
+        if (logo && sprite) {
+            this.PrepareFlyer(logo, sprite);
+            this.pop.s = this.matchSplash ? 1 : 0;
+            this.ApplyPop();
+        }
     }
 
     protected start(): void {
@@ -137,8 +147,23 @@ export class IntroLogo extends Component {
         this.playing = true;
         this.SetLogosVisible(false);
         this.ShowBackground();
-        this.DestroyFlyer();
-        this.flyer = this.CreateFlyer(logo, sprite);
+        // Dùng lại flyer đã hiện từ onLoad (không tạo lại -> không nháy)
+        this.PrepareFlyer(logo, sprite);
+        EventHandler.emitEvents(this.onIntroStart, this);
+
+        const popTime = this.matchSplash ? 0 : this.popInDuration;
+        this.pop.s = popTime > 0 ? 0 : 1;
+        this.ApplyPop();
+        tween(this.pop)
+            .to(popTime, { s: 1 }, { easing: 'backOut', onUpdate: () => this.ApplyPop() })
+            .delay(this.holdDuration)
+            .call(() => this.Fly())
+            .start();
+    }
+
+    /** Tạo flyer (nếu chưa có) và đặt nó vào chỗ bắt đầu: đúng chỗ + cỡ logo splash (hoặc giữa màn). */
+    private PrepareFlyer(logo: Node, sprite: Sprite): void {
+        if (!this.flyer?.isValid) this.flyer = this.CreateFlyer(logo, sprite);
 
         const screen = this.GetScreenRect(logo);
         // Splash vẽ ảnh logo theo đúng tỉ lệ gốc -> flyer bắt đầu bằng kích thước gốc (xem CreateFlyer),
@@ -159,19 +184,7 @@ export class IntroLogo extends Component {
             this.from.set(screen.x + screen.width / 2, screen.y + screen.height / 2, logo.worldPosition.z);
         }
         this.fromScale.set(size * signX, size * signY, 1);
-
-        const flyer = this.flyer;
-        flyer.setWorldPosition(this.from);
-        EventHandler.emitEvents(this.onIntroStart, this);
-
-        const popTime = this.matchSplash ? 0 : this.popInDuration;
-        this.pop.s = popTime > 0 ? 0 : 1;
-        this.ApplyPop();
-        tween(this.pop)
-            .to(popTime, { s: 1 }, { easing: 'backOut', onUpdate: () => this.ApplyPop() })
-            .delay(this.holdDuration)
-            .call(() => this.Fly())
-            .start();
+        this.flyer!.setWorldPosition(this.from);
     }
 
     /** Skips straight to the end state. */
