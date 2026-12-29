@@ -438,7 +438,7 @@ export class ItemController extends Component implements IPointerHandler {
 
         this.initialWorldPos = this.node.worldPosition.clone();
         // MistakeHintMode: đếm số lần click liên tiếp vào item này (click item khác -> đếm lại)
-        MistakeHintMode.active?.onItemPressed(this);
+        MistakeHintMode.clickHint?.onItemPressed(this);
         // Đích của item có thể đã bị item giống nó chiếm -> đổi sang đích trống trước khi hiện bóng
         this.ensureFreeTarget();
 
@@ -688,7 +688,7 @@ export class ItemController extends Component implements IPointerHandler {
 
     /** MistakeHintMode: thả ra mà không ghép được (kể cả chỉ click) -> click đủ số lần thì hiện tay. */
     private reportWrongDrop(): void {
-        MistakeHintMode.active?.onItemReleased(this);
+        MistakeHintMode.clickHint?.onItemReleased(this);
     }
 
     /**

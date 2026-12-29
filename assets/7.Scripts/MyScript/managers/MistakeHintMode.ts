@@ -32,6 +32,12 @@ export class MistakeHintMode extends Component {
         return p && p.isValid && p.enabledInHierarchy ? p : null;
     }
 
+    /** Như active, nhưng null khi bật Idle Hint: gợi ý tay chạy theo giờ của ItemManager, component này chỉ còn lo "Đồ nhỏ tự hiện". */
+    static get clickHint(): MistakeHintMode | null {
+        const p = MistakeHintMode.active;
+        return p && !p.idleHint ? p : null;
+    }
+
     /** Tìm MistakeHintMode đang bật trong scene, dùng được cả TRƯỚC khi MistakeHintMode.onLoad chạy (WindowLight.start). */
     static findOn(scene: Node | null): MistakeHintMode | null {
         if (!scene) return null;
@@ -47,6 +53,10 @@ export class MistakeHintMode extends Component {
     }
 
     // ---------------- Hint khi click ----------------
+    @property({ tooltip: 'BẬT: tay chỉ hiện theo giờ như không có MistakeHintMode (ItemManager: Idle Time To Hint, Stuck Time To Hint), '
+        + 'bỏ kiểu bấm sai N lần; "Đồ nhỏ tự hiện" vẫn chạy. TẮT (mặc định): chỉ hiện tay khi bấm sai đủ N lần.' })
+    idleHint = false;
+
     @property({ tooltip: 'Click liên tiếp N lần vào CÙNG 1 item (mà chưa ghép được) thì hiện tay chỉ đích của item đó. Click item khác -> đếm lại.', min: 1 })
     clickLimit = 2;
 

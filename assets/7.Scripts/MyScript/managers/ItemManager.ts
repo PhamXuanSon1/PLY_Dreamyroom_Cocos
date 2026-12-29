@@ -385,7 +385,7 @@ export class ItemManager extends Component {
         }
 
         // MistakeHintMode: không có hint theo giờ — tay chỉ hiện khi click cùng 1 item đủ N lần (MistakeHintMode.onItemReleased)
-        if (MistakeHintMode.active) {
+        if (MistakeHintMode.clickHint) {
             this.updateBoxHandWhenHoldersEmpty();
             this.checkSpawnExhausted();
             return;
@@ -640,7 +640,7 @@ export class ItemManager extends Component {
         if (!this.isStuckHintActive || !this.stuckTargetItem || !this.stuckTargetItem.isValid) return;
         if (this.stuckTargetItem.isPlaced) return;
         // MistakeHintMode: tay chỉ đang hiện thì giữ nguyên — thả tay ra là hiện lại ngay
-        if (MistakeHintMode.active) {
+        if (MistakeHintMode.clickHint) {
             this.runHintTween(this.stuckTargetItem);
             return;
         }
@@ -704,7 +704,7 @@ export class ItemManager extends Component {
         this.showedFirstDragHint = true;
         // MistakeHintMode không có idle hint hiện lại -> giữ tay như stuck hint: chạm chỗ khác (bấm hộp,
         // kéo phòng) không tắt, chỉ tắt khi ghép xong item này hoặc cầm item khác.
-        if (MistakeHintMode.active) {
+        if (MistakeHintMode.clickHint) {
             this.isStuckHintActive = true;
             this.stuckReshowPending = false;
             this.stuckTargetItem = item;
