@@ -49,6 +49,8 @@ export class ItemGraphic extends Component {
 
     // ---- trạng thái shadow ở targetPoint ----
     private hiddenTargetSprites: Sprite[] = [];
+    /** Đồ nhỏ tự hiện (con của đích) đang bị tắt tạm trong lúc đích chỉ là bóng. */
+    private hiddenRevealNodes: Node[] = [];
     /**
      * Màu gốc (lúc dựng scene) của từng sprite ở đích — tô bóng / phục hồi đều nhân lên màu này,
      * để sprite vốn đã có màu riêng (vd bóng _sd dùng ảnh gốc tô đen, ShadowReuseTool) không bị ép về trắng.
@@ -159,7 +161,16 @@ export class ItemGraphic extends Component {
 
         this.hiddenTargetSprites.length = 0;
 
-        const sprites = targetPoint.getComponentsInChildren(Sprite);
+        // Bóng chỉ là hình của chính item: đồ nhỏ tự hiện nằm trong đích thì tắt tạm, ghép xong / tắt bóng mới bật lại
+        const reveals = targetPoint.children.filter(ItemGraphic.isRevealNode);
+        for (const n of reveals) {
+            if (!n.active) continue;
+            n.active = false;
+            this.hiddenRevealNodes.push(n);
+        }
+
+        const sprites = targetPoint.getComponentsInChildren(Sprite)
+            .filter((sr) => !reveals.some((n) => sr.node === n || sr.node.isChildOf(n)));
         // glue Cocos: node "<tên>_cut" (cùng cấp với "<tên>Place", cùng vị trí) là mảnh
         // đè lên item sau khi ghép. Nó vẽ đè lên Place nên phải tô/ẩn cùng, nếu không
         // phần bị _cut che vẫn giữ màu gốc -> bóng loang lổ.
@@ -174,6 +185,11 @@ export class ItemGraphic extends Component {
                 sr.enabled = false;
             }
         }
+    }
+
+    /** Con của đích là đồ nhỏ tự hiện (…Place / Holder_…), không phải một phần hình của item. "…_asPlace" là ánh sáng, không tính. */
+    static isRevealNode(n: Node): boolean {
+        return /(Place$|^Holder_)/.test(n.name) && !/_asPlace$/.test(n.name);
     }
 
     /** Node "<tên>_cut" nằm cùng cha với targetPoint "<tên>Place" (SceneBuilder đặt tên theo quy ước này). */
@@ -193,6 +209,9 @@ export class ItemGraphic extends Component {
             sr.color = ItemGraphic.tintOriginal(sr, ItemGraphic.targetNormalColor);
         }
         this.hiddenTargetSprites.length = 0;
+
+        for (const n of this.hiddenRevealNodes) if (n && n.isValid) n.active = true;
+        this.hiddenRevealNodes.length = 0;
     }
 
     /** Màu gốc của sprite (ghi lại ở lần đầu đụng tới) nhân với `tint`. Màu gốc trắng -> đúng bằng `tint` như trước. */

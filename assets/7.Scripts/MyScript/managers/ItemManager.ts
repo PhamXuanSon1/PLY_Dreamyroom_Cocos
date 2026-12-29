@@ -186,7 +186,7 @@ export class ItemManager extends Component {
     /** Số lượng item đã được ghép đúng vào vị trí đích. */
     arrivedItemCount = 0;
 
-    @property({ tooltip: 'Số item ĐẦU TIÊN được hiện bóng ở đích khi kéo. Chỉ trừ lượt khi item ghép ĐÚNG vào target — cầm lên rồi thả hụt không tốn lượt. Ghép xong đủ N item thì các item sau kéo không còn bóng. 0 = mọi item đều có bóng khi kéo. Không ảnh hưởng cờ Persistent Shadow.' })
+    @property({ tooltip: 'Số item ĐẦU TIÊN được hiện bóng ở đích khi kéo. Chỉ trừ lượt khi item ghép ĐÚNG vào target — cầm lên rồi thả hụt không tốn lượt. Ghép xong đủ N item thì các item sau kéo không còn bóng. 0 = không item nào có bóng khi kéo; muốn mọi item đều có bóng thì đặt số lớn (vd 999). Không ảnh hưởng cờ Persistent Shadow.' })
     shadowItemCount = 0;
 
     @property({ tooltip: 'Item KHÔNG còn bóng (đã hết lượt Shadow Item Count): người chơi kéo item đó cộng dồn quá N giây mà vẫn chưa ghép được thì hiện bóng cho riêng item đó (hiện ngay nếu đang kéo, và mọi lần kéo sau). Không trừ lượt Shadow Item Count. 0 = tắt.', min: 0 })
@@ -272,7 +272,7 @@ export class ItemManager extends Component {
      *   - persistentShadow (tick tay trong Inspector): bóng hiện NGAY TỪ ĐẦU và giữ mãi,
      *     chỉ tắt khi chính item đó snap vào target.
      *   - shadowItemCount: chỉ N item ĐẦU TIÊN ghép xong mới được hiện bóng lúc kéo
-     *     (xem canShowDragShadow / notifyDragShadowPlaced); 0 = không giới hạn.
+     *     (xem canShowDragShadow / notifyDragShadowPlaced); 0 = không item nào.
      * Các item không có persistentShadow thì target bị tắt lúc gọi hàm này.
      */
     initTargetShadows(): void {
@@ -314,10 +314,9 @@ export class ItemManager extends Component {
      *
      * shadowItemCount = số item ĐẦU TIÊN được hiện bóng, tính theo item GHÉP XONG:
      * cầm item nào lên cũng có bóng cho tới khi đủ shadowItemCount item có bóng đã
-     * snap đúng target. Cầm lên rồi thả hụt KHÔNG tốn lượt. 0 = không giới hạn.
+     * snap đúng target. Cầm lên rồi thả hụt KHÔNG tốn lượt. 0 = không item nào có bóng khi kéo.
      */
     canShowDragShadow(_item: ItemController): boolean {
-        if (this.shadowItemCount <= 0) return true;              // 0 = mọi item đều có bóng khi kéo
         return this.dragShadowUsed < this.shadowItemCount;
     }
 
@@ -326,8 +325,6 @@ export class ItemManager extends Component {
      * Đây mới là lúc trừ 1 lượt trong shadowItemCount.
      */
     notifyDragShadowPlaced(): void {
-        if (this.shadowItemCount <= 0) return;
-
         this.dragShadowUsed++;
         console.log(`[ItemManager] đã dùng ${this.dragShadowUsed}/${this.shadowItemCount} lượt bóng`);
     }

@@ -15,6 +15,7 @@
 import { _decorator, AudioSource, Component, Enum, Node } from 'cc';
 import { ItemManager } from './ItemManager';
 import { ItemController } from '../item/ItemController';
+import { ItemGraphic } from '../item/ItemGraphic';
 import { RevealSound } from '../item/RevealSound';
 import { TweenUtil } from '../core/TweenUtil';
 import { FxType, Ply_SoundManager } from '../ScriptTemplate/Ply_SoundManager';
@@ -144,7 +145,7 @@ export class MistakeHintMode extends Component {
      */
     private revealSmallItems(item: ItemController, target: Node): void {
         // Bỏ qua node ánh sáng "…_asPlace" (bật cùng đích lúc ghép, không phải đồ nhỏ) -> không nảy + không phát tiếng lần 2
-        const smalls = target.children.filter((c) => c.active && /(Place$|^Holder_)/.test(c.name) && !/_asPlace$/.test(c.name));
+        const smalls = target.children.filter((c) => c.active && ItemGraphic.isRevealNode(c));
         if (smalls.length === 0) return;
         const sounds = smalls.map((c) => this.findRevealSound(c));
         const scales = smalls.map((c) => {

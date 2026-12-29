@@ -75,7 +75,7 @@ main{padding:16px 18px 110px}
 .player.open{display:flex}
 .pl-stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;padding:14px}
 .pl-tools{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;justify-content:center}
-.device{background:#000;border-radius:28px;padding:10px;box-shadow:0 0 0 2px #2b2f39,0 20px 60px rgba(0,0,0,.6);transform-origin:center center}
+.device{background:#000;border-radius:28px;padding:10px;box-shadow:0 0 0 2px #2b2f39,0 20px 60px rgba(0,0,0,.6)}
 .device{position:relative}.device .pt-over{inset:10px;border-radius:18px}
 .player.full .device .pt-over{inset:0;border-radius:0}
 .fbpics{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.fbpics img{display:block;height:96px;max-width:140px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
@@ -122,7 +122,7 @@ dialog ul{margin:6px 0;padding-left:18px;max-height:200px;overflow:auto;color:va
 .player.full{background:#000}
 .player.full .pl-side,.player.full .pl-tools,.player.full .events,.player.full #plClose{display:none}
 .player.full .pl-stage{padding:0;flex:1}
-.player.full .device{transform:none!important;margin:0!important;padding:0;border-radius:0;box-shadow:none}
+.player.full .device{padding:0;border-radius:0;box-shadow:none}
 .player.full .device iframe{width:100vw!important;height:100vh!important;height:100dvh!important;border-radius:0}
 .fsbar{display:none;position:fixed;z-index:30;top:calc(8px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));align-items:flex-start;gap:6px;flex-wrap:wrap;max-width:calc(100vw - 16px)}
 .player.full .fsbar{display:flex}
@@ -431,17 +431,16 @@ dialog ul{margin:6px 0;padding-left:18px;max-height:200px;overflow:auto;color:va
   // ---------- chơi thử ----------
   function fitDevice() {
     if (state.full) return;
-    var dev = $('plDevice'), f = $('plFrame');
+    var f = $('plFrame');
     var wh = $('plDev').value.split('x').map(Number), w = wh[0], h = wh[1];
     if (state.rot) { var t = w; w = h; h = t; }
-    f.style.width = w + 'px'; f.style.height = h + 'px';
     var stage = $('plStage');
     var small = window.innerWidth <= 760;
     var availW = (small ? window.innerWidth : stage.clientWidth) - 30;
     var availH = (small ? window.innerHeight * 0.78 : stage.clientHeight - 90);
-    var k = Math.min(1, availW / (w + 20), availH / (h + 20));
-    dev.style.transform = 'scale(' + k + ')';
-    dev.style.margin = (-(1 - k) * (h + 20) / 2) + 'px ' + (-(1 - k) * (w + 20) / 2) + 'px';
+    // thu nhỏ bằng cỡ khung chứ không transform:scale: scale lẻ làm trình duyệt lấy mẫu lại hình game, bị nhoè
+    var k = Math.max(0.1, Math.min(1, (availW - 20) / w, (availH - 20) / h));
+    f.style.width = Math.round(w * k) + 'px'; f.style.height = Math.round(h * k) + 'px';
   }
   function playUrl(id) { return '/play/?id=' + encodeURIComponent(id); }
   function openPlayer(i) {
